@@ -1,0 +1,172 @@
+{
+  "airWalls": [],
+  "aiTransData": [],
+  "autoSpawnedInteractives": [],
+  "blackbox": null,
+  "buildableCondition": null,
+  "cameraPoses": [],
+  "charPatrol": [],
+  "doodadGroup": [],
+  "dynamicOccludeAreas": [],
+  "enemies": [],
+  "enemyGroup": [],
+  "enemyPatrol": [],
+  "environmentVolumes": [],
+  "factoryMines": [],
+  "factoryPredefineData": {
+    "powerGates": []
+  },
+  "factoryRegions": [],
+  "functionArea": {
+    "baseData": [],
+    "functionAreaConditions": [],
+    "ranges": [],
+    "specificDatas": []
+  },
+  "guideHints": [],
+  "interactiveLockData": [],
+  "interactives": [],
+  "levelIdNum": 28,
+  "levelScriptBriefDataDict": {
+    "2800170001": {
+      "dataPath": {
+        "hash": -4981259469513520884
+      },
+      "interactiveActiveRiskEntityIdList": null,
+      "levelScriptType": 0,
+      "maxStage": 1,
+      "parentLevelScriptId": 0,
+      "properties": [
+        {
+          "key": "LocationMarker1",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -1014969794,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126677983,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1142521863,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "LocationMarker2",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -1015320091,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1127404236,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1142876728,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "LocationMarker3",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -1014441562,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126691767,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1142037746,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "bMarker1",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        },
+        {
+          "key": "bMarker2",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        },
+        {
+          "key": "bMarker3",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        }
+      ],
+      "propertyIdToKeyMap": {
+        "4": "bMarker1",
+        "5": "bMarker2",
+        "6": "bMarker3",
+        "1025": "LocationMarker1",
+        "1026": "LocationMarker2",
+        "1027": "LocationMarker3"
+      },
+      "refWorldEntityIdList": null,
+      "scriptId": 2800170001
+    }
+  },
+  "levelScriptDataPathDict": {},
+  "levelUIs": [],
+  "levelWideConfigs": {},
+  "mapVolumeDatas": [],
+  "missionAreas": [],
+  "npcAttractPointData": [],
+  "npcClusters": [],
+  "npcGroup": [],
+  "npcPatrol": [],
+  "npcs": [],
+  "patrols": [],
+  "predefinedParams": [],
+  "riftVolumes": [],
+  "safeZone": {
+    "boxes": []
+  },
+  "sceneId": "map01_lv007",
+  "sludgeDatas": [],
+  "spawners": [],
+  "specificData": null,
+  "splines": [],
+  "waterVolumes": [],
+  "worldWayPointData": []
+}

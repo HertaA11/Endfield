@@ -1,0 +1,46 @@
+{
+  "101201": {
+    "battleHUDTip": {
+      "id": 4041423897977808045,
+      "text": null
+    },
+    "formationTip": {
+      "id": 7463782557082111466,
+      "text": null
+    },
+    "tagId": 101201
+  },
+  "111201": {
+    "battleHUDTip": {
+      "id": -6054942995961679595,
+      "text": null
+    },
+    "formationTip": {
+      "id": 4597872319471191350,
+      "text": null
+    },
+    "tagId": 111201
+  },
+  "101303": {
+    "battleHUDTip": {
+      "id": 4769832853529706889,
+      "text": null
+    },
+    "formationTip": {
+      "id": 0,
+      "text": null
+    },
+    "tagId": 101303
+  },
+  "111003": {
+    "battleHUDTip": {
+      "id": -3231942663344336836,
+      "text": null
+    },
+    "formationTip": {
+      "id": 0,
+      "text": null
+    },
+    "tagId": 111003
+  }
+}

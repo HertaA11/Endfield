@@ -1,0 +1,366 @@
+{
+  "id": "int_lasergroup_decorate",
+  "factionIndex": 4,
+  "name": "int_lasergroup_decorate",
+  "bornTag": [
+    {
+      "tagId": -1065332571
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "int_lasergroup_postmodel",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "propertyList": [
+        {
+          "key": "laser_optimization",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_base_angle",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_head_angle",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1119092736,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "distance",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1077936128,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_positions",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1082130432,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1073741824,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1073741824,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1069547520,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1077936128,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1082130432,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1063256064,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_decorate",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_detect_size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1096810496,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1098907648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1092616192,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_arrange_direction",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -1082130432,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_group_use_collider",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_group_collider_pos",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1058642330,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_group_collider_size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "laser_group_collider_rotation",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "destroy_self",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [],
+  "aoiRadiusType": 0,
+  "configProperties": [],
+  "dataMap": null,
+  "facOccDis": 0.5,
+  "hideInDialog": false,
+  "mountPoints": [],
+  "propertyIdToKeyMap": {
+    "1": "state"
+  },
+  "propertyKeyToIdMap": {
+    "state": 1
+  },
+  "relatedGuideTimestampGameVar": null,
+  "saveProperties": [
+    {
+      "key": "state",
+      "value": {
+        "type": 3,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "templateVariant": {},
+  "tempProperties": null,
+  "useGlobalVar": false,
+  "useMapVar": false
+}

@@ -1,0 +1,62 @@
+{
+  "key1": {
+    "color": "24b9ff",
+    "keyDecoImg": "deco_contingency_select_tag_key_blue",
+    "keyName": {
+      "id": 2163959575793991861,
+      "text": null
+    },
+    "lockName": {
+      "id": -1111945531688943413,
+      "text": null
+    }
+  },
+  "key2": {
+    "color": "ffbb00",
+    "keyDecoImg": "deco_contingency_select_tag_key_yellow",
+    "keyName": {
+      "id": 4448558447683419471,
+      "text": null
+    },
+    "lockName": {
+      "id": 3777790570098036814,
+      "text": null
+    }
+  },
+  "key1_v1d6": {
+    "color": "be58ff",
+    "keyDecoImg": "deco_contingency_select_tag_key_blue",
+    "keyName": {
+      "id": 5791373811785377806,
+      "text": null
+    },
+    "lockName": {
+      "id": 2077960698265076575,
+      "text": null
+    }
+  },
+  "key2_v1d6": {
+    "color": "ff8416",
+    "keyDecoImg": "deco_contingency_select_tag_key_yellow",
+    "keyName": {
+      "id": 2862226981408738153,
+      "text": null
+    },
+    "lockName": {
+      "id": -7995026028102997488,
+      "text": null
+    }
+  },
+  "key3_v1d6": {
+    "color": "bdd7ee",
+    "keyDecoImg": "deco_contingency_select_tag_key_blue",
+    "keyName": {
+      "id": 3076501780695603908,
+      "text": null
+    },
+    "lockName": {
+      "id": -6372303803694732382,
+      "text": null
+    }
+  }
+}

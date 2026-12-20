@@ -1,0 +1,274 @@
+{
+  "kitestation_002_1": {
+    "domainId": "domain_2",
+    "kiteStation": "kitestation_002_1",
+    "levelId": "map02_lv002",
+    "list": {
+      "4": {
+        "costItemCount": [
+          450000
+        ],
+        "domainDevExp": 1600,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 3,
+        "isFinalMaxLevel": true,
+        "kiteStation": "kitestation_002_1",
+        "level": 4,
+        "levelDesc": {
+          "id": -7676397078449218802,
+          "text": null
+        },
+        "levelId": "map02_lv002",
+        "levelTitle": {
+          "id": 2020898553242035696,
+          "text": null
+        },
+        "name": {
+          "id": 7956817794350071021,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v1d2d0"
+      },
+      "1": {
+        "costItemCount": [
+          0
+        ],
+        "domainDevExp": 500,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 2,
+        "isFinalMaxLevel": false,
+        "kiteStation": "kitestation_002_1",
+        "level": 1,
+        "levelDesc": {
+          "id": 7358834162264904982,
+          "text": null
+        },
+        "levelId": "map02_lv002",
+        "levelTitle": {
+          "id": -4274440811169285615,
+          "text": null
+        },
+        "name": {
+          "id": 8500407708332558455,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": -1841175189704165004,
+          "text": null
+        },
+        "upgradeQuestId": "e6m4_q#25",
+        "versionStart": "v0d8d0"
+      },
+      "2": {
+        "costItemCount": [
+          186000
+        ],
+        "domainDevExp": 600,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 3,
+        "isFinalMaxLevel": false,
+        "kiteStation": "kitestation_002_1",
+        "level": 2,
+        "levelDesc": {
+          "id": 5777340441281891960,
+          "text": null
+        },
+        "levelId": "map02_lv002",
+        "levelTitle": {
+          "id": -2822032467061175129,
+          "text": null
+        },
+        "name": {
+          "id": 3084577602669717584,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v0d8d0"
+      },
+      "3": {
+        "costItemCount": [
+          250000
+        ],
+        "domainDevExp": 1125,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 3,
+        "isFinalMaxLevel": false,
+        "kiteStation": "kitestation_002_1",
+        "level": 3,
+        "levelDesc": {
+          "id": 6628145236317820633,
+          "text": null
+        },
+        "levelId": "map02_lv002",
+        "levelTitle": {
+          "id": -1337633484005852138,
+          "text": null
+        },
+        "name": {
+          "id": 3201578697771769342,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v1d1d0"
+      }
+    },
+    "name": {
+      "id": 7956817794350071021,
+      "text": null
+    },
+    "sort": 1
+  },
+  "kitestation_004_1": {
+    "domainId": "domain_2",
+    "kiteStation": "kitestation_004_1",
+    "levelId": "map02_lv004",
+    "list": {
+      "4": {
+        "costItemCount": [
+          500000
+        ],
+        "domainDevExp": 1600,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 3,
+        "isFinalMaxLevel": true,
+        "kiteStation": "kitestation_004_1",
+        "level": 4,
+        "levelDesc": {
+          "id": 762010687307848508,
+          "text": null
+        },
+        "levelId": "map02_lv004",
+        "levelTitle": {
+          "id": -5255129928503970982,
+          "text": null
+        },
+        "name": {
+          "id": -7802223895243426163,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v1d4d0"
+      },
+      "1": {
+        "costItemCount": [
+          30000
+        ],
+        "domainDevExp": 500,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 2,
+        "isFinalMaxLevel": false,
+        "kiteStation": "kitestation_004_1",
+        "level": 1,
+        "levelDesc": {
+          "id": -9206308514231133092,
+          "text": null
+        },
+        "levelId": "map02_lv004",
+        "levelTitle": {
+          "id": 2711362076219823417,
+          "text": null
+        },
+        "name": {
+          "id": -6263707456860845569,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v1d2d0"
+      },
+      "2": {
+        "costItemCount": [
+          240000
+        ],
+        "domainDevExp": 600,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 3,
+        "isFinalMaxLevel": false,
+        "kiteStation": "kitestation_004_1",
+        "level": 2,
+        "levelDesc": {
+          "id": 7800064738443158916,
+          "text": null
+        },
+        "levelId": "map02_lv004",
+        "levelTitle": {
+          "id": -1559091692306920393,
+          "text": null
+        },
+        "name": {
+          "id": -4892297249602032431,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v1d2d0"
+      },
+      "3": {
+        "costItemCount": [
+          320000
+        ],
+        "domainDevExp": 1125,
+        "domainId": "domain_2",
+        "entrustSlotCnt": 3,
+        "isFinalMaxLevel": false,
+        "kiteStation": "kitestation_004_1",
+        "level": 3,
+        "levelDesc": {
+          "id": 8486718953048462595,
+          "text": null
+        },
+        "levelId": "map02_lv004",
+        "levelTitle": {
+          "id": 3189673165163694837,
+          "text": null
+        },
+        "name": {
+          "id": 5481255536464632362,
+          "text": null
+        },
+        "timeId": "",
+        "upgradeQuestDesc": {
+          "id": 0,
+          "text": null
+        },
+        "upgradeQuestId": "",
+        "versionStart": "v1d2d0"
+      }
+    },
+    "name": {
+      "id": -7802223895243426163,
+      "text": null
+    },
+    "sort": 2
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "multiArrow": {
+    "affixDesc": {
+      "id": 4948657704083377744,
+      "text": null
+    },
+    "affixId": "multiArrow"
+  },
+  "AffixPenetrate1": {
+    "affixDesc": {
+      "id": 3803209695303678080,
+      "text": null
+    },
+    "affixId": "AffixPenetrate1"
+  },
+  "AffixMulti3": {
+    "affixDesc": {
+      "id": -4178698273473317958,
+      "text": null
+    },
+    "affixId": "AffixMulti3"
+  },
+  "AffixPenetrate2": {
+    "affixDesc": {
+      "id": 4165393841254583480,
+      "text": null
+    },
+    "affixId": "AffixPenetrate2"
+  },
+  "AffixMulti2": {
+    "affixDesc": {
+      "id": -6992487712998251391,
+      "text": null
+    },
+    "affixId": "AffixMulti2"
+  },
+  "AffixPenetrate3": {
+    "affixDesc": {
+      "id": -8745164930991473668,
+      "text": null
+    },
+    "affixId": "AffixPenetrate3"
+  },
+  "AffixMulti1": {
+    "affixDesc": {
+      "id": 6861241409594992203,
+      "text": null
+    },
+    "affixId": "AffixMulti1"
+  },
+  "AffixBreaker3": {
+    "affixDesc": {
+      "id": -7225726117289552286,
+      "text": null
+    },
+    "affixId": "AffixBreaker3"
+  },
+  "frostArrow": {
+    "affixDesc": {
+      "id": -3709705742219776332,
+      "text": null
+    },
+    "affixId": "frostArrow"
+  },
+  "AffixBomb2": {
+    "affixDesc": {
+      "id": -7855186859884818931,
+      "text": null
+    },
+    "affixId": "AffixBomb2"
+  },
+  "AffixBreaker2": {
+    "affixDesc": {
+      "id": -8986481069471967229,
+      "text": null
+    },
+    "affixId": "AffixBreaker2"
+  },
+  "AffixBreaker1": {
+    "affixDesc": {
+      "id": 8109195341616273814,
+      "text": null
+    },
+    "affixId": "AffixBreaker1"
+  },
+  "breakerArrow2": {
+    "affixDesc": {
+      "id": 2671088776665005156,
+      "text": null
+    },
+    "affixId": "breakerArrow2"
+  },
+  "AffixMulti4": {
+    "affixDesc": {
+      "id": 5093899909056657340,
+      "text": null
+    },
+    "affixId": "AffixMulti4"
+  },
+  "breakerArrow": {
+    "affixDesc": {
+      "id": 4279628579884770943,
+      "text": null
+    },
+    "affixId": "breakerArrow"
+  },
+  "AffixBomb1": {
+    "affixDesc": {
+      "id": -1912139576677209278,
+      "text": null
+    },
+    "affixId": "AffixBomb1"
+  },
+  "AffixFrost3": {
+    "affixDesc": {
+      "id": -5723156285352042964,
+      "text": null
+    },
+    "affixId": "AffixFrost3"
+  },
+  "AffixBomb4": {
+    "affixDesc": {
+      "id": -7506522149553524719,
+      "text": null
+    },
+    "affixId": "AffixBomb4"
+  },
+  "AffixFrost2": {
+    "affixDesc": {
+      "id": 8642514380386869782,
+      "text": null
+    },
+    "affixId": "AffixFrost2"
+  },
+  "AffixFrost1": {
+    "affixDesc": {
+      "id": -3051357116390447519,
+      "text": null
+    },
+    "affixId": "AffixFrost1"
+  },
+  "AffixEmpty": {
+    "affixDesc": {
+      "id": -4772708931163587536,
+      "text": null
+    },
+    "affixId": "AffixEmpty"
+  },
+  "AffixBomb3": {
+    "affixDesc": {
+      "id": 3905206633076146636,
+      "text": null
+    },
+    "affixId": "AffixBomb3"
+  },
+  "pentrateArrow": {
+    "affixDesc": {
+      "id": -5982293858703944986,
+      "text": null
+    },
+    "affixId": "pentrateArrow"
+  },
+  "bombArrow": {
+    "affixDesc": {
+      "id": 5410053983771457036,
+      "text": null
+    },
+    "affixId": "bombArrow"
+  }
+}

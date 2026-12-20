@@ -1,0 +1,379 @@
+{
+  "FreeCardChange": {
+    "desc": {
+      "id": -6929155283083041666,
+      "text": null
+    },
+    "goodsId": "FreeCardChange",
+    "icon": "item_card_blackjack_card_change",
+    "name": {
+      "id": 838077156835778223,
+      "text": null
+    },
+    "slotType": 5
+  },
+  "SpadesCardPack": {
+    "desc": {
+      "id": 5386978708566543193,
+      "text": null
+    },
+    "goodsId": "SpadesCardPack",
+    "icon": "icon_blackjack_card_pack_spade",
+    "name": {
+      "id": -8101147865275088306,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "FaceCardPack": {
+    "desc": {
+      "id": -8284799083922994621,
+      "text": null
+    },
+    "goodsId": "FaceCardPack",
+    "icon": "icon_blackjack_card_pack_jqk",
+    "name": {
+      "id": 1592270882894616166,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "SuitCardChange": {
+    "desc": {
+      "id": 5864851196198396303,
+      "text": null
+    },
+    "goodsId": "SuitCardChange",
+    "icon": "item_card_blackjack_card_change",
+    "name": {
+      "id": 7652537953257715520,
+      "text": null
+    },
+    "slotType": 5
+  },
+  "TutorialRelic1": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "TutorialRelic1",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "TutorialSelfExtra": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "TutorialSelfExtra",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "DiamondsCardPack": {
+    "desc": {
+      "id": 3298617344777853118,
+      "text": null
+    },
+    "goodsId": "DiamondsCardPack",
+    "icon": "icon_blackjack_card_pack_diamond",
+    "name": {
+      "id": -3444193206035655103,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "ClubsCardPack": {
+    "desc": {
+      "id": -1236185170052544417,
+      "text": null
+    },
+    "goodsId": "ClubsCardPack",
+    "icon": "icon_blackjack_card_pack_club",
+    "name": {
+      "id": -4667024610405068168,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "SmallCardPack": {
+    "desc": {
+      "id": 6264283931630267537,
+      "text": null
+    },
+    "goodsId": "SmallCardPack",
+    "icon": "icon_blackjack_card_pack_small",
+    "name": {
+      "id": 7612042780947046764,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "HeartsCardPack": {
+    "desc": {
+      "id": -2523624064743908501,
+      "text": null
+    },
+    "goodsId": "HeartsCardPack",
+    "icon": "icon_blackjack_card_pack_heart",
+    "name": {
+      "id": 5144538313044922623,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "BigCardRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "BigCardRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "EnhanceCardChange": {
+    "desc": {
+      "id": 3050306316851955683,
+      "text": null
+    },
+    "goodsId": "EnhanceCardChange",
+    "icon": "item_card_blackjack_card_change",
+    "name": {
+      "id": -942279288543813640,
+      "text": null
+    },
+    "slotType": 5
+  },
+  "TutorialRelic2": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "TutorialRelic2",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "LargeCardPack": {
+    "desc": {
+      "id": 4120294736167740137,
+      "text": null
+    },
+    "goodsId": "LargeCardPack",
+    "icon": "icon_blackjack_card_pack_big",
+    "name": {
+      "id": -880670836685903928,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "SevenRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "SevenRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "EnhancedCardPack": {
+    "desc": {
+      "id": 5187241020949947339,
+      "text": null
+    },
+    "goodsId": "EnhancedCardPack",
+    "icon": "icon_blackjack_card_pack_buff",
+    "name": {
+      "id": 145215951380438657,
+      "text": null
+    },
+    "slotType": 4
+  },
+  "ManyCardRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "ManyCardRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "TutorialRelic3": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "TutorialRelic3",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "TutorialRelic4": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "TutorialRelic4",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "SpecialRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "SpecialRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "SmallCardRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "SmallCardRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "FaceCardRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "FaceCardRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "FlushRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "FlushRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "RandomRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "RandomRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 3
+  },
+  "RecommendedRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "RecommendedRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 1
+  },
+  "GeneralRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "GeneralRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "TutorialSelfCap": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "TutorialSelfCap",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "ColorRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "ColorRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 6
+  },
+  "CommonRelic": {
+    "desc": {
+      "id": 0,
+      "text": null
+    },
+    "goodsId": "CommonRelic",
+    "icon": "",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "slotType": 2
+  }
+}

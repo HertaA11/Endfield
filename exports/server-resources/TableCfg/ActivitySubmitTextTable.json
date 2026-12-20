@@ -1,0 +1,40 @@
+{
+  "activity_submit_food_2": {
+    "activityName": "activity_submit_food_2",
+    "foodLockedText": {
+      "id": 6104595713337909232,
+      "text": null
+    },
+    "foodLockedToast": {
+      "id": -7918858881689634106,
+      "text": null
+    },
+    "foodNoteLockedtText": {
+      "id": 143350443492798699,
+      "text": null
+    },
+    "foodNoteLockedtToast": {
+      "id": 5402980646750985858,
+      "text": null
+    }
+  },
+  "activity_submit_food_1": {
+    "activityName": "activity_submit_food_1",
+    "foodLockedText": {
+      "id": 2858407113739604515,
+      "text": null
+    },
+    "foodLockedToast": {
+      "id": 3629033382406917906,
+      "text": null
+    },
+    "foodNoteLockedtText": {
+      "id": 5429465898173304590,
+      "text": null
+    },
+    "foodNoteLockedtToast": {
+      "id": 800263001723753658,
+      "text": null
+    }
+  }
+}

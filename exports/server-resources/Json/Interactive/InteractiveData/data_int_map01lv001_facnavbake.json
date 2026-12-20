@@ -1,0 +1,125 @@
+{
+  "id": "int_map01lv001_facnavbake",
+  "factionIndex": 4,
+  "name": "int_map01lv001_facnavbake",
+  "bornTag": [
+    {
+      "tagId": -883211302
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "propertyList": [
+        {
+          "key": "center",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1112014848,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1112014848,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1112014848,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [],
+  "aoiRadiusType": 0,
+  "configProperties": [],
+  "dataMap": null,
+  "facOccDis": 0.0,
+  "hideInDialog": false,
+  "mountPoints": [],
+  "propertyIdToKeyMap": {},
+  "propertyKeyToIdMap": {},
+  "relatedGuideTimestampGameVar": null,
+  "saveProperties": [],
+  "templateVariant": {},
+  "tempProperties": null,
+  "useGlobalVar": false,
+  "useMapVar": false
+}

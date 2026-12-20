@@ -1,0 +1,627 @@
+{
+  "airWalls": [],
+  "aiTransData": [],
+  "autoSpawnedInteractives": [],
+  "blackbox": null,
+  "buildableCondition": null,
+  "cameraPoses": [],
+  "charPatrol": [],
+  "doodadGroup": [],
+  "dynamicOccludeAreas": [],
+  "enemies": [],
+  "enemyGroup": [],
+  "enemyPatrol": [],
+  "environmentVolumes": [],
+  "factoryMines": [],
+  "factoryPredefineData": {
+    "powerGates": []
+  },
+  "factoryRegions": [],
+  "functionArea": {
+    "baseData": [],
+    "functionAreaConditions": [],
+    "ranges": [],
+    "specificDatas": []
+  },
+  "guideHints": [],
+  "interactiveLockData": [],
+  "interactives": [],
+  "levelIdNum": 101,
+  "levelScriptBriefDataDict": {},
+  "levelScriptDataPathDict": {},
+  "levelUIs": [],
+  "levelWideConfigs": {},
+  "mapVolumeDatas": [],
+  "missionAreas": [],
+  "npcAttractPointData": [],
+  "npcClusters": [],
+  "npcGroup": [],
+  "npcPatrol": [
+    {
+      "bornMoveStyle": 0,
+      "bornOverrideSpeed": 4.0,
+      "enableBornAction": false,
+      "enableBornSpeedOverride": false,
+      "forbidNpcInteract": true,
+      "leadConfigSoName": null,
+      "loop": 1,
+      "patrolId": 380000,
+      "pauseActionWhenPatrolDisabled": false,
+      "points": [
+        {
+          "actions": [
+            {
+              "actionEndType": 0,
+              "animKeyTag": {
+                "tagId": 0
+              },
+              "animMaskType": 0,
+              "animName": null,
+              "configMovementStyle": false,
+              "configSnap": false,
+              "duration": 5.46999979019165,
+              "eventBBDataPairs": [],
+              "eventKey": "",
+              "eventToLevelType": 0,
+              "ignoreAnimDis": 0.0,
+              "movementStyle": 0,
+              "npcPlayAnimationTimeEndForceToIdle": false,
+              "overrideSpeed": false,
+              "overrideSpeedValue": 4.0,
+              "radioId": null,
+              "radioWaitTime": 0.0,
+              "radius": 0.0,
+              "repeatAnim": false,
+              "rootMotion": true,
+              "rotationOffset": 0.0,
+              "rotationY": 0.0,
+              "snapToGround": 0,
+              "subActionData": null,
+              "type": 1,
+              "waitTime": 0.0
+            }
+          ],
+          "enterGait": 0,
+          "position": {
+            "x": -868.5496826171875,
+            "y": 232.8300018310547,
+            "z": -1295.1396484375
+          }
+        },
+        {
+          "actions": [
+            {
+              "actionEndType": 0,
+              "animKeyTag": {
+                "tagId": 0
+              },
+              "animMaskType": 0,
+              "animName": null,
+              "configMovementStyle": false,
+              "configSnap": false,
+              "duration": 6.0,
+              "eventBBDataPairs": [],
+              "eventKey": "",
+              "eventToLevelType": 0,
+              "ignoreAnimDis": 0.0,
+              "movementStyle": 0,
+              "npcPlayAnimationTimeEndForceToIdle": false,
+              "overrideSpeed": false,
+              "overrideSpeedValue": 4.0,
+              "radioId": null,
+              "radioWaitTime": 0.0,
+              "radius": 0.0,
+              "repeatAnim": false,
+              "rootMotion": true,
+              "rotationOffset": 0.0,
+              "rotationY": 0.0,
+              "snapToGround": 0,
+              "subActionData": null,
+              "type": 1,
+              "waitTime": 0.0
+            }
+          ],
+          "enterGait": 0,
+          "position": {
+            "x": -868.9896240234375,
+            "y": 232.60581970214844,
+            "z": -1297.4295654296875
+          }
+        },
+        {
+          "actions": [
+            {
+              "actionEndType": 0,
+              "animKeyTag": {
+                "tagId": 0
+              },
+              "animMaskType": 0,
+              "animName": null,
+              "configMovementStyle": false,
+              "configSnap": false,
+              "duration": 7.929999828338623,
+              "eventBBDataPairs": [],
+              "eventKey": "",
+              "eventToLevelType": 0,
+              "ignoreAnimDis": 0.0,
+              "movementStyle": 0,
+              "npcPlayAnimationTimeEndForceToIdle": false,
+              "overrideSpeed": false,
+              "overrideSpeedValue": 4.0,
+              "radioId": null,
+              "radioWaitTime": 0.0,
+              "radius": 0.0,
+              "repeatAnim": false,
+              "rootMotion": true,
+              "rotationOffset": 0.0,
+              "rotationY": 0.0,
+              "snapToGround": 0,
+              "subActionData": null,
+              "type": 1,
+              "waitTime": 0.0
+            }
+          ],
+          "enterGait": 0,
+          "position": {
+            "x": -859.2296142578125,
+            "y": 232.37196350097656,
+            "z": -1298.149658203125
+          }
+        },
+        {
+          "actions": [
+            {
+              "actionEndType": 0,
+              "animKeyTag": {
+                "tagId": 0
+              },
+              "animMaskType": 0,
+              "animName": null,
+              "configMovementStyle": false,
+              "configSnap": false,
+              "duration": 5.53000020980835,
+              "eventBBDataPairs": [],
+              "eventKey": "",
+              "eventToLevelType": 0,
+              "ignoreAnimDis": 0.0,
+              "movementStyle": 0,
+              "npcPlayAnimationTimeEndForceToIdle": false,
+              "overrideSpeed": false,
+              "overrideSpeedValue": 4.0,
+              "radioId": null,
+              "radioWaitTime": 0.0,
+              "radius": 0.0,
+              "repeatAnim": false,
+              "rootMotion": true,
+              "rotationOffset": 0.0,
+              "rotationY": 0.0,
+              "snapToGround": 0,
+              "subActionData": null,
+              "type": 1,
+              "waitTime": 0.0
+            }
+          ],
+          "enterGait": 0,
+          "position": {
+            "x": -859.8196411132812,
+            "y": 232.5500030517578,
+            "z": -1294.9195556640625
+          }
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 0,
+      "createState": 0,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "npc_obj_livstock_hs_04_map02_lv001_data_sub_animal_v1d0_gameplay_001",
+      "entityType": 256,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 10100380001,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -863.6649780273438,
+        "y": 232.78500366210938,
+        "z": -1295.4530029296875
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 188.60000610351562,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "additionalSRConfigIds": null,
+      "aiCfg": "aiconf_npc_packanimal_feces",
+      "atmosphereStimulateCanMove": false,
+      "autoPreloadMontages": false,
+      "battleAnim": {
+        "tagId": 0
+      },
+      "battleData": {
+        "activeSkillId": [],
+        "battleShapeData": {
+          "_center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_centerXKey": null,
+          "_centerYKey": null,
+          "_centerZKey": null,
+          "_extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_extentXKey": null,
+          "_extentYKey": null,
+          "_extentZKey": null,
+          "_height": 0.0,
+          "_heightKey": null,
+          "_radius": 0.0,
+          "_radiusKey": null,
+          "_rotationOffset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_shape": 0,
+          "_useCenterKey": false,
+          "_useExtentKey": false
+        },
+        "blackboard": [],
+        "passiveSkillId": []
+      },
+      "battleDataOverride": false,
+      "belongStoryZoneId": 0,
+      "blurPriority": 0,
+      "collisionEnable": false,
+      "confrontAnim": {
+        "tagId": 0
+      },
+      "controlByLevelScript": true,
+      "defaultActivePatrol": true,
+      "defaultEmotion": {
+        "tagId": 0
+      },
+      "defaultFacialAnim": {
+        "tagId": 0
+      },
+      "defaultInteractText": {
+        "key": "lang_int_pet_livstock"
+      },
+      "defaultMontage": {
+        "tagId": 0
+      },
+      "defaultMontageMaskType": 0,
+      "disableDowngrade": false,
+      "disableEmotion": false,
+      "doPatrol": true,
+      "doStim": false,
+      "enableCloth": false,
+      "enableDialogLookAtCapability": true,
+      "enableDownGradeSpIdle": false,
+      "enableMaxPotentialOnCreate": false,
+      "enableMorph": false,
+      "entityAttractData": null,
+      "envTalkIds": [],
+      "envTalkOdd": [],
+      "envTalkOverrideNpc": true,
+      "envTalkTriggerDistance": -1.0,
+      "hideHeadLabel": false,
+      "hideHeadName": false,
+      "hitData": null,
+      "idleBreakTags": [],
+      "ifOverrideFaction": false,
+      "ifOverrideNpcName": false,
+      "ifOverrideTitle": false,
+      "ignoreBattleReturn": false,
+      "initPatrolIndex": 0,
+      "interactionIcon": "fertilization_int_icon",
+      "interactRangeType": 0,
+      "isOverriderBlur": false,
+      "linkedChairId": 0,
+      "lookAt": true,
+      "montageState": 1,
+      "needBattleRot": false,
+      "needBlurCheck": false,
+      "needConfrontRot": false,
+      "normalIdle2SpidleTime": 0.949999988079071,
+      "notifyInteractEvent": true,
+      "npcAbility": null,
+      "npcFaction": "",
+      "npcGroupId": "",
+      "npcId": "npc_obj_livstock_hs_04_map02_lv001_data_sub_animal_v1d0_gameplay_001",
+      "npcName": "",
+      "npcPatrolGroupId": 0,
+      "npcTitle": "",
+      "overrideBattleRot": false,
+      "overrideConfrontRot": false,
+      "overrideDefaultInteractIcon": false,
+      "overrideDefaultInteractText": true,
+      "overrideHeadLabel": "",
+      "overrideInteractRange": false,
+      "overrideMontageState": false,
+      "overrideNpcFactionId": {
+        "key": null
+      },
+      "overrideNpcNameId": {
+        "key": null
+      },
+      "overrideNpcTitleId": {
+        "key": null
+      },
+      "overrideSpIdleConfig": false,
+      "patrolCfgType": 0,
+      "patrolId_New": 380000,
+      "preloadMontages": [],
+      "restaurantRole": 0,
+      "spIdle2normalIdleTime": 0.949999988079071,
+      "spIdleRandomWaitTimeMax": 8.0,
+      "spIdleRandomWaitTimeMin": 3.0,
+      "stimulateKey": "Default",
+      "templateDataId": "npc_obj_livstock_hs_04",
+      "type": 2,
+      "clusterId": null,
+      "defaultProxyState": 1,
+      "enableNpcMultiState": false,
+      "exDatas": null,
+      "forceEnableMorph": false,
+      "hideBubble": false,
+      "hidePopupExpression": false,
+      "ifOverrideHeadIcon": false,
+      "lazyDestroy": false,
+      "lazyDestroyCoexist": false,
+      "lazyDestroyEnvTalkData": {
+        "envTalkIds": [],
+        "envTalkOdd": [],
+        "envTalkOverrideNpc": true
+      },
+      "lazyDestroyOverrideDialogId": null,
+      "lazyDestroyPatrolId": 0,
+      "lazyDestroyStartPatrol": false,
+      "levelId": "",
+      "needWayPoint": false,
+      "npcGamePlayDataKeyList": null,
+      "npcInfoData": null,
+      "npcRuntimeData": null,
+      "overrideAbilitySo": null,
+      "overrideAIBehaviorDataDictionary": null,
+      "overrideAudio": false,
+      "overrideAvatarTempletSo": null,
+      "overrideGamePlayData": false,
+      "overrideHeadIcon": null,
+      "overrideInitAudioId": {
+        "_id": 0
+      },
+      "overrideLabel": false,
+      "overrideTemplateAi": false,
+      "overrideTemplateAI": false,
+      "proxyId": "",
+      "sameShapeGroupId": 0,
+      "stateMontageConfigs": [],
+      "subDataParentId": 0
+    },
+    {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 0,
+      "createState": 0,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "npc_obj_livstock_hs_04_map02_lv001_data_sub_animal_v1d0_gameplay_002",
+      "entityType": 256,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 10100380002,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -867.905029296875,
+        "y": 232.95899963378906,
+        "z": -1291.9329833984375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 152.10000610351562,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "additionalSRConfigIds": null,
+      "aiCfg": "aiconf_npc_packanimal_feces",
+      "atmosphereStimulateCanMove": false,
+      "autoPreloadMontages": false,
+      "battleAnim": {
+        "tagId": 0
+      },
+      "battleData": {
+        "activeSkillId": [],
+        "battleShapeData": {
+          "_center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_centerXKey": null,
+          "_centerYKey": null,
+          "_centerZKey": null,
+          "_extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_extentXKey": null,
+          "_extentYKey": null,
+          "_extentZKey": null,
+          "_height": 0.0,
+          "_heightKey": null,
+          "_radius": 0.0,
+          "_radiusKey": null,
+          "_rotationOffset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_shape": 0,
+          "_useCenterKey": false,
+          "_useExtentKey": false
+        },
+        "blackboard": [],
+        "passiveSkillId": []
+      },
+      "battleDataOverride": false,
+      "belongStoryZoneId": 0,
+      "blurPriority": 0,
+      "collisionEnable": false,
+      "confrontAnim": {
+        "tagId": 0
+      },
+      "controlByLevelScript": true,
+      "defaultActivePatrol": true,
+      "defaultEmotion": {
+        "tagId": 0
+      },
+      "defaultFacialAnim": {
+        "tagId": 0
+      },
+      "defaultInteractText": {
+        "key": "lang_int_pet_livstock"
+      },
+      "defaultMontage": {
+        "tagId": 103573126
+      },
+      "defaultMontageMaskType": 0,
+      "disableDowngrade": false,
+      "disableEmotion": false,
+      "doPatrol": true,
+      "doStim": false,
+      "enableCloth": false,
+      "enableDialogLookAtCapability": true,
+      "enableDownGradeSpIdle": false,
+      "enableMaxPotentialOnCreate": false,
+      "enableMorph": false,
+      "entityAttractData": null,
+      "envTalkIds": [],
+      "envTalkOdd": [],
+      "envTalkOverrideNpc": true,
+      "envTalkTriggerDistance": -1.0,
+      "hideHeadLabel": false,
+      "hideHeadName": false,
+      "hitData": null,
+      "idleBreakTags": [],
+      "ifOverrideFaction": false,
+      "ifOverrideNpcName": false,
+      "ifOverrideTitle": false,
+      "ignoreBattleReturn": false,
+      "initPatrolIndex": 0,
+      "interactionIcon": "fertilization_int_icon",
+      "interactRangeType": 0,
+      "isOverriderBlur": false,
+      "linkedChairId": 0,
+      "lookAt": true,
+      "montageState": 1,
+      "needBattleRot": false,
+      "needBlurCheck": false,
+      "needConfrontRot": false,
+      "normalIdle2SpidleTime": 0.949999988079071,
+      "notifyInteractEvent": true,
+      "npcAbility": null,
+      "npcFaction": "",
+      "npcGroupId": "",
+      "npcId": "npc_obj_livstock_hs_04_map02_lv001_data_sub_animal_v1d0_gameplay_002",
+      "npcName": "",
+      "npcPatrolGroupId": 0,
+      "npcTitle": "",
+      "overrideBattleRot": false,
+      "overrideConfrontRot": false,
+      "overrideDefaultInteractIcon": false,
+      "overrideDefaultInteractText": true,
+      "overrideHeadLabel": "",
+      "overrideInteractRange": false,
+      "overrideMontageState": false,
+      "overrideNpcFactionId": {
+        "key": null
+      },
+      "overrideNpcNameId": {
+        "key": null
+      },
+      "overrideNpcTitleId": {
+        "key": null
+      },
+      "overrideSpIdleConfig": false,
+      "patrolCfgType": 1,
+      "patrolId_New": 0,
+      "preloadMontages": [],
+      "restaurantRole": 0,
+      "spIdle2normalIdleTime": 0.949999988079071,
+      "spIdleRandomWaitTimeMax": 8.0,
+      "spIdleRandomWaitTimeMin": 3.0,
+      "stimulateKey": "Default",
+      "templateDataId": "npc_obj_livstock_hs_04",
+      "type": 2,
+      "clusterId": null,
+      "defaultProxyState": 1,
+      "enableNpcMultiState": false,
+      "exDatas": null,
+      "forceEnableMorph": false,
+      "hideBubble": false,
+      "hidePopupExpression": false,
+      "ifOverrideHeadIcon": false,
+      "lazyDestroy": false,
+      "lazyDestroyCoexist": false,
+      "lazyDestroyEnvTalkData": {
+        "envTalkIds": [],
+        "envTalkOdd": [],
+        "envTalkOverrideNpc": true
+      },
+      "lazyDestroyOverrideDialogId": null,
+      "lazyDestroyPatrolId": 0,
+      "lazyDestroyStartPatrol": false,
+      "levelId": "",
+      "needWayPoint": false,
+      "npcGamePlayDataKeyList": null,
+      "npcInfoData": null,
+      "npcRuntimeData": null,
+      "overrideAbilitySo": null,
+      "overrideAIBehaviorDataDictionary": null,
+      "overrideAudio": false,
+      "overrideAvatarTempletSo": null,
+      "overrideGamePlayData": false,
+      "overrideHeadIcon": null,
+      "overrideInitAudioId": {
+        "_id": 0
+      },
+      "overrideLabel": false,
+      "overrideTemplateAi": false,
+      "overrideTemplateAI": false,
+      "proxyId": "",
+      "sameShapeGroupId": 0,
+      "stateMontageConfigs": [],
+      "subDataParentId": 0
+    }
+  ],
+  "patrols": [],
+  "predefinedParams": [],
+  "riftVolumes": [],
+  "safeZone": {
+    "boxes": []
+  },
+  "sceneId": "map02_lv001",
+  "sludgeDatas": [],
+  "spawners": [],
+  "specificData": null,
+  "splines": [],
+  "waterVolumes": [],
+  "worldWayPointData": []
+}

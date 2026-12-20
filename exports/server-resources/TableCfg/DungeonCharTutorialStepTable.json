@@ -1,0 +1,6206 @@
+{
+  "camille_stage_3_step_01": {
+    "iconDesc": {
+      "id": 2369005115771395892,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3106855354652272702,
+      "text": null
+    },
+    "stepIcon": "icon_skill_camille_01",
+    "stepId": "camille_stage_3_step_01"
+  },
+  "aurora_stage_1_step_02": {
+    "iconDesc": {
+      "id": -3646633132281642298,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 567305532369194338,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "aurora_stage_1_step_02"
+  },
+  "camille_stage_4_step_01": {
+    "iconDesc": {
+      "id": -2937376210427214633,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3649932504467334729,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_camille_01",
+    "stepId": "camille_stage_4_step_01"
+  },
+  "camille_stage_4_step_02": {
+    "iconDesc": {
+      "id": 4867418509932052575,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1662182203003578664,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_camille_01",
+    "stepId": "camille_stage_4_step_02"
+  },
+  "camille_stage_4_step_03": {
+    "iconDesc": {
+      "id": 676870731614842942,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6423780411151946644,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pelica_01",
+    "stepId": "camille_stage_4_step_03"
+  },
+  "sweetpie_stage_6_step_02": {
+    "iconDesc": {
+      "id": -6208135293631044839,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6759894567875439039,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "sweetpie_stage_6_step_02"
+  },
+  "wulfa_stage_2_step_01": {
+    "iconDesc": {
+      "id": 5393886952735777782,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2784698189764571675,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wulfa_01",
+    "stepId": "wulfa_stage_2_step_01"
+  },
+  "wulfa_stage_2_step_02": {
+    "iconDesc": {
+      "id": -8204146161302385863,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -992695590553706553,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wulfa_01",
+    "stepId": "wulfa_stage_2_step_02"
+  },
+  "aglina_stage_4_step_03": {
+    "iconDesc": {
+      "id": 1876790901230206711,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3184022314349771588,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "aglina_stage_4_step_03"
+  },
+  "minghe_stage_7_step_01": {
+    "iconDesc": {
+      "id": 557895166850086770,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6966089848657211753,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "minghe_stage_7_step_01"
+  },
+  "sweetpie_stage_4_step_01": {
+    "iconDesc": {
+      "id": -3983595792338400415,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4784274435404481915,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "sweetpie_stage_4_step_01"
+  },
+  "yvonne_stage_4_step_04": {
+    "iconDesc": {
+      "id": -3144144097768899019,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4655520885627609817,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_yvonne_01",
+    "stepId": "yvonne_stage_4_step_04"
+  },
+  "lizhiyan_stage_7_step_05": {
+    "iconDesc": {
+      "id": -3161886814055846441,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4678941924871214401,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_7_step_05"
+  },
+  "aglina_stage_3_step_01": {
+    "iconDesc": {
+      "id": 6591818298457383609,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5733281742081590854,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "aglina_stage_3_step_01"
+  },
+  "jsspsi_stage_3_step_01": {
+    "iconDesc": {
+      "id": -3706968196283826378,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1213688349054810862,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_3_step_01"
+  },
+  "laevat_stage_4_step_01": {
+    "iconDesc": {
+      "id": -1556499166414436965,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4757689254195907280,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "laevat_stage_4_step_01"
+  },
+  "pelica_stage_2_step_01": {
+    "iconDesc": {
+      "id": -8780019994557760522,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5039493813856339695,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "pelica_stage_2_step_01"
+  },
+  "pelica_stage_4_step_02": {
+    "iconDesc": {
+      "id": 7367230799553059152,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5181663360839478946,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "pelica_stage_4_step_02"
+  },
+  "wolfgd_stage_1_step_02": {
+    "iconDesc": {
+      "id": -2576653012017594619,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3829593890406792396,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "wolfgd_stage_1_step_02"
+  },
+  "mifu_stage_6_step_02": {
+    "iconDesc": {
+      "id": 3958017095619134410,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 242697253545167068,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_02",
+    "stepId": "mifu_stage_6_step_02"
+  },
+  "deepfin_stage_3_step_04": {
+    "iconDesc": {
+      "id": -6560408772988137188,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4372897137016209977,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_deepfin_01",
+    "stepId": "deepfin_stage_3_step_04"
+  },
+  "deepfin_stage_3_step_02": {
+    "iconDesc": {
+      "id": 2333690858719635434,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3347221452635677106,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "deepfin_stage_3_step_02"
+  },
+  "seraph_stage_4_step_01": {
+    "iconDesc": {
+      "id": 7953139395210047748,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7976649237689334067,
+      "text": null
+    },
+    "stepIcon": "icon_skill_seraph_01",
+    "stepId": "seraph_stage_4_step_01"
+  },
+  "deepfin_stage_3_step_03": {
+    "iconDesc": {
+      "id": 2839228733693126190,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1684769209801692967,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_whiten_01",
+    "stepId": "deepfin_stage_3_step_03"
+  },
+  "avywen_stage_1_step_04": {
+    "iconDesc": {
+      "id": -5296454756965328632,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2438562084693704786,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_1_step_04"
+  },
+  "zhuangfy_stage_4_step_01": {
+    "iconDesc": {
+      "id": 3531274227495548849,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1861555720820900249,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "zhuangfy_stage_4_step_01"
+  },
+  "deepfin_stage_3_step_01": {
+    "iconDesc": {
+      "id": 6361266604853332959,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6166781823925968998,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "deepfin_stage_3_step_01"
+  },
+  "seraph_stage_2_step_02": {
+    "iconDesc": {
+      "id": 946955136153082701,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4079394798693145371,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "seraph_stage_2_step_02"
+  },
+  "ikut_stage_1_step_01": {
+    "iconDesc": {
+      "id": 6281004269743372749,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -713831972694897530,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "ikut_stage_1_step_01"
+  },
+  "chen_stage_3_step_02": {
+    "iconDesc": {
+      "id": -6271278015141975925,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5442753179363509131,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "chen_stage_3_step_02"
+  },
+  "seraph_stage_4_step_04": {
+    "iconDesc": {
+      "id": -2288741954361485541,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6780307718992205387,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "seraph_stage_4_step_04"
+  },
+  "avywen_stage_1_step_03": {
+    "iconDesc": {
+      "id": 8790413965058249695,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6538456788723665648,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_1_step_03"
+  },
+  "minghe_stage_2_step_01": {
+    "iconDesc": {
+      "id": 2877184836290041629,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5879459953022796556,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_01",
+    "stepId": "minghe_stage_2_step_01"
+  },
+  "pelica_stage_1_step_01": {
+    "iconDesc": {
+      "id": 3196701568757913640,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4416923292007172724,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "pelica_stage_1_step_01"
+  },
+  "ikut_stage_2_step_01": {
+    "iconDesc": {
+      "id": -8740561912446669631,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6656393841536198258,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "ikut_stage_2_step_01"
+  },
+  "avywen_stage_3_step_03": {
+    "iconDesc": {
+      "id": 29468807689260061,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7040891071120222446,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_avywen_01",
+    "stepId": "avywen_stage_3_step_03"
+  },
+  "zhuangfy_stage_2_step_01": {
+    "iconDesc": {
+      "id": 6612996328338691508,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2517230639324546227,
+      "text": null
+    },
+    "stepIcon": "icon_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_2_step_01"
+  },
+  "jsspsi_stage_7_step_06": {
+    "iconDesc": {
+      "id": 3466926950577746747,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 9196020307686209889,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_7_step_06"
+  },
+  "liino_stage_2_step_01": {
+    "iconDesc": {
+      "id": -3793530803948066768,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3715480108045383566,
+      "text": null
+    },
+    "stepIcon": "icon_skill_liino_01",
+    "stepId": "liino_stage_2_step_01"
+  },
+  "avywen_stage_4_step_01": {
+    "iconDesc": {
+      "id": -492880826492778465,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4873313695676071941,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "avywen_stage_4_step_01"
+  },
+  "lifeng_stage_4_step_03": {
+    "iconDesc": {
+      "id": 5607030326572939455,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4544435868474751573,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lifeng_01",
+    "stepId": "lifeng_stage_4_step_03"
+  },
+  "laevat_stage_5_step_01": {
+    "iconDesc": {
+      "id": 4709414470275214228,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 49545391764111960,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "laevat_stage_5_step_01"
+  },
+  "aurora_stage_4_step_01": {
+    "iconDesc": {
+      "id": -1317915725536274950,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -350228335151397637,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_aurora_01",
+    "stepId": "aurora_stage_4_step_01"
+  },
+  "lizhiyan_stage_8_step_02": {
+    "iconDesc": {
+      "id": 2151423860943044149,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8880230695878538362,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "lizhiyan_stage_8_step_02"
+  },
+  "minghe_stage_1_step_01": {
+    "iconDesc": {
+      "id": -1837499687605948701,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7288174871567511515,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "minghe_stage_1_step_01"
+  },
+  "ardelia_stage_3_step_01": {
+    "iconDesc": {
+      "id": 7954220894734446367,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4223900188324726612,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "ardelia_stage_3_step_01"
+  },
+  "mifu_stage_4_step_02": {
+    "iconDesc": {
+      "id": -4925708906046607459,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -547419244382446200,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_02",
+    "stepId": "mifu_stage_4_step_02"
+  },
+  "ardelia_stage_3_step_02": {
+    "iconDesc": {
+      "id": 7428266664734669288,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7493098644156522070,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_ardelia_01",
+    "stepId": "ardelia_stage_3_step_02"
+  },
+  "ardelia_stage_3_step_03": {
+    "iconDesc": {
+      "id": -9195356080023534416,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7267399516963309585,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ardelia_01",
+    "stepId": "ardelia_stage_3_step_03"
+  },
+  "ikut_stage_4_step_01": {
+    "iconDesc": {
+      "id": -7077377820677343372,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6430010166473440754,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_ikut_01",
+    "stepId": "ikut_stage_4_step_01"
+  },
+  "lizhiyan_stage_6_step_02": {
+    "iconDesc": {
+      "id": -3475924226089106643,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4337229076595448414,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_6_step_02"
+  },
+  "pograni_stage_2_step_02": {
+    "iconDesc": {
+      "id": -1001801122143745499,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4427437684902398511,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pograni_01",
+    "stepId": "pograni_stage_2_step_02"
+  },
+  "pograni_stage_2_step_01": {
+    "iconDesc": {
+      "id": 4209639360090395051,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2241919026021139667,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pograni_01",
+    "stepId": "pograni_stage_2_step_01"
+  },
+  "typhoea_stage_4_step_08": {
+    "iconDesc": {
+      "id": -3564400705214893545,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6650784227168342256,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_4_step_08"
+  },
+  "minghe_stage_7_step_02": {
+    "iconDesc": {
+      "id": 5453343028562155419,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -300842132604765560,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_minghe_01",
+    "stepId": "minghe_stage_7_step_02"
+  },
+  "seraph_stage_1_step_01": {
+    "iconDesc": {
+      "id": 8840842016728892424,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3273625184874914356,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "seraph_stage_1_step_01"
+  },
+  "zhuangfy_stage_1_step_04": {
+    "iconDesc": {
+      "id": 7778008144921421082,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5812448628102554761,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_1_step_04"
+  },
+  "pelica_stage_2_step_02": {
+    "iconDesc": {
+      "id": 1311688834161332434,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8849417829676904420,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "pelica_stage_2_step_02"
+  },
+  "typhoea_stage_4_step_02": {
+    "iconDesc": {
+      "id": 1659916140713145097,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4850487543442831165,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_bounda_01",
+    "stepId": "typhoea_stage_4_step_02"
+  },
+  "typhoea_stage_4_step_03": {
+    "iconDesc": {
+      "id": 8437422606501017589,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7334147566708947850,
+      "text": null
+    },
+    "stepIcon": "icon_skill_typhoea_01",
+    "stepId": "typhoea_stage_4_step_03"
+  },
+  "jsspsi_stage_1_step_03": {
+    "iconDesc": {
+      "id": 4989736180547239318,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4378875343812031837,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "jsspsi_stage_1_step_03"
+  },
+  "typhoea_stage_4_step_01": {
+    "iconDesc": {
+      "id": -2741321245096552584,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4861235594667999309,
+      "text": null
+    },
+    "stepIcon": "icon_skill_bounda_01",
+    "stepId": "typhoea_stage_4_step_01"
+  },
+  "tangtang_stage_5_step_03": {
+    "iconDesc": {
+      "id": 5746244836996750440,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -21694735202987120,
+      "text": null
+    },
+    "stepIcon": "icon_skill_tangtang_01",
+    "stepId": "tangtang_stage_5_step_03"
+  },
+  "typhoea_stage_4_step_06": {
+    "iconDesc": {
+      "id": -2437672601315020926,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4268774677141839868,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_4_step_06"
+  },
+  "seraph_stage_1_step_04": {
+    "iconDesc": {
+      "id": 8581263579088804353,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5862942564072348454,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "seraph_stage_1_step_04"
+  },
+  "sweetpie_stage_1_step_01": {
+    "iconDesc": {
+      "id": 6521678688615285947,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4387761136139855689,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "sweetpie_stage_1_step_01"
+  },
+  "typhoea_stage_4_step_07": {
+    "iconDesc": {
+      "id": -8689965968658658190,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7708319344506578486,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_4_step_07"
+  },
+  "typhoea_stage_4_step_04": {
+    "iconDesc": {
+      "id": -4641399563973081514,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -522924149758332031,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_4_step_04"
+  },
+  "endmin_stage_1_step_01": {
+    "iconDesc": {
+      "id": 4828775365412628222,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7907710704462135092,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_1_step_01"
+  },
+  "typhoea_stage_4_step_05": {
+    "iconDesc": {
+      "id": 255235913511676082,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1739316635357744737,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_4_step_05"
+  },
+  "zhuangfy_stage_4_step_02": {
+    "iconDesc": {
+      "id": 6754216430277981497,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5366363546924061336,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_4_step_02"
+  },
+  "endmin_stage_3_step_01": {
+    "iconDesc": {
+      "id": -8614274896093104448,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5307517286755538752,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_3_step_01"
+  },
+  "liino_stage_1_step_01": {
+    "iconDesc": {
+      "id": -7808411854872941092,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8665721013434611610,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "liino_stage_1_step_01"
+  },
+  "tangtang_stage_2_step_01": {
+    "iconDesc": {
+      "id": -515377699127690334,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3724164453882547445,
+      "text": null
+    },
+    "stepIcon": "icon_skill_tangtang_01",
+    "stepId": "tangtang_stage_2_step_01"
+  },
+  "yvonne_stage_3_step_02": {
+    "iconDesc": {
+      "id": 1064123764351874535,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2976901947183183854,
+      "text": null
+    },
+    "stepIcon": "icon_skill_yvonne_01",
+    "stepId": "yvonne_stage_3_step_02"
+  },
+  "lastrite_stage_5_step_02": {
+    "iconDesc": {
+      "id": 9002254184023957545,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4752636556818753557,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "lastrite_stage_5_step_02"
+  },
+  "liino_stage_1_step_02": {
+    "iconDesc": {
+      "id": 1734655534759841090,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8359029636228790383,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "liino_stage_1_step_02"
+  },
+  "seraph_stage_3_step_04": {
+    "iconDesc": {
+      "id": 8783867476243982144,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4432148969940969714,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "seraph_stage_3_step_04"
+  },
+  "liino_stage_1_step_03": {
+    "iconDesc": {
+      "id": 6783023653879673478,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3780130221155021071,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "liino_stage_1_step_03"
+  },
+  "zhuangfy_stage_3_step_02": {
+    "iconDesc": {
+      "id": 8182468481276165340,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4405765919863653927,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "zhuangfy_stage_3_step_02"
+  },
+  "liino_stage_1_step_04": {
+    "iconDesc": {
+      "id": -7550928721854974526,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1333970499266195467,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "liino_stage_1_step_04"
+  },
+  "liino_stage_1_step_05": {
+    "iconDesc": {
+      "id": -8551637865748085231,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6790329809641899289,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "liino_stage_1_step_05"
+  },
+  "wulfa_stage_3_step_04": {
+    "iconDesc": {
+      "id": -8202966479667471377,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8550806270905702047,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_wulfa_01",
+    "stepId": "wulfa_stage_3_step_04"
+  },
+  "aglina_stage_2_step_02": {
+    "iconDesc": {
+      "id": -7524030526755678152,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 158754167850565380,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "aglina_stage_2_step_02"
+  },
+  "minghe_stage_1_step_04": {
+    "iconDesc": {
+      "id": 3370257946067680324,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6530896714142898959,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "minghe_stage_1_step_04"
+  },
+  "wulfa_stage_3_step_01": {
+    "iconDesc": {
+      "id": -7694372061307788563,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6268577527334611204,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "wulfa_stage_3_step_01"
+  },
+  "wulfa_stage_3_step_03": {
+    "iconDesc": {
+      "id": 2125366374101449195,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1781484273957588821,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_wulfa_01",
+    "stepId": "wulfa_stage_3_step_03"
+  },
+  "seraph_stage_3_step_01": {
+    "iconDesc": {
+      "id": 2442452772609091783,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 884806204630428263,
+      "text": null
+    },
+    "stepIcon": "icon_skill_seraph_01",
+    "stepId": "seraph_stage_3_step_01"
+  },
+  "wulfa_stage_3_step_02": {
+    "iconDesc": {
+      "id": 8851880549472192934,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5612415876022768928,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wulfa_01",
+    "stepId": "wulfa_stage_3_step_02"
+  },
+  "tangtang_stage_1_step_01": {
+    "iconDesc": {
+      "id": -7947033580371828469,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2753283355290109764,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "tangtang_stage_1_step_01"
+  },
+  "zhuangfy_stage_5_step_02": {
+    "iconDesc": {
+      "id": 8586027616328275423,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1228736775694657348,
+      "text": null
+    },
+    "stepIcon": "icon_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_5_step_02"
+  },
+  "lastrite_stage_3_step_01": {
+    "iconDesc": {
+      "id": -706992943862840114,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6017454192472162425,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lastrite_01",
+    "stepId": "lastrite_stage_3_step_01"
+  },
+  "lifeng_stage_4_step_02": {
+    "iconDesc": {
+      "id": 4922830342632916208,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 809575308585841421,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lifeng_stage_4_step_02"
+  },
+  "tangtang_stage_1_step_05": {
+    "iconDesc": {
+      "id": 5744636304619581283,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6211236412166597019,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "tangtang_stage_1_step_05"
+  },
+  "minghe_stage_3_step_01": {
+    "iconDesc": {
+      "id": 3463108435378532337,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3511753223847763168,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_01",
+    "stepId": "minghe_stage_3_step_01"
+  },
+  "pelica_stage_3_step_02": {
+    "iconDesc": {
+      "id": 5466602353670259435,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4356170607831102641,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "pelica_stage_3_step_02"
+  },
+  "deepfin_stage_2_step_02": {
+    "iconDesc": {
+      "id": -8204677430365107006,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4312078542118082651,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "deepfin_stage_2_step_02"
+  },
+  "endmin_stage_4_step_01": {
+    "iconDesc": {
+      "id": -6771993561511808726,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8950605024515332019,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_4_step_01"
+  },
+  "deepfin_stage_2_step_01": {
+    "iconDesc": {
+      "id": 6223376934815042354,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7821987110735846418,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "deepfin_stage_2_step_01"
+  },
+  "laevat_stage_2_step_01": {
+    "iconDesc": {
+      "id": 7367723840770960778,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2342031844246127844,
+      "text": null
+    },
+    "stepIcon": "icon_skill_laevat_01",
+    "stepId": "laevat_stage_2_step_01"
+  },
+  "lastrite_stage_1_step_04": {
+    "iconDesc": {
+      "id": 262411216598687595,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6903164237755629991,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "lastrite_stage_1_step_04"
+  },
+  "lifeng_stage_4_step_05": {
+    "iconDesc": {
+      "id": -4527559609400323868,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4659030285154100338,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "lifeng_stage_4_step_05"
+  },
+  "lifeng_stage_1_step_01": {
+    "iconDesc": {
+      "id": 5680145262681354523,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -65488100305694429,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lifeng_stage_1_step_01"
+  },
+  "zhuangfy_stage_5_step_05": {
+    "iconDesc": {
+      "id": -7180047798993996672,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4049082670518766091,
+      "text": null
+    },
+    "stepIcon": "icon_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_5_step_05"
+  },
+  "pograni_stage_1_step_05": {
+    "iconDesc": {
+      "id": 867074395277857833,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5672325432056474288,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pograni_stage_1_step_05"
+  },
+  "liino_stage_5_step_01": {
+    "iconDesc": {
+      "id": 4944366224158711706,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6074509083362753987,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_liino_01",
+    "stepId": "liino_stage_5_step_01"
+  },
+  "pograni_stage_1_step_04": {
+    "iconDesc": {
+      "id": -5882542015884638446,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1767396528812056214,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pograni_stage_1_step_04"
+  },
+  "liino_stage_5_step_02": {
+    "iconDesc": {
+      "id": 5747661106429512920,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7787537090900592115,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pelica_01",
+    "stepId": "liino_stage_5_step_02"
+  },
+  "endmin_stage_1_step_05": {
+    "iconDesc": {
+      "id": 723223423083153333,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7935217575753492158,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_1_step_05"
+  },
+  "lastrite_stage_1_step_01": {
+    "iconDesc": {
+      "id": -4031937179155449354,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7992061808494163869,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "lastrite_stage_1_step_01"
+  },
+  "pograni_stage_1_step_01": {
+    "iconDesc": {
+      "id": -1399491243136217152,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2133684101444475530,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pograni_stage_1_step_01"
+  },
+  "sweetpie_stage_1_step_05": {
+    "iconDesc": {
+      "id": 4459939702794370702,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7631643133417517761,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "sweetpie_stage_1_step_05"
+  },
+  "wolfgd_stage_2_step_01": {
+    "iconDesc": {
+      "id": 3079889765541281324,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1776501690328329626,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "wolfgd_stage_2_step_01"
+  },
+  "pograni_stage_1_step_03": {
+    "iconDesc": {
+      "id": 2380696079801556399,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8893004310493586398,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pograni_stage_1_step_03"
+  },
+  "azrila_stage_3_step_02": {
+    "iconDesc": {
+      "id": -471311427497619068,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1235173142898653854,
+      "text": null
+    },
+    "stepIcon": "icon_skill_azrila_01",
+    "stepId": "azrila_stage_3_step_02"
+  },
+  "pograni_stage_1_step_02": {
+    "iconDesc": {
+      "id": -1206587499328619399,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2738384874673196167,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pograni_stage_1_step_02"
+  },
+  "laevat_stage_1_step_03": {
+    "iconDesc": {
+      "id": 3106294888786662117,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7536327401914818762,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_1_step_03"
+  },
+  "purrche_stage_3_step_02": {
+    "iconDesc": {
+      "id": 6462021783680908242,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2873767572192709798,
+      "text": null
+    },
+    "stepIcon": "icon_skill_purrche_02",
+    "stepId": "purrche_stage_3_step_02"
+  },
+  "zhuangfy_stage_3_step_03": {
+    "iconDesc": {
+      "id": -7552389279409056288,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7860645953202766680,
+      "text": null
+    },
+    "stepIcon": "icon_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_3_step_03"
+  },
+  "lastrite_stage_5_step_01": {
+    "iconDesc": {
+      "id": 6975396013405178860,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6031035143803388621,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lastrite_01",
+    "stepId": "lastrite_stage_5_step_01"
+  },
+  "purrche_stage_3_step_01": {
+    "iconDesc": {
+      "id": -5624800943041357602,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7328990365337913023,
+      "text": null
+    },
+    "stepIcon": "icon_skill_purrche_01",
+    "stepId": "purrche_stage_3_step_01"
+  },
+  "aglina_stage_1_step_01": {
+    "iconDesc": {
+      "id": 7413610636532593670,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5254493601069874126,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "aglina_stage_1_step_01"
+  },
+  "seraph_stage_1_step_05": {
+    "iconDesc": {
+      "id": 9192975376958792716,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4940046691787843090,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "seraph_stage_1_step_05"
+  },
+  "minghe_stage_4_step_03": {
+    "iconDesc": {
+      "id": 3622401403836160640,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2263969935139336052,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_02",
+    "stepId": "minghe_stage_4_step_03"
+  },
+  "endmin_stage_1_step_02": {
+    "iconDesc": {
+      "id": 4493175463405860583,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8567858559983794482,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_1_step_02"
+  },
+  "jsspsi_stage_1_step_04": {
+    "iconDesc": {
+      "id": -689906506047356484,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5081937252150709143,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "jsspsi_stage_1_step_04"
+  },
+  "yvonne_stage_3_step_03": {
+    "iconDesc": {
+      "id": 6989871529391065121,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1528630120675497676,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_3_step_03"
+  },
+  "minghe_stage_1_step_05": {
+    "iconDesc": {
+      "id": 855220040960706927,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8087198952011130639,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "minghe_stage_1_step_05"
+  },
+  "minghe_stage_5_step_01": {
+    "iconDesc": {
+      "id": 122058419160786056,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4068199165449250300,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_01",
+    "stepId": "minghe_stage_5_step_01"
+  },
+  "lifeng_stage_1_step_03": {
+    "iconDesc": {
+      "id": -7966919919366848596,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2294241563385091764,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lifeng_stage_1_step_03"
+  },
+  "lizhiyan_stage_6_step_01": {
+    "iconDesc": {
+      "id": -2270903857016493605,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5927940378046273751,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_6_step_01"
+  },
+  "laevat_stage_5_step_05": {
+    "iconDesc": {
+      "id": -136877499980184845,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5830453421021244560,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_laevat_01",
+    "stepId": "laevat_stage_5_step_05"
+  },
+  "mifu_stage_4_step_01": {
+    "iconDesc": {
+      "id": 7609222637759296292,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3901790649526920338,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_01",
+    "stepId": "mifu_stage_4_step_01"
+  },
+  "lifeng_stage_2_step_02": {
+    "iconDesc": {
+      "id": 5662716876503584724,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3786368807171301797,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lifeng_01",
+    "stepId": "lifeng_stage_2_step_02"
+  },
+  "tangtang_stage_1_step_04": {
+    "iconDesc": {
+      "id": 4703351196689153675,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3736088707923932608,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "tangtang_stage_1_step_04"
+  },
+  "laevat_stage_3_step_01": {
+    "iconDesc": {
+      "id": 2199277858832372612,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5978380227820828440,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "laevat_stage_3_step_01"
+  },
+  "purrche_stage_7_step_02": {
+    "iconDesc": {
+      "id": 8876047076069947422,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3866840212363361246,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pelica_01",
+    "stepId": "purrche_stage_7_step_02"
+  },
+  "purrche_stage_7_step_01": {
+    "iconDesc": {
+      "id": 1264986016385239828,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3008387659219210769,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_purrche_01",
+    "stepId": "purrche_stage_7_step_01"
+  },
+  "typhoea_stage_3_step_05": {
+    "iconDesc": {
+      "id": -5060337120002322334,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6421856709761715000,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_3_step_05"
+  },
+  "avywen_stage_4_step_02": {
+    "iconDesc": {
+      "id": -6026538202024914251,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1235450122831966028,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_4_step_02"
+  },
+  "typhoea_stage_3_step_04": {
+    "iconDesc": {
+      "id": 426618857540409375,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7092079958314973972,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_3_step_04"
+  },
+  "lastrite_stage_3_step_03": {
+    "iconDesc": {
+      "id": 7624012183864938106,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4199416868233996819,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "lastrite_stage_3_step_03"
+  },
+  "typhoea_stage_3_step_06": {
+    "iconDesc": {
+      "id": -3674143176815623875,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2498581938662114640,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_3_step_06"
+  },
+  "typhoea_stage_3_step_01": {
+    "iconDesc": {
+      "id": 3225902290845485143,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3100633959340642390,
+      "text": null
+    },
+    "stepIcon": "icon_skill_typhoea_01",
+    "stepId": "typhoea_stage_3_step_01"
+  },
+  "avywen_stage_3_step_02": {
+    "iconDesc": {
+      "id": -7439922266730699571,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5789313503353204390,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_3_step_02"
+  },
+  "ikut_stage_1_step_05": {
+    "iconDesc": {
+      "id": -4223903581754577793,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7826268654183421181,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "ikut_stage_1_step_05"
+  },
+  "tangtang_stage_1_step_03": {
+    "iconDesc": {
+      "id": 8079551697255309436,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3229881687789661883,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "tangtang_stage_1_step_03"
+  },
+  "zhuangfy_stage_5_step_04": {
+    "iconDesc": {
+      "id": 108326012266444377,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2167994997701949888,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_5_step_04"
+  },
+  "sweetpie_stage_5_step_01": {
+    "iconDesc": {
+      "id": 5463216722699961471,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5022105159125096243,
+      "text": null
+    },
+    "stepIcon": "icon_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_5_step_01"
+  },
+  "typhoea_stage_3_step_03": {
+    "iconDesc": {
+      "id": 7354416282676146325,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6923457695172172832,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_3_step_03"
+  },
+  "lastrite_stage_4_step_04": {
+    "iconDesc": {
+      "id": 3915262870259540525,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3931306638894741030,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lastrite_01",
+    "stepId": "lastrite_stage_4_step_04"
+  },
+  "typhoea_stage_3_step_02": {
+    "iconDesc": {
+      "id": 6684999722437760650,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 9117344304875248965,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_3_step_02"
+  },
+  "tangtang_stage_3_step_02": {
+    "iconDesc": {
+      "id": 8921505462911878578,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4654506695171170942,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_tangtang_01",
+    "stepId": "tangtang_stage_3_step_02"
+  },
+  "deepfin_stage_1_step_04": {
+    "iconDesc": {
+      "id": 18223007176748696,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8004606181200542632,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "deepfin_stage_1_step_04"
+  },
+  "deepfin_stage_1_step_05": {
+    "iconDesc": {
+      "id": 2737500966588124988,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2634054828186622538,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "deepfin_stage_1_step_05"
+  },
+  "lastrite_stage_1_step_02": {
+    "iconDesc": {
+      "id": 6380232760593769621,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -256785921570516060,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "lastrite_stage_1_step_02"
+  },
+  "seraph_stage_4_step_05": {
+    "iconDesc": {
+      "id": 2497391800247376113,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8092475152223737679,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_seraph_01",
+    "stepId": "seraph_stage_4_step_05"
+  },
+  "dapan_stage_4_step_02": {
+    "iconDesc": {
+      "id": -4168444291315656627,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2003643035882898892,
+      "text": null
+    },
+    "stepIcon": "icon_skill_dapan_01",
+    "stepId": "dapan_stage_4_step_02"
+  },
+  "dapan_stage_4_step_03": {
+    "iconDesc": {
+      "id": -143978170919550237,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1829775167621577895,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_dapan_01",
+    "stepId": "dapan_stage_4_step_03"
+  },
+  "deepfin_stage_1_step_01": {
+    "iconDesc": {
+      "id": -5753493068329842205,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5557045262235943016,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "deepfin_stage_1_step_01"
+  },
+  "deepfin_stage_1_step_02": {
+    "iconDesc": {
+      "id": 3593363208617033471,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7118564592792608086,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "deepfin_stage_1_step_02"
+  },
+  "dapan_stage_4_step_01": {
+    "iconDesc": {
+      "id": -6814273486745964987,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3618097758692942677,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "dapan_stage_4_step_01"
+  },
+  "deepfin_stage_1_step_03": {
+    "iconDesc": {
+      "id": 1996681525361102339,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2589514241619882669,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "deepfin_stage_1_step_03"
+  },
+  "chen_stage_4_step_02": {
+    "iconDesc": {
+      "id": 1586045796980634657,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 9058163232370270844,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "chen_stage_4_step_02"
+  },
+  "dapan_stage_4_step_04": {
+    "iconDesc": {
+      "id": -405084904225879908,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8380228112878322461,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_dapan_01",
+    "stepId": "dapan_stage_4_step_04"
+  },
+  "sweetpie_stage_1_step_03": {
+    "iconDesc": {
+      "id": -3101772604031482870,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6523591986826852767,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "sweetpie_stage_1_step_03"
+  },
+  "wolfgd_stage_3_step_02": {
+    "iconDesc": {
+      "id": -8119472201211186916,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3436759083597482618,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_3_step_02"
+  },
+  "jsspsi_stage_6_step_01": {
+    "iconDesc": {
+      "id": 4970674523231996822,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2420348474892541059,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_6_step_01"
+  },
+  "jsspsi_stage_1_step_05": {
+    "iconDesc": {
+      "id": 3729850385129999387,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4940818275232197255,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "jsspsi_stage_1_step_05"
+  },
+  "jsspsi_stage_4_step_02": {
+    "iconDesc": {
+      "id": -685802154992674419,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5763739429572887978,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_02",
+    "stepId": "jsspsi_stage_4_step_02"
+  },
+  "mifu_stage_1_step_03": {
+    "iconDesc": {
+      "id": 1267923562454214889,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6051088409898490593,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "mifu_stage_1_step_03"
+  },
+  "aglina_stage_3_step_02": {
+    "iconDesc": {
+      "id": 5846760464037513268,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8112678696769491630,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "aglina_stage_3_step_02"
+  },
+  "ardelia_stage_2_step_01": {
+    "iconDesc": {
+      "id": -8297903716825879468,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 497846896639880156,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ardelia_01",
+    "stepId": "ardelia_stage_2_step_01"
+  },
+  "aglina_stage_4_step_02": {
+    "iconDesc": {
+      "id": 7240794818164245881,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8303212968490087030,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "aglina_stage_4_step_02"
+  },
+  "purrche_stage_4_step_01": {
+    "iconDesc": {
+      "id": -7380832263374189553,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1805190950578775600,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_purrche_01",
+    "stepId": "purrche_stage_4_step_01"
+  },
+  "sweetpie_stage_6_step_03": {
+    "iconDesc": {
+      "id": 5659633872294650980,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3078922752545301452,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_6_step_03"
+  },
+  "lizhiyan_stage_8_step_01": {
+    "iconDesc": {
+      "id": 7050813975613491264,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2317305540738257918,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lizhiyan_02",
+    "stepId": "lizhiyan_stage_8_step_01"
+  },
+  "yvonne_stage_5_step_01": {
+    "iconDesc": {
+      "id": -2587873494623910757,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5619935671419890728,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_yvonne_01",
+    "stepId": "yvonne_stage_5_step_01"
+  },
+  "yvonne_stage_4_step_02": {
+    "iconDesc": {
+      "id": 6865798155255611124,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -422015336710272570,
+      "text": null
+    },
+    "stepIcon": "icon_skill_yvonne_01",
+    "stepId": "yvonne_stage_4_step_02"
+  },
+  "azrila_stage_1_step_04": {
+    "iconDesc": {
+      "id": 3105236010918034623,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -946875554284482526,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "azrila_stage_1_step_04"
+  },
+  "sweetpie_stage_6_step_04": {
+    "iconDesc": {
+      "id": 7763721288160023021,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3827971171576708513,
+      "text": null
+    },
+    "stepIcon": "icon_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_6_step_04"
+  },
+  "mifu_stage_3_step_04": {
+    "iconDesc": {
+      "id": 5063963445987867788,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 537251336746922122,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_02",
+    "stepId": "mifu_stage_3_step_04"
+  },
+  "avywen_stage_2_step_03": {
+    "iconDesc": {
+      "id": 1948028505983010111,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8867861095512236188,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_avywen_01",
+    "stepId": "avywen_stage_2_step_03"
+  },
+  "laevat_stage_3_step_02": {
+    "iconDesc": {
+      "id": -5773153949697408424,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3927676116216204315,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_3_step_02"
+  },
+  "laevat_stage_5_step_03": {
+    "iconDesc": {
+      "id": 8377467512737366383,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1230004272128520721,
+      "text": null
+    },
+    "stepIcon": "icon_skill_laevat_01",
+    "stepId": "laevat_stage_5_step_03"
+  },
+  "mifu_stage_5_step_05": {
+    "iconDesc": {
+      "id": -4892719573992705870,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8029726768887888859,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_03",
+    "stepId": "mifu_stage_5_step_05"
+  },
+  "jsspsi_stage_7_step_04": {
+    "iconDesc": {
+      "id": -451630098311320217,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4152763496750595561,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_7_step_04"
+  },
+  "avywen_stage_3_step_01": {
+    "iconDesc": {
+      "id": -1898834147538390353,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -512797365632307818,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "avywen_stage_3_step_01"
+  },
+  "tangtang_stage_4_step_03": {
+    "iconDesc": {
+      "id": 6330919567944665365,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2003875989162099560,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_tangtang_01",
+    "stepId": "tangtang_stage_4_step_03"
+  },
+  "yvonne_stage_1_step_05": {
+    "iconDesc": {
+      "id": 1156879296571294724,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -876651381501010416,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_1_step_05"
+  },
+  "deepfin_stage_4_step_01": {
+    "iconDesc": {
+      "id": 3796824475528051119,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7513958886631462237,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "deepfin_stage_4_step_01"
+  },
+  "ikut_stage_2_step_03": {
+    "iconDesc": {
+      "id": 2672125471016068862,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3048418027817880307,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_ikut_01",
+    "stepId": "ikut_stage_2_step_03"
+  },
+  "mifu_stage_5_step_02": {
+    "iconDesc": {
+      "id": -3974967376662900317,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7421108704087657803,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "mifu_stage_5_step_02"
+  },
+  "deepfin_stage_4_step_03": {
+    "iconDesc": {
+      "id": -3923812231870554657,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8081054273097345158,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_whiten_01",
+    "stepId": "deepfin_stage_4_step_03"
+  },
+  "pelica_stage_1_step_03": {
+    "iconDesc": {
+      "id": -2921745939311545444,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5188161675348848133,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "pelica_stage_1_step_03"
+  },
+  "deepfin_stage_4_step_02": {
+    "iconDesc": {
+      "id": -3310734153987791369,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7648551138945771138,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "deepfin_stage_4_step_02"
+  },
+  "lizhiyan_stage_4_step_02": {
+    "iconDesc": {
+      "id": 1809643929564971840,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7042359310929938154,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "lizhiyan_stage_4_step_02"
+  },
+  "avywen_stage_1_step_01": {
+    "iconDesc": {
+      "id": -740734106326953503,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1339194118056594852,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_1_step_01"
+  },
+  "deepfin_stage_4_step_05": {
+    "iconDesc": {
+      "id": 3979464777947300210,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5472862070921323608,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_deepfin_01",
+    "stepId": "deepfin_stage_4_step_05"
+  },
+  "jsspsi_stage_2_step_02": {
+    "iconDesc": {
+      "id": 286014357378809677,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3102897186678858999,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "jsspsi_stage_2_step_02"
+  },
+  "deepfin_stage_4_step_04": {
+    "iconDesc": {
+      "id": -2528949300370228091,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7305675716162593944,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_deepfin_01",
+    "stepId": "deepfin_stage_4_step_04"
+  },
+  "jsspsi_stage_7_step_01": {
+    "iconDesc": {
+      "id": 4177725022129873392,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1841909214827176058,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "jsspsi_stage_7_step_01"
+  },
+  "mifu_stage_3_step_03": {
+    "iconDesc": {
+      "id": 5580861560442973351,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4487136329150491704,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "mifu_stage_3_step_03"
+  },
+  "seraph_stage_4_step_06": {
+    "iconDesc": {
+      "id": 5465064121820570414,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4291617645923990698,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_seraph_01",
+    "stepId": "seraph_stage_4_step_06"
+  },
+  "pelica_stage_4_step_01": {
+    "iconDesc": {
+      "id": -1442745787382327286,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2260156424802541852,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pelica_stage_4_step_01"
+  },
+  "sweetpie_stage_2_step_02": {
+    "iconDesc": {
+      "id": 3032611966426702754,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1196845112621676729,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "sweetpie_stage_2_step_02"
+  },
+  "seraph_stage_4_step_03": {
+    "iconDesc": {
+      "id": -1042859259976515701,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7942213164858744856,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "seraph_stage_4_step_03"
+  },
+  "aurora_stage_3_step_01": {
+    "iconDesc": {
+      "id": 7453170146408044561,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4262298312207969005,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_aurora_01",
+    "stepId": "aurora_stage_3_step_01"
+  },
+  "lizhiyan_stage_2_step_01": {
+    "iconDesc": {
+      "id": 2483062406305363503,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1026686162451953697,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_2_step_01"
+  },
+  "wolfgd_stage_4_step_04": {
+    "iconDesc": {
+      "id": -2379114368765869038,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7893685850678603521,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_4_step_04"
+  },
+  "lizhiyan_stage_9_step_04": {
+    "iconDesc": {
+      "id": -6692194130021985463,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3640122770746269581,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lastrite_01",
+    "stepId": "lizhiyan_stage_9_step_04"
+  },
+  "mifu_stage_1_step_02": {
+    "iconDesc": {
+      "id": 2644288894026840122,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3880329531950639144,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "mifu_stage_1_step_02"
+  },
+  "lizhiyan_stage_9_step_02": {
+    "iconDesc": {
+      "id": -2409605811809848943,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 896728318851651738,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lizhiyan_02",
+    "stepId": "lizhiyan_stage_9_step_02"
+  },
+  "aglina_stage_4_step_01": {
+    "iconDesc": {
+      "id": 1496043665286959705,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5181291187075622548,
+      "text": null
+    },
+    "stepIcon": "icon_skill_aglina_01",
+    "stepId": "aglina_stage_4_step_01"
+  },
+  "azrila_stage_1_step_01": {
+    "iconDesc": {
+      "id": 2635976788396826044,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 593736367255390771,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "azrila_stage_1_step_01"
+  },
+  "wolfgd_stage_4_step_03": {
+    "iconDesc": {
+      "id": 3590115557039078113,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7760444257822322274,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_4_step_03"
+  },
+  "lizhiyan_stage_9_step_01": {
+    "iconDesc": {
+      "id": -8519437771416498131,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1906104794078716271,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "lizhiyan_stage_9_step_01"
+  },
+  "lizhiyan_stage_7_step_02": {
+    "iconDesc": {
+      "id": -7424547301674516273,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8832701071162106150,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_7_step_02"
+  },
+  "mifu_stage_6_step_01": {
+    "iconDesc": {
+      "id": 1202734288866656494,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6919385631671136279,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_mifu_01",
+    "stepId": "mifu_stage_6_step_01"
+  },
+  "ardelia_stage_1_step_02": {
+    "iconDesc": {
+      "id": 2838624270493965858,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8447566464569395143,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "ardelia_stage_1_step_02"
+  },
+  "aglina_stage_4_step_05": {
+    "iconDesc": {
+      "id": 4407659101661708201,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4596984569123841509,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_aglina_01",
+    "stepId": "aglina_stage_4_step_05"
+  },
+  "ardelia_stage_1_step_03": {
+    "iconDesc": {
+      "id": -1336758944510545061,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1208919790236040531,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "ardelia_stage_1_step_03"
+  },
+  "avywen_stage_2_step_02": {
+    "iconDesc": {
+      "id": -5835303098435005120,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2214224083714716067,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_2_step_02"
+  },
+  "ardelia_stage_1_step_01": {
+    "iconDesc": {
+      "id": 6534887841232526769,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7874503870342784213,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "ardelia_stage_1_step_01"
+  },
+  "laevat_stage_4_step_03": {
+    "iconDesc": {
+      "id": -5061299561103798616,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5487725758353678797,
+      "text": null
+    },
+    "stepIcon": "icon_skill_laevat_01",
+    "stepId": "laevat_stage_4_step_03"
+  },
+  "ardelia_stage_1_step_04": {
+    "iconDesc": {
+      "id": -4802580123825238534,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -284283495104476548,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "ardelia_stage_1_step_04"
+  },
+  "mifu_stage_5_step_04": {
+    "iconDesc": {
+      "id": 95532733772665479,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 9205789377867297408,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_02",
+    "stepId": "mifu_stage_5_step_04"
+  },
+  "wolfgd_stage_1_step_04": {
+    "iconDesc": {
+      "id": 2642640520728179548,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4063069302606522627,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "wolfgd_stage_1_step_04"
+  },
+  "ikut_stage_1_step_02": {
+    "iconDesc": {
+      "id": -6596314647096390282,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1305955807042751341,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "ikut_stage_1_step_02"
+  },
+  "mifu_stage_3_step_02": {
+    "iconDesc": {
+      "id": 1040664643893928936,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 9090138395424798642,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "mifu_stage_3_step_02"
+  },
+  "seraph_stage_4_step_07": {
+    "iconDesc": {
+      "id": -3275457284710564356,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4955465244878441606,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_bounda_01",
+    "stepId": "seraph_stage_4_step_07"
+  },
+  "lizhiyan_stage_4_step_03": {
+    "iconDesc": {
+      "id": -840763185605007002,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5885321108479757647,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_4_step_03"
+  },
+  "pelica_stage_1_step_04": {
+    "iconDesc": {
+      "id": -2948723292283947905,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8478768665756179695,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "pelica_stage_1_step_04"
+  },
+  "jsspsi_stage_2_step_01": {
+    "iconDesc": {
+      "id": -6046541539183818941,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6765878525547684658,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_2_step_01"
+  },
+  "lastrite_stage_4_step_02": {
+    "iconDesc": {
+      "id": 9162582927830538588,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1295721950382905351,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lastrite_stage_4_step_02"
+  },
+  "lifeng_stage_3_step_02": {
+    "iconDesc": {
+      "id": -7541685309755545366,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4849436890716918278,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lifeng_stage_3_step_02"
+  },
+  "sweetpie_stage_3_step_02": {
+    "iconDesc": {
+      "id": -2923098495331402937,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5453660275911090009,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_3_step_02"
+  },
+  "ikut_stage_2_step_02": {
+    "iconDesc": {
+      "id": 8646779618462924268,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2856545537882717564,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "ikut_stage_2_step_02"
+  },
+  "mifu_stage_5_step_03": {
+    "iconDesc": {
+      "id": -3504395394136981962,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3367237570830976227,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_mifu_01",
+    "stepId": "mifu_stage_5_step_03"
+  },
+  "tangtang_stage_4_step_02": {
+    "iconDesc": {
+      "id": 7463963926323491982,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1413845369250434919,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "tangtang_stage_4_step_02"
+  },
+  "camille_stage_2_step_02": {
+    "iconDesc": {
+      "id": -2391373247066973912,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8400601385551331564,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_2_step_02"
+  },
+  "chen_stage_2_step_01": {
+    "iconDesc": {
+      "id": -8126364232867609583,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7645905543197714174,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "chen_stage_2_step_01"
+  },
+  "camille_stage_2_step_03": {
+    "iconDesc": {
+      "id": 9004796840769424338,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4549540001971152167,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_2_step_03"
+  },
+  "jsspsi_stage_7_step_05": {
+    "iconDesc": {
+      "id": 1234579394589577592,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5547702388681632281,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "jsspsi_stage_7_step_05"
+  },
+  "avywen_stage_4_step_04": {
+    "iconDesc": {
+      "id": 6549844842642242867,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 234626801861619529,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_avywen_01",
+    "stepId": "avywen_stage_4_step_04"
+  },
+  "camille_stage_2_step_01": {
+    "iconDesc": {
+      "id": 4304841572002169220,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7339190914136902599,
+      "text": null
+    },
+    "stepIcon": "icon_skill_camille_01",
+    "stepId": "camille_stage_2_step_01"
+  },
+  "laevat_stage_5_step_02": {
+    "iconDesc": {
+      "id": 5340434611757342369,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1976156911112451751,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_5_step_02"
+  },
+  "laevat_stage_3_step_03": {
+    "iconDesc": {
+      "id": 3282809959184120682,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4469881970457299784,
+      "text": null
+    },
+    "stepIcon": "icon_skill_laevat_01",
+    "stepId": "laevat_stage_3_step_03"
+  },
+  "dapan_stage_1_step_04": {
+    "iconDesc": {
+      "id": 1840279067743421420,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1909512299903044067,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "dapan_stage_1_step_04"
+  },
+  "dapan_stage_1_step_03": {
+    "iconDesc": {
+      "id": 7261356077368572846,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8033776169891919526,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "dapan_stage_1_step_03"
+  },
+  "dapan_stage_1_step_02": {
+    "iconDesc": {
+      "id": -2754921665393457582,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2004934166739575310,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "dapan_stage_1_step_02"
+  },
+  "yvonne_stage_1_step_01": {
+    "iconDesc": {
+      "id": 2422188390047077173,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3031108644703394394,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_1_step_01"
+  },
+  "dapan_stage_1_step_01": {
+    "iconDesc": {
+      "id": 7901690103620052318,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6068005885363391189,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "dapan_stage_1_step_01"
+  },
+  "lizhiyan_stage_3_step_01": {
+    "iconDesc": {
+      "id": 8048522072922414014,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6834245915454388313,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_3_step_01"
+  },
+  "minghe_stage_5_step_03": {
+    "iconDesc": {
+      "id": 8609985690339626208,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2336807697362461798,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_02",
+    "stepId": "minghe_stage_5_step_03"
+  },
+  "endmin_stage_2_step_02": {
+    "iconDesc": {
+      "id": 7503988187329603215,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5798390109334406840,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "endmin_stage_2_step_02"
+  },
+  "aurora_stage_2_step_01": {
+    "iconDesc": {
+      "id": -8007982667224171025,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 470572354259316392,
+      "text": null
+    },
+    "stepIcon": "icon_skill_aurora_01",
+    "stepId": "aurora_stage_2_step_01"
+  },
+  "wolfgd_stage_4_step_02": {
+    "iconDesc": {
+      "id": 3798577212582156961,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8403540669812800075,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_4_step_02"
+  },
+  "zhuangfy_stage_1_step_01": {
+    "iconDesc": {
+      "id": 568726647423992711,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 726694512845993523,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_1_step_01"
+  },
+  "ikut_stage_4_step_03": {
+    "iconDesc": {
+      "id": -76781164650657476,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5802368962914439101,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ikut_01",
+    "stepId": "ikut_stage_4_step_03"
+  },
+  "aglina_stage_3_step_03": {
+    "iconDesc": {
+      "id": -5509878676681435052,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1441315438860309022,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_aglina_01",
+    "stepId": "aglina_stage_3_step_03"
+  },
+  "aurora_stage_1_step_01": {
+    "iconDesc": {
+      "id": -21542345802600610,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3358071810340427042,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "aurora_stage_1_step_01"
+  },
+  "jsspsi_stage_4_step_03": {
+    "iconDesc": {
+      "id": -2107988132469276719,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6347536111693001092,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "jsspsi_stage_4_step_03"
+  },
+  "jsspsi_stage_6_step_02": {
+    "iconDesc": {
+      "id": -375934704419172709,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1423267268284046911,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_02",
+    "stepId": "jsspsi_stage_6_step_02"
+  },
+  "aglina_stage_4_step_06": {
+    "iconDesc": {
+      "id": -1690813566799934887,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1787324326547263335,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pelica_01",
+    "stepId": "aglina_stage_4_step_06"
+  },
+  "minghe_stage_7_step_04": {
+    "iconDesc": {
+      "id": 2602605202303328962,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4515049187365829778,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_minghe_01",
+    "stepId": "minghe_stage_7_step_04"
+  },
+  "sweetpie_stage_1_step_02": {
+    "iconDesc": {
+      "id": -1512544316034366128,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2270946520740155364,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "sweetpie_stage_1_step_02"
+  },
+  "chen_stage_4_step_03": {
+    "iconDesc": {
+      "id": 7614366132205270071,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3486265338171027890,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_chen_01",
+    "stepId": "chen_stage_4_step_03"
+  },
+  "aglina_stage_1_step_03": {
+    "iconDesc": {
+      "id": -1836938302888481918,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6502151844181599232,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "aglina_stage_1_step_03"
+  },
+  "jsspsi_stage_3_step_02": {
+    "iconDesc": {
+      "id": 5820547436931410075,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8903645878665389662,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "jsspsi_stage_3_step_02"
+  },
+  "liino_stage_3_step_02": {
+    "iconDesc": {
+      "id": -688181550058100808,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5953085439823191875,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "liino_stage_3_step_02"
+  },
+  "liino_stage_3_step_03": {
+    "iconDesc": {
+      "id": 4562226023391892721,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3854308405556226330,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "liino_stage_3_step_03"
+  },
+  "ikut_stage_1_step_03": {
+    "iconDesc": {
+      "id": -7863948064554417844,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1032791324427696315,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "ikut_stage_1_step_03"
+  },
+  "jsspsi_stage_1_step_01": {
+    "iconDesc": {
+      "id": -6817248891674253576,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 842679878658626934,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "jsspsi_stage_1_step_01"
+  },
+  "laevat_stage_1_step_05": {
+    "iconDesc": {
+      "id": -3926152142828829221,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6264676803275156812,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_1_step_05"
+  },
+  "liino_stage_3_step_01": {
+    "iconDesc": {
+      "id": 6955859852473759790,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8710544691524982409,
+      "text": null
+    },
+    "stepIcon": "icon_skill_liino_01",
+    "stepId": "liino_stage_3_step_01"
+  },
+  "pograni_stage_3_step_04": {
+    "iconDesc": {
+      "id": 5413255651725650332,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8954260910114737115,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pograni_01",
+    "stepId": "pograni_stage_3_step_04"
+  },
+  "pograni_stage_3_step_03": {
+    "iconDesc": {
+      "id": -8177876845292543676,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1074793472446166741,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pograni_01",
+    "stepId": "pograni_stage_3_step_03"
+  },
+  "pograni_stage_3_step_02": {
+    "iconDesc": {
+      "id": 4217505583607906662,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4249132933224610188,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "pograni_stage_3_step_02"
+  },
+  "liino_stage_3_step_04": {
+    "iconDesc": {
+      "id": 7881057725575738113,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3209522205281559756,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_liino_01",
+    "stepId": "liino_stage_3_step_04"
+  },
+  "pograni_stage_3_step_01": {
+    "iconDesc": {
+      "id": -3873056513084545196,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3584061094524255149,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "pograni_stage_3_step_01"
+  },
+  "lastrite_stage_1_step_03": {
+    "iconDesc": {
+      "id": -3549853367756348514,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4845712462915997139,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "lastrite_stage_1_step_03"
+  },
+  "pograni_stage_4_step_01": {
+    "iconDesc": {
+      "id": -2634219904837851690,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8644906054393305650,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pograni_01",
+    "stepId": "pograni_stage_4_step_01"
+  },
+  "endmin_stage_3_step_03": {
+    "iconDesc": {
+      "id": 5281657473642051554,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3297764068316438633,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_endmin_01",
+    "stepId": "endmin_stage_3_step_03"
+  },
+  "lizhiyan_stage_5_step_03": {
+    "iconDesc": {
+      "id": 4981918378215348399,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8557876900112378099,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_5_step_03"
+  },
+  "pograni_stage_4_step_02": {
+    "iconDesc": {
+      "id": -4258567905902598934,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5506007218923919979,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pograni_01",
+    "stepId": "pograni_stage_4_step_02"
+  },
+  "pograni_stage_4_step_03": {
+    "iconDesc": {
+      "id": -3694882329290551765,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3396080475298587050,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pograni_01",
+    "stepId": "pograni_stage_4_step_03"
+  },
+  "seraph_stage_2_step_01": {
+    "iconDesc": {
+      "id": -7333171932280221538,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8041298409540835190,
+      "text": null
+    },
+    "stepIcon": "icon_skill_seraph_01",
+    "stepId": "seraph_stage_2_step_01"
+  },
+  "tangtang_stage_3_step_01": {
+    "iconDesc": {
+      "id": 5799321106978208765,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5950342649047069328,
+      "text": null
+    },
+    "stepIcon": "icon_skill_tangtang_01",
+    "stepId": "tangtang_stage_3_step_01"
+  },
+  "yvonne_stage_2_step_01": {
+    "iconDesc": {
+      "id": -4561429123792443360,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2949782151996103709,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "yvonne_stage_2_step_01"
+  },
+  "lastrite_stage_5_step_04": {
+    "iconDesc": {
+      "id": -2517689559224162981,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4200392428945636053,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_lastrite_01",
+    "stepId": "lastrite_stage_5_step_04"
+  },
+  "lifeng_stage_3_step_01": {
+    "iconDesc": {
+      "id": -4669614163075774961,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4110977177256850433,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lifeng_01",
+    "stepId": "lifeng_stage_3_step_01"
+  },
+  "pograni_stage_4_step_04": {
+    "iconDesc": {
+      "id": -4807780240024221226,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1959878587888471080,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pograni_01",
+    "stepId": "pograni_stage_4_step_04"
+  },
+  "pograni_stage_4_step_05": {
+    "iconDesc": {
+      "id": 5754080047560771546,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8812833109104328583,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "pograni_stage_4_step_05"
+  },
+  "ikut_stage_1_step_04": {
+    "iconDesc": {
+      "id": -1970691094606778086,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4867619303790320430,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "ikut_stage_1_step_04"
+  },
+  "tangtang_stage_1_step_02": {
+    "iconDesc": {
+      "id": 3042121715653195061,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2538274150118573315,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "tangtang_stage_1_step_02"
+  },
+  "chen_stage_3_step_01": {
+    "iconDesc": {
+      "id": -6613476751517096406,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5835220522528838298,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "chen_stage_3_step_01"
+  },
+  "camille_stage_1_step_05": {
+    "iconDesc": {
+      "id": 3822720097204920180,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2706696880855156032,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_1_step_05"
+  },
+  "camille_stage_1_step_04": {
+    "iconDesc": {
+      "id": -1254266495617108298,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3916124109437542848,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_1_step_04"
+  },
+  "lastrite_stage_3_step_02": {
+    "iconDesc": {
+      "id": 4830823215066448050,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3179545370867677143,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "lastrite_stage_3_step_02"
+  },
+  "avywen_stage_4_step_03": {
+    "iconDesc": {
+      "id": -2686838732664683867,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8311736351436113649,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_avywen_01",
+    "stepId": "avywen_stage_4_step_03"
+  },
+  "camille_stage_1_step_01": {
+    "iconDesc": {
+      "id": 2925235819913241199,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 928308892840605458,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_1_step_01"
+  },
+  "chen_stage_1_step_01": {
+    "iconDesc": {
+      "id": 6727118260598694079,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7988968386456959744,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "chen_stage_1_step_01"
+  },
+  "minghe_stage_2_step_02": {
+    "iconDesc": {
+      "id": 2188629173009595514,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3521194881211007412,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_01",
+    "stepId": "minghe_stage_2_step_02"
+  },
+  "camille_stage_1_step_03": {
+    "iconDesc": {
+      "id": 308709212134060015,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8295314255139910040,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_1_step_03"
+  },
+  "lifeng_stage_3_step_04": {
+    "iconDesc": {
+      "id": -8173859197126786118,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2911227424616219310,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lifeng_01",
+    "stepId": "lifeng_stage_3_step_04"
+  },
+  "camille_stage_1_step_02": {
+    "iconDesc": {
+      "id": 2512589207105389286,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 623689484836189625,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "camille_stage_1_step_02"
+  },
+  "endmin_stage_4_step_04": {
+    "iconDesc": {
+      "id": 762931529492058172,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3172491199340622231,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_endmin_01",
+    "stepId": "endmin_stage_4_step_04"
+  },
+  "zhuangfy_stage_2_step_02": {
+    "iconDesc": {
+      "id": 1553084335010392297,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3526047865540101964,
+      "text": null
+    },
+    "stepIcon": "icon_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_2_step_02"
+  },
+  "mifu_stage_2_step_01": {
+    "iconDesc": {
+      "id": 5173478535552440103,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1464691874464440812,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_01",
+    "stepId": "mifu_stage_2_step_01"
+  },
+  "chen_stage_1_step_04": {
+    "iconDesc": {
+      "id": -6096100583313567157,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4458077744642291631,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "chen_stage_1_step_04"
+  },
+  "laevat_stage_5_step_04": {
+    "iconDesc": {
+      "id": 7995267283072566903,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6867468738478424913,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_laevat_01",
+    "stepId": "laevat_stage_5_step_04"
+  },
+  "lifeng_stage_1_step_02": {
+    "iconDesc": {
+      "id": -6673869670063615850,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7774190074505752377,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lifeng_stage_1_step_02"
+  },
+  "endmin_stage_4_step_03": {
+    "iconDesc": {
+      "id": 8142888463607691985,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2147711823185227406,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_endmin_01",
+    "stepId": "endmin_stage_4_step_03"
+  },
+  "seraph_stage_3_step_03": {
+    "iconDesc": {
+      "id": 1085400134120398195,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8232348615594957105,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "seraph_stage_3_step_03"
+  },
+  "lizhiyan_stage_1_step_05": {
+    "iconDesc": {
+      "id": -4480578537492872542,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1520924645615154829,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_1_step_05"
+  },
+  "minghe_stage_1_step_02": {
+    "iconDesc": {
+      "id": -2268899746206827320,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4087748694592175931,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "minghe_stage_1_step_02"
+  },
+  "azrila_stage_3_step_01": {
+    "iconDesc": {
+      "id": -2754557989443230149,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1802886035942783942,
+      "text": null
+    },
+    "stepIcon": "icon_skill_azrila_01",
+    "stepId": "azrila_stage_3_step_01"
+  },
+  "dapan_stage_2_step_01": {
+    "iconDesc": {
+      "id": 5190125045760995124,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6850978312262478958,
+      "text": null
+    },
+    "stepIcon": "icon_skill_dapan_01",
+    "stepId": "dapan_stage_2_step_01"
+  },
+  "dapan_stage_2_step_02": {
+    "iconDesc": {
+      "id": 1112013822163097840,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4958820948505075005,
+      "text": null
+    },
+    "stepIcon": "icon_skill_dapan_01",
+    "stepId": "dapan_stage_2_step_02"
+  },
+  "aglina_stage_1_step_04": {
+    "iconDesc": {
+      "id": -5131343894439806792,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1172914581763113004,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "aglina_stage_1_step_04"
+  },
+  "azrila_stage_4_step_01": {
+    "iconDesc": {
+      "id": -7138397123667312946,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1432063962739013064,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_azrila_01",
+    "stepId": "azrila_stage_4_step_01"
+  },
+  "wulfa_stage_4_step_02": {
+    "iconDesc": {
+      "id": 8021300018014977827,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7314604710131991833,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wulfa_01",
+    "stepId": "wulfa_stage_4_step_02"
+  },
+  "lizhiyan_stage_1_step_02": {
+    "iconDesc": {
+      "id": -5561265957248395329,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8478620237816946525,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_1_step_02"
+  },
+  "purrche_stage_2_step_02": {
+    "iconDesc": {
+      "id": -8427294575618369488,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8051774634857839871,
+      "text": null
+    },
+    "stepIcon": "icon_skill_purrche_02",
+    "stepId": "purrche_stage_2_step_02"
+  },
+  "wulfa_stage_4_step_03": {
+    "iconDesc": {
+      "id": 1128351111239480417,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7334968884218700436,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_wulfa_01",
+    "stepId": "wulfa_stage_4_step_03"
+  },
+  "endmin_stage_1_step_03": {
+    "iconDesc": {
+      "id": 8434827771648696019,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1881855844714747745,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_1_step_03"
+  },
+  "minghe_stage_4_step_02": {
+    "iconDesc": {
+      "id": -6936309629507725216,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1317333056967007924,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_minghe_01",
+    "stepId": "minghe_stage_4_step_02"
+  },
+  "tangtang_stage_5_step_01": {
+    "iconDesc": {
+      "id": 7164270262168290499,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -9192531948138725519,
+      "text": null
+    },
+    "stepIcon": "icon_skill_tangtang_01",
+    "stepId": "tangtang_stage_5_step_01"
+  },
+  "wulfa_stage_4_step_01": {
+    "iconDesc": {
+      "id": 2396928583005301733,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2629495437307742005,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "wulfa_stage_4_step_01"
+  },
+  "purrche_stage_2_step_01": {
+    "iconDesc": {
+      "id": 4453186254678534701,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5696396479572058887,
+      "text": null
+    },
+    "stepIcon": "icon_skill_purrche_01",
+    "stepId": "purrche_stage_2_step_01"
+  },
+  "seraph_stage_1_step_02": {
+    "iconDesc": {
+      "id": -5141009822616116328,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5455309252743592071,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "seraph_stage_1_step_02"
+  },
+  "wolfgd_stage_2_step_03": {
+    "iconDesc": {
+      "id": 3394994823045664904,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8208458293746438537,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_2_step_03"
+  },
+  "wulfa_stage_4_step_06": {
+    "iconDesc": {
+      "id": -8326073167364593497,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2413620960395150593,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "wulfa_stage_4_step_06"
+  },
+  "typhoea_stage_5_step_03": {
+    "iconDesc": {
+      "id": 5746062360658015190,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4054882285501451405,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_5_step_03"
+  },
+  "wulfa_stage_4_step_07": {
+    "iconDesc": {
+      "id": 5594187854378654049,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8047376785505936477,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_whiten_01",
+    "stepId": "wulfa_stage_4_step_07"
+  },
+  "typhoea_stage_5_step_02": {
+    "iconDesc": {
+      "id": -9083093747197602070,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4406763874345013833,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_5_step_02"
+  },
+  "wulfa_stage_4_step_04": {
+    "iconDesc": {
+      "id": 1975472600070229635,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1723978702175441127,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_wulfa_01",
+    "stepId": "wulfa_stage_4_step_04"
+  },
+  "typhoea_stage_5_step_01": {
+    "iconDesc": {
+      "id": -1871983592482547985,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1042665706005314223,
+      "text": null
+    },
+    "stepIcon": "icon_skill_typhoea_01",
+    "stepId": "typhoea_stage_5_step_01"
+  },
+  "wulfa_stage_4_step_05": {
+    "iconDesc": {
+      "id": -2257223165747470495,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8605460847614249021,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_wulfa_01",
+    "stepId": "wulfa_stage_4_step_05"
+  },
+  "typhoea_stage_5_step_06": {
+    "iconDesc": {
+      "id": 6588271921953400531,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4348867639212704186,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_typhoea_01",
+    "stepId": "typhoea_stage_5_step_06"
+  },
+  "laevat_stage_1_step_02": {
+    "iconDesc": {
+      "id": 6422641181510058530,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7230714818078162182,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_1_step_02"
+  },
+  "typhoea_stage_5_step_05": {
+    "iconDesc": {
+      "id": 1761463861019270357,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 934475713775034569,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_5_step_05"
+  },
+  "typhoea_stage_5_step_04": {
+    "iconDesc": {
+      "id": -8298931358987873220,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6822975992824177426,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_5_step_04"
+  },
+  "tangtang_stage_5_step_04": {
+    "iconDesc": {
+      "id": 1246299889143199619,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5809584287330395694,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pelica_01",
+    "stepId": "tangtang_stage_5_step_04"
+  },
+  "seraph_stage_1_step_03": {
+    "iconDesc": {
+      "id": -9186847936102327510,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7186069483318680914,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "seraph_stage_1_step_03"
+  },
+  "sweetpie_stage_1_step_04": {
+    "iconDesc": {
+      "id": -4675047719876728910,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4870034894793988965,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "sweetpie_stage_1_step_04"
+  },
+  "wolfgd_stage_2_step_02": {
+    "iconDesc": {
+      "id": 2938431692225866100,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5285849770296070560,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_2_step_02"
+  },
+  "minghe_stage_4_step_01": {
+    "iconDesc": {
+      "id": 7559510089561897461,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7283132495904929142,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_01",
+    "stepId": "minghe_stage_4_step_01"
+  },
+  "sweetpie_stage_7_step_01": {
+    "iconDesc": {
+      "id": -5843848737838051534,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 263803853629925523,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_7_step_01"
+  },
+  "endmin_stage_1_step_04": {
+    "iconDesc": {
+      "id": 4683893146448406694,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1260915927148313627,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "endmin_stage_1_step_04"
+  },
+  "endmin_stage_3_step_02": {
+    "iconDesc": {
+      "id": 4284734064507925326,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7478094782644187400,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "endmin_stage_3_step_02"
+  },
+  "lizhiyan_stage_1_step_01": {
+    "iconDesc": {
+      "id": -1879867542591782119,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4492208696995794233,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_1_step_01"
+  },
+  "yvonne_stage_3_step_01": {
+    "iconDesc": {
+      "id": -766705803121449677,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8583042938622134478,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "yvonne_stage_3_step_01"
+  },
+  "minghe_stage_5_step_04": {
+    "iconDesc": {
+      "id": 8452222796906648454,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1685724497277657885,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "minghe_stage_5_step_04"
+  },
+  "aglina_stage_2_step_01": {
+    "iconDesc": {
+      "id": 5663941051734548267,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5049616158562820220,
+      "text": null
+    },
+    "stepIcon": "icon_skill_aglina_01",
+    "stepId": "aglina_stage_2_step_01"
+  },
+  "lifeng_stage_2_step_01": {
+    "iconDesc": {
+      "id": -564607091296496198,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4120250375312592312,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lifeng_01",
+    "stepId": "lifeng_stage_2_step_01"
+  },
+  "lifeng_stage_4_step_04": {
+    "iconDesc": {
+      "id": 1519463987729058395,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7697052973573324223,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_lifeng_01",
+    "stepId": "lifeng_stage_4_step_04"
+  },
+  "minghe_stage_1_step_03": {
+    "iconDesc": {
+      "id": -504154232619339364,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2288525758977032245,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "minghe_stage_1_step_03"
+  },
+  "lizhiyan_stage_1_step_04": {
+    "iconDesc": {
+      "id": 8639257318299713705,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5459098916838817988,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_1_step_04"
+  },
+  "minghe_stage_3_step_02": {
+    "iconDesc": {
+      "id": -7928527668666161446,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2720911519047418382,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_minghe_01",
+    "stepId": "minghe_stage_3_step_02"
+  },
+  "zhuangfy_stage_5_step_01": {
+    "iconDesc": {
+      "id": -3441042348255657936,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4828328002483207828,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_5_step_01"
+  },
+  "chen_stage_1_step_05": {
+    "iconDesc": {
+      "id": 1327327863007436586,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2142557598656347463,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "chen_stage_1_step_05"
+  },
+  "lifeng_stage_4_step_01": {
+    "iconDesc": {
+      "id": 1963981852564070058,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3415662835838252495,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lifeng_01",
+    "stepId": "lifeng_stage_4_step_01"
+  },
+  "typhoea_stage_1_step_05": {
+    "iconDesc": {
+      "id": -7544234758484044186,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6967427201003788009,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_1_step_05"
+  },
+  "zhuangfy_stage_2_step_03": {
+    "iconDesc": {
+      "id": 5488986362138386322,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7185645131182356443,
+      "text": null
+    },
+    "stepIcon": "icon_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_2_step_03"
+  },
+  "purrche_stage_6_step_01": {
+    "iconDesc": {
+      "id": -8333112752419278107,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7793334671710565326,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_purrche_01",
+    "stepId": "purrche_stage_6_step_01"
+  },
+  "typhoea_stage_1_step_04": {
+    "iconDesc": {
+      "id": -7560766163691020138,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5122422402692906710,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_1_step_04"
+  },
+  "typhoea_stage_1_step_03": {
+    "iconDesc": {
+      "id": 6987284431761876237,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7867314886672679630,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_1_step_03"
+  },
+  "zhuangfy_stage_5_step_03": {
+    "iconDesc": {
+      "id": -2664972745625686063,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7955648250668306372,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_5_step_03"
+  },
+  "pelica_stage_3_step_01": {
+    "iconDesc": {
+      "id": -2943975844666013700,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7446717180964502293,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "pelica_stage_3_step_01"
+  },
+  "sweetpie_stage_5_step_02": {
+    "iconDesc": {
+      "id": -8122897903422033883,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6699767129988756064,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_5_step_02"
+  },
+  "typhoea_stage_1_step_02": {
+    "iconDesc": {
+      "id": -803725011444680598,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4023167306472868709,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_1_step_02"
+  },
+  "endmin_stage_4_step_02": {
+    "iconDesc": {
+      "id": -6601559140726493103,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8313243992373421890,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_pelica_01",
+    "stepId": "endmin_stage_4_step_02"
+  },
+  "seraph_stage_3_step_02": {
+    "iconDesc": {
+      "id": 7053609007208321360,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5916364480457004144,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "seraph_stage_3_step_02"
+  },
+  "typhoea_stage_1_step_01": {
+    "iconDesc": {
+      "id": 8420134355010709421,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2339308382226206369,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_1_step_01"
+  },
+  "laevat_stage_2_step_02": {
+    "iconDesc": {
+      "id": -892134545404481200,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8889177137460947801,
+      "text": null
+    },
+    "stepIcon": "icon_skill_laevat_01",
+    "stepId": "laevat_stage_2_step_02"
+  },
+  "chen_stage_1_step_02": {
+    "iconDesc": {
+      "id": -7575570860655888971,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6368248374788873455,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "chen_stage_1_step_02"
+  },
+  "typhoea_stage_6_step_01": {
+    "iconDesc": {
+      "id": -2681997196034118377,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4862941101265221632,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_typhoea_01",
+    "stepId": "typhoea_stage_6_step_01"
+  },
+  "typhoea_stage_6_step_02": {
+    "iconDesc": {
+      "id": -6824687374006551909,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6505979184465227479,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_6_step_02"
+  },
+  "typhoea_stage_6_step_03": {
+    "iconDesc": {
+      "id": -8667253955755865353,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1287418905339239804,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_6_step_03"
+  },
+  "typhoea_stage_6_step_04": {
+    "iconDesc": {
+      "id": 8705583445485944294,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1275609745977587999,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_6_step_04"
+  },
+  "liino_stage_4_step_01": {
+    "iconDesc": {
+      "id": -1303367158116986552,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5721185641204217962,
+      "text": null
+    },
+    "stepIcon": "icon_skill_liino_01",
+    "stepId": "liino_stage_4_step_01"
+  },
+  "typhoea_stage_6_step_05": {
+    "iconDesc": {
+      "id": 6310630353887112010,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 512370334316716734,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_6_step_05"
+  },
+  "typhoea_stage_6_step_06": {
+    "iconDesc": {
+      "id": -4958662849441326418,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 748147053909320977,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_6_step_06"
+  },
+  "laevat_stage_1_step_01": {
+    "iconDesc": {
+      "id": 349386733329823555,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -565313334868272455,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_1_step_01"
+  },
+  "liino_stage_4_step_03": {
+    "iconDesc": {
+      "id": 1333812159966057092,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 59608133998456584,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_liino_01",
+    "stepId": "liino_stage_4_step_03"
+  },
+  "liino_stage_4_step_02": {
+    "iconDesc": {
+      "id": 6520873320795078071,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 273514810073420691,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ikut_01",
+    "stepId": "liino_stage_4_step_02"
+  },
+  "zhuangfy_stage_3_step_01": {
+    "iconDesc": {
+      "id": -7793858597010402164,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5328162148125944355,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_3_step_01"
+  },
+  "lastrite_stage_5_step_03": {
+    "iconDesc": {
+      "id": 4516219333990209367,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3792687634999519110,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lastrite_01",
+    "stepId": "lastrite_stage_5_step_03"
+  },
+  "seraph_stage_3_step_05": {
+    "iconDesc": {
+      "id": -1420183178323612391,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5242574841326773153,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_seraph_01",
+    "stepId": "seraph_stage_3_step_05"
+  },
+  "yvonne_stage_2_step_02": {
+    "iconDesc": {
+      "id": -2783446299269824156,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8446724380977372220,
+      "text": null
+    },
+    "stepIcon": "icon_skill_yvonne_01",
+    "stepId": "yvonne_stage_2_step_02"
+  },
+  "lizhiyan_stage_1_step_03": {
+    "iconDesc": {
+      "id": -4530863893352291608,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1487441434680897969,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_1_step_03"
+  },
+  "lizhiyan_stage_5_step_02": {
+    "iconDesc": {
+      "id": -1906731611037735467,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2229487097101594230,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_5_step_02"
+  },
+  "zhuangfy_stage_4_step_03": {
+    "iconDesc": {
+      "id": -4110880112759092916,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8114851015058576939,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_zhuangfy_01",
+    "stepId": "zhuangfy_stage_4_step_03"
+  },
+  "tangtang_stage_5_step_02": {
+    "iconDesc": {
+      "id": -9035720574261668141,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7321576312336944288,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_tangtang_01",
+    "stepId": "tangtang_stage_5_step_02"
+  },
+  "purrche_stage_1_step_01": {
+    "iconDesc": {
+      "id": -2641663557573879791,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2069942489629201115,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "purrche_stage_1_step_01"
+  },
+  "azrila_stage_2_step_01": {
+    "iconDesc": {
+      "id": -2308370309827578558,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6006894747538642714,
+      "text": null
+    },
+    "stepIcon": "icon_skill_azrila_01",
+    "stepId": "azrila_stage_2_step_01"
+  },
+  "jsspsi_stage_1_step_02": {
+    "iconDesc": {
+      "id": 3431311520274755303,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5850735792168304579,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "jsspsi_stage_1_step_02"
+  },
+  "laevat_stage_1_step_04": {
+    "iconDesc": {
+      "id": -2831051768975558673,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -991581715619747780,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_1_step_04"
+  },
+  "azrila_stage_4_step_02": {
+    "iconDesc": {
+      "id": -9091735702234456208,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2775643359645917071,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "azrila_stage_4_step_02"
+  },
+  "purrche_stage_1_step_03": {
+    "iconDesc": {
+      "id": -4564139528861443522,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1692516182729129289,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "purrche_stage_1_step_03"
+  },
+  "purrche_stage_1_step_02": {
+    "iconDesc": {
+      "id": -9023537695979261168,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -9135725805757572880,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "purrche_stage_1_step_02"
+  },
+  "aglina_stage_1_step_02": {
+    "iconDesc": {
+      "id": 4431850012006944903,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4355873787143284743,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "aglina_stage_1_step_02"
+  },
+  "zhuangfy_stage_1_step_05": {
+    "iconDesc": {
+      "id": -5458991327054522247,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1959366139789634905,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_1_step_05"
+  },
+  "minghe_stage_7_step_03": {
+    "iconDesc": {
+      "id": -3720255722702884687,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8180395928725009094,
+      "text": null
+    },
+    "stepIcon": "icon_skill_minghe_02",
+    "stepId": "minghe_stage_7_step_03"
+  },
+  "sweetpie_stage_4_step_03": {
+    "iconDesc": {
+      "id": -7404930281036544835,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1157604984047920513,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_4_step_03"
+  },
+  "jsspsi_stage_6_step_03": {
+    "iconDesc": {
+      "id": 1845634502869326411,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8216950444024840746,
+      "text": null
+    },
+    "stepIcon": "icon_skill_deepfin_01",
+    "stepId": "jsspsi_stage_6_step_03"
+  },
+  "dapan_stage_3_step_05": {
+    "iconDesc": {
+      "id": -8848065621376773745,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 744653172850137788,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_dapan_01",
+    "stepId": "dapan_stage_3_step_05"
+  },
+  "dapan_stage_3_step_04": {
+    "iconDesc": {
+      "id": -7542498799198184628,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 637254030429309446,
+      "text": null
+    },
+    "stepIcon": "icon_skill_dapan_01",
+    "stepId": "dapan_stage_3_step_04"
+  },
+  "typhoea_stage_2_step_04": {
+    "iconDesc": {
+      "id": -7402431250145831425,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5248558470125253524,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_2_step_04"
+  },
+  "typhoea_stage_2_step_05": {
+    "iconDesc": {
+      "id": 2675275619546406302,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -174934749126337718,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_2_step_05"
+  },
+  "ikut_stage_4_step_02": {
+    "iconDesc": {
+      "id": 3464555196295106299,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5072477208838360035,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_ikut_01",
+    "stepId": "ikut_stage_4_step_02"
+  },
+  "lizhiyan_stage_6_step_03": {
+    "iconDesc": {
+      "id": -1839937262666328184,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7232615592204834658,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_6_step_03"
+  },
+  "typhoea_stage_2_step_06": {
+    "iconDesc": {
+      "id": -2346195386335571371,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3550534405986094612,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_2_step_06"
+  },
+  "dapan_stage_3_step_01": {
+    "iconDesc": {
+      "id": 5095098429621339052,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8715429179001505635,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "dapan_stage_3_step_01"
+  },
+  "yvonne_stage_4_step_01": {
+    "iconDesc": {
+      "id": 4922933803911805332,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 202342404007674065,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "yvonne_stage_4_step_01"
+  },
+  "mifu_stage_2_step_02": {
+    "iconDesc": {
+      "id": 4642253896224141525,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4273337890213031587,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_02",
+    "stepId": "mifu_stage_2_step_02"
+  },
+  "mifu_stage_4_step_03": {
+    "iconDesc": {
+      "id": -2216134341041749994,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6924908259376297525,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_03",
+    "stepId": "mifu_stage_4_step_03"
+  },
+  "dapan_stage_3_step_03": {
+    "iconDesc": {
+      "id": 8603224531986442608,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6039737058098330068,
+      "text": null
+    },
+    "stepIcon": "icon_skill_dapan_01",
+    "stepId": "dapan_stage_3_step_03"
+  },
+  "typhoea_stage_2_step_01": {
+    "iconDesc": {
+      "id": 4191612914033227364,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5012620003355366497,
+      "text": null
+    },
+    "stepIcon": "icon_skill_typhoea_01",
+    "stepId": "typhoea_stage_2_step_01"
+  },
+  "dapan_stage_3_step_02": {
+    "iconDesc": {
+      "id": 8523604988266537566,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1257098362587550573,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_chen_01",
+    "stepId": "dapan_stage_3_step_02"
+  },
+  "typhoea_stage_2_step_02": {
+    "iconDesc": {
+      "id": -1044609589284419420,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7600414062987160405,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_2_step_02"
+  },
+  "sweetpie_stage_6_step_01": {
+    "iconDesc": {
+      "id": -28609408945964294,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8078038010060806819,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "sweetpie_stage_6_step_01"
+  },
+  "typhoea_stage_2_step_03": {
+    "iconDesc": {
+      "id": -6086632266109621524,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 305167642973478238,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "typhoea_stage_2_step_03"
+  },
+  "endmin_stage_2_step_01": {
+    "iconDesc": {
+      "id": 5901849993449355629,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8300926677973105379,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "endmin_stage_2_step_01"
+  },
+  "minghe_stage_5_step_02": {
+    "iconDesc": {
+      "id": -6042133802838516784,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2520492972681477014,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_minghe_01",
+    "stepId": "minghe_stage_5_step_02"
+  },
+  "lifeng_stage_1_step_04": {
+    "iconDesc": {
+      "id": 2118927680720355067,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4682984662373915616,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "lifeng_stage_1_step_04"
+  },
+  "jsspsi_stage_5_step_04": {
+    "iconDesc": {
+      "id": 966864954922665473,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4136799145253228959,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_03",
+    "stepId": "jsspsi_stage_5_step_04"
+  },
+  "lizhiyan_stage_10_step_01": {
+    "iconDesc": {
+      "id": -4212679277693196061,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4682129471813393706,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_lizhiyan_02",
+    "stepId": "lizhiyan_stage_10_step_01"
+  },
+  "avywen_stage_3_step_04": {
+    "iconDesc": {
+      "id": 8193896216739504348,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7763341682904217203,
+      "text": null
+    },
+    "stepIcon": "icon_skill_avywen_01",
+    "stepId": "avywen_stage_3_step_04"
+  },
+  "yvonne_stage_1_step_02": {
+    "iconDesc": {
+      "id": -9207552608686422843,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6163574398006271471,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_1_step_02"
+  },
+  "lizhiyan_stage_10_step_03": {
+    "iconDesc": {
+      "id": -1509762476304749356,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3750147685171992396,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_10_step_03"
+  },
+  "purrche_stage_5_step_01": {
+    "iconDesc": {
+      "id": 6721503278056017957,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2693513366730413091,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_purrche_01",
+    "stepId": "purrche_stage_5_step_01"
+  },
+  "lizhiyan_stage_10_step_02": {
+    "iconDesc": {
+      "id": 2879269526154634400,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5912230927747414133,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lizhiyan_02",
+    "stepId": "lizhiyan_stage_10_step_02"
+  },
+  "lizhiyan_stage_10_step_05": {
+    "iconDesc": {
+      "id": 1285241280572750310,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1965375878260573126,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_lizhiyan_03",
+    "stepId": "lizhiyan_stage_10_step_05"
+  },
+  "chen_stage_1_step_03": {
+    "iconDesc": {
+      "id": -7193221155005400379,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3106731629023598326,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "chen_stage_1_step_03"
+  },
+  "jsspsi_stage_5_step_01": {
+    "iconDesc": {
+      "id": 9013942289210537822,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 597906981340600831,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_5_step_01"
+  },
+  "lizhiyan_stage_10_step_04": {
+    "iconDesc": {
+      "id": -1184715406504327632,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1230636209482548543,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_10_step_04"
+  },
+  "avywen_stage_1_step_02": {
+    "iconDesc": {
+      "id": 591145893752685779,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -727293695024294547,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_1_step_02"
+  },
+  "ikut_stage_3_step_02": {
+    "iconDesc": {
+      "id": -6343177119304346158,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6714200187793209529,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_ikut_01",
+    "stepId": "ikut_stage_3_step_02"
+  },
+  "avywen_stage_4_step_05": {
+    "iconDesc": {
+      "id": -4843027142003914862,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2374572928981951058,
+      "text": null
+    },
+    "stepIcon": "icon_skill_avywen_01",
+    "stepId": "avywen_stage_4_step_05"
+  },
+  "lizhiyan_stage_10_step_06": {
+    "iconDesc": {
+      "id": 3969110466742237190,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5630465348638052733,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_bounda_01",
+    "stepId": "lizhiyan_stage_10_step_06"
+  },
+  "jsspsi_stage_7_step_02": {
+    "iconDesc": {
+      "id": -4108720118873838115,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1872194859008206089,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_7_step_02"
+  },
+  "lastrite_stage_3_step_04": {
+    "iconDesc": {
+      "id": -1023115722613223314,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8893532978864327319,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "lastrite_stage_3_step_04"
+  },
+  "tangtang_stage_6_step_02": {
+    "iconDesc": {
+      "id": -7572415364860584994,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8076203881023133,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "tangtang_stage_6_step_02"
+  },
+  "ardelia_stage_4_step_04": {
+    "iconDesc": {
+      "id": 5771225210939171120,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4814595281861616999,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_ardelia_01",
+    "stepId": "ardelia_stage_4_step_04"
+  },
+  "ardelia_stage_4_step_03": {
+    "iconDesc": {
+      "id": -6340383337693888124,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8032957526001143657,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ardelia_01",
+    "stepId": "ardelia_stage_4_step_03"
+  },
+  "chen_stage_2_step_02": {
+    "iconDesc": {
+      "id": -427110393646617715,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 835600811234255492,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "chen_stage_2_step_02"
+  },
+  "ardelia_stage_4_step_02": {
+    "iconDesc": {
+      "id": -1630229300757766386,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4115350556980054090,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_ardelia_01",
+    "stepId": "ardelia_stage_4_step_02"
+  },
+  "tangtang_stage_4_step_01": {
+    "iconDesc": {
+      "id": -331720534972700018,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4863760912292642701,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "tangtang_stage_4_step_01"
+  },
+  "ardelia_stage_4_step_01": {
+    "iconDesc": {
+      "id": -4742121573615594998,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2912604513232252876,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "ardelia_stage_4_step_01"
+  },
+  "lastrite_stage_4_step_03": {
+    "iconDesc": {
+      "id": 6456108265203245742,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 188927914817481157,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "lastrite_stage_4_step_03"
+  },
+  "lifeng_stage_3_step_03": {
+    "iconDesc": {
+      "id": -3571481779538988668,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -303362640044460038,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lifeng_01",
+    "stepId": "lifeng_stage_3_step_03"
+  },
+  "sweetpie_stage_3_step_01": {
+    "iconDesc": {
+      "id": 740214369262438067,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8805670922554749884,
+      "text": null
+    },
+    "stepIcon": "icon_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_3_step_01"
+  },
+  "seraph_stage_2_step_03": {
+    "iconDesc": {
+      "id": -3817037983952340419,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -487838123881849554,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "seraph_stage_2_step_03"
+  },
+  "lizhiyan_stage_5_step_01": {
+    "iconDesc": {
+      "id": 1181885774923513831,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4031345371647254898,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_5_step_01"
+  },
+  "mifu_stage_3_step_01": {
+    "iconDesc": {
+      "id": -7928636424301910006,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2826069522532775332,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_01",
+    "stepId": "mifu_stage_3_step_01"
+  },
+  "wulfa_stage_1_step_05": {
+    "iconDesc": {
+      "id": -6239920244213246354,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3521497152624020381,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "wulfa_stage_1_step_05"
+  },
+  "wulfa_stage_1_step_04": {
+    "iconDesc": {
+      "id": 289665730477158172,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2079296580307039030,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "wulfa_stage_1_step_04"
+  },
+  "azrila_stage_2_step_02": {
+    "iconDesc": {
+      "id": 6501100639708596447,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5071133522742746732,
+      "text": null
+    },
+    "stepIcon": "icon_skill_azrila_01",
+    "stepId": "azrila_stage_2_step_02"
+  },
+  "wulfa_stage_1_step_03": {
+    "iconDesc": {
+      "id": 5199357350548023156,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2370586090414278741,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "wulfa_stage_1_step_03"
+  },
+  "wolfgd_stage_1_step_03": {
+    "iconDesc": {
+      "id": 8251548353794720023,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5947753497184861166,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "wolfgd_stage_1_step_03"
+  },
+  "wulfa_stage_1_step_02": {
+    "iconDesc": {
+      "id": 2617055632705592774,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8497799397127810850,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "wulfa_stage_1_step_02"
+  },
+  "mifu_stage_1_step_01": {
+    "iconDesc": {
+      "id": 8691041955284877146,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6656997816592203379,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "mifu_stage_1_step_01"
+  },
+  "pelica_stage_4_step_03": {
+    "iconDesc": {
+      "id": -6893824339262745572,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 5883433985360458015,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_pelica_01",
+    "stepId": "pelica_stage_4_step_03"
+  },
+  "wulfa_stage_1_step_01": {
+    "iconDesc": {
+      "id": -8789198248210298404,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2860783392198249597,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "wulfa_stage_1_step_01"
+  },
+  "laevat_stage_4_step_02": {
+    "iconDesc": {
+      "id": -470549308744328888,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1466107309837931897,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "laevat_stage_4_step_02"
+  },
+  "chen_stage_4_step_01": {
+    "iconDesc": {
+      "id": 6208918588133765657,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4543614687442383671,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "chen_stage_4_step_01"
+  },
+  "aglina_stage_4_step_04": {
+    "iconDesc": {
+      "id": 5948580794875210269,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4439344491811154813,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_aglina_01",
+    "stepId": "aglina_stage_4_step_04"
+  },
+  "sweetpie_stage_4_step_02": {
+    "iconDesc": {
+      "id": 2154121194536883678,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4002442689494286749,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "sweetpie_stage_4_step_02"
+  },
+  "wolfgd_stage_3_step_01": {
+    "iconDesc": {
+      "id": -7670209148753931810,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1015320805806220020,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "wolfgd_stage_3_step_01"
+  },
+  "jsspsi_stage_6_step_04": {
+    "iconDesc": {
+      "id": -4811958483918023251,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1400951558168067536,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_6_step_04"
+  },
+  "minghe_stage_6_step_01": {
+    "iconDesc": {
+      "id": 3937565280854600667,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8355879252060129120,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_minghe_01",
+    "stepId": "minghe_stage_6_step_01"
+  },
+  "jsspsi_stage_4_step_01": {
+    "iconDesc": {
+      "id": -9200583204505657412,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5561938067461720108,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_4_step_01"
+  },
+  "mifu_stage_1_step_04": {
+    "iconDesc": {
+      "id": -1909631859296924980,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 1768317586736964865,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "mifu_stage_1_step_04"
+  },
+  "aurora_stage_1_step_03": {
+    "iconDesc": {
+      "id": 8625926398368690717,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4811022586938343566,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "aurora_stage_1_step_03"
+  },
+  "lizhiyan_stage_7_step_01": {
+    "iconDesc": {
+      "id": -3697637094230526538,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4161839652294340873,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_7_step_01"
+  },
+  "lizhiyan_stage_7_step_03": {
+    "iconDesc": {
+      "id": 5248972794489653592,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3720619603051182266,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_7_step_03"
+  },
+  "zhuangfy_stage_1_step_03": {
+    "iconDesc": {
+      "id": -8116044845909085841,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 44077582219770805,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_1_step_03"
+  },
+  "azrila_stage_1_step_02": {
+    "iconDesc": {
+      "id": 9136335362436526026,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7243437322843613554,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "azrila_stage_1_step_02"
+  },
+  "avywen_stage_2_step_01": {
+    "iconDesc": {
+      "id": -4217995648927986631,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1877894954924339964,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "avywen_stage_2_step_01"
+  },
+  "lizhiyan_stage_9_step_03": {
+    "iconDesc": {
+      "id": 280631045140382734,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2402731248855858497,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_bounda_01",
+    "stepId": "lizhiyan_stage_9_step_03"
+  },
+  "lizhiyan_stage_7_step_04": {
+    "iconDesc": {
+      "id": -6116520620073592656,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1768971009378635520,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "lizhiyan_stage_7_step_04"
+  },
+  "wolfgd_stage_1_step_01": {
+    "iconDesc": {
+      "id": -5519074827596702817,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 9051631044038093168,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "wolfgd_stage_1_step_01"
+  },
+  "wolfgd_stage_4_step_05": {
+    "iconDesc": {
+      "id": -7983836149909091595,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -1570625188002154380,
+      "text": null
+    },
+    "stepIcon": "icon_skill_wolfgd_01",
+    "stepId": "wolfgd_stage_4_step_05"
+  },
+  "lastrite_stage_2_step_01": {
+    "iconDesc": {
+      "id": -4910201733678822982,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7639635894997455937,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lastrite_01",
+    "stepId": "lastrite_stage_2_step_01"
+  },
+  "mifu_stage_6_step_03": {
+    "iconDesc": {
+      "id": -4975448606222583190,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7546833190917547086,
+      "text": null
+    },
+    "stepIcon": "icon_skill_mifu_03",
+    "stepId": "mifu_stage_6_step_03"
+  },
+  "lizhiyan_stage_2_step_02": {
+    "iconDesc": {
+      "id": -8729934812394182537,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7508980948907435844,
+      "text": null
+    },
+    "stepIcon": "icon_skill_whiten_01",
+    "stepId": "lizhiyan_stage_2_step_02"
+  },
+  "seraph_stage_4_step_02": {
+    "iconDesc": {
+      "id": 8750956357065316451,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -2722611497337140734,
+      "text": null
+    },
+    "stepIcon": "icon_attack_sword",
+    "stepId": "seraph_stage_4_step_02"
+  },
+  "yvonne_stage_1_step_03": {
+    "iconDesc": {
+      "id": -5572591732345378284,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8083032146795319613,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_1_step_03"
+  },
+  "avywen_stage_1_step_05": {
+    "iconDesc": {
+      "id": 3263970704104262822,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8494049881549821141,
+      "text": null
+    },
+    "stepIcon": "icon_attack_lance",
+    "stepId": "avywen_stage_1_step_05"
+  },
+  "jsspsi_stage_5_step_02": {
+    "iconDesc": {
+      "id": -2117803340512836567,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7410662467959494398,
+      "text": null
+    },
+    "stepIcon": "icon_skill_jsspsi_02",
+    "stepId": "jsspsi_stage_5_step_02"
+  },
+  "ikut_stage_3_step_01": {
+    "iconDesc": {
+      "id": 7444472206694103907,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 8248139394228132323,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ikut_01",
+    "stepId": "ikut_stage_3_step_01"
+  },
+  "lastrite_stage_4_step_01": {
+    "iconDesc": {
+      "id": 9188291671043036269,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6598559580187787652,
+      "text": null
+    },
+    "stepIcon": "icon_skill_lastrite_01",
+    "stepId": "lastrite_stage_4_step_01"
+  },
+  "jsspsi_stage_7_step_03": {
+    "iconDesc": {
+      "id": 9055887679513493762,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 6698136161057872875,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_jsspsi_01",
+    "stepId": "jsspsi_stage_7_step_03"
+  },
+  "mifu_stage_5_step_01": {
+    "iconDesc": {
+      "id": -110227741681334135,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4273863729386764435,
+      "text": null
+    },
+    "stepIcon": "icon_skill_chen_01",
+    "stepId": "mifu_stage_5_step_01"
+  },
+  "jsspsi_stage_5_step_03": {
+    "iconDesc": {
+      "id": -3871994427556192762,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3078713969061575959,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "jsspsi_stage_5_step_03"
+  },
+  "lizhiyan_stage_4_step_01": {
+    "iconDesc": {
+      "id": 2219979355233371837,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -5590929842848762386,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "lizhiyan_stage_4_step_01"
+  },
+  "pelica_stage_1_step_02": {
+    "iconDesc": {
+      "id": -3821754060990924238,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3001835993681815759,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "pelica_stage_1_step_02"
+  },
+  "yvonne_stage_1_step_04": {
+    "iconDesc": {
+      "id": -3194029313463948282,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3940882240837682745,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_1_step_04"
+  },
+  "lizhiyan_stage_3_step_02": {
+    "iconDesc": {
+      "id": -6536053836084694097,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 800992864726273755,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_lizhiyan_01",
+    "stepId": "lizhiyan_stage_3_step_02"
+  },
+  "lastrite_stage_2_step_02": {
+    "iconDesc": {
+      "id": -1626454053372708876,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 3192251002365817832,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "lastrite_stage_2_step_02"
+  },
+  "tangtang_stage_6_step_01": {
+    "iconDesc": {
+      "id": -507781890919765941,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7203640285411929122,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_tangtang_01",
+    "stepId": "tangtang_stage_6_step_01"
+  },
+  "azrila_stage_5_step_01": {
+    "iconDesc": {
+      "id": -5766405967286393083,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -4635129706848013589,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_azrila_01",
+    "stepId": "azrila_stage_5_step_01"
+  },
+  "sweetpie_stage_2_step_01": {
+    "iconDesc": {
+      "id": -2120380208756069142,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6063497204025791302,
+      "text": null
+    },
+    "stepIcon": "icon_skill_sweetpie_01",
+    "stepId": "sweetpie_stage_2_step_01"
+  },
+  "lizhiyan_stage_6_step_04": {
+    "iconDesc": {
+      "id": 5312985253545021133,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 7220063922424327289,
+      "text": null
+    },
+    "stepIcon": "icon_ultimate_skill_lizhiyan_03",
+    "stepId": "lizhiyan_stage_6_step_04"
+  },
+  "aurora_stage_4_step_02": {
+    "iconDesc": {
+      "id": -4728775986765416672,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2560764354820768317,
+      "text": null
+    },
+    "stepIcon": "icon_skill_endmin_01",
+    "stepId": "aurora_stage_4_step_02"
+  },
+  "aurora_stage_2_step_02": {
+    "iconDesc": {
+      "id": -3012566446755535846,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -7660606944805390577,
+      "text": null
+    },
+    "stepIcon": "icon_skill_karin_01",
+    "stepId": "aurora_stage_2_step_02"
+  },
+  "azrila_stage_1_step_03": {
+    "iconDesc": {
+      "id": -5949604895081154367,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -3896449484307374000,
+      "text": null
+    },
+    "stepIcon": "icon_attack_claym",
+    "stepId": "azrila_stage_1_step_03"
+  },
+  "camille_stage_3_step_04": {
+    "iconDesc": {
+      "id": 6823429922948528197,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 839984234052194544,
+      "text": null
+    },
+    "stepIcon": "icon_skill_ikut_01",
+    "stepId": "camille_stage_3_step_04"
+  },
+  "wolfgd_stage_4_step_01": {
+    "iconDesc": {
+      "id": 8170987977332282814,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -563117618601686858,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "wolfgd_stage_4_step_01"
+  },
+  "camille_stage_3_step_03": {
+    "iconDesc": {
+      "id": -6108206372038895798,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -8303045329496157772,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_camille_01",
+    "stepId": "camille_stage_3_step_03"
+  },
+  "camille_stage_3_step_02": {
+    "iconDesc": {
+      "id": -4747437330277561025,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 2291808598519887181,
+      "text": null
+    },
+    "stepIcon": "icon_skill_pelica_01",
+    "stepId": "camille_stage_3_step_02"
+  },
+  "laevat_stage_4_step_04": {
+    "iconDesc": {
+      "id": 9221284995579992571,
+      "text": null
+    },
+    "stepDesc": {
+      "id": 4046283164970264638,
+      "text": null
+    },
+    "stepIcon": "icon_combo_skill_laevat_01",
+    "stepId": "laevat_stage_4_step_04"
+  },
+  "yvonne_stage_4_step_03": {
+    "iconDesc": {
+      "id": 2880559421403464841,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -891730086782412878,
+      "text": null
+    },
+    "stepIcon": "icon_attack_pistol",
+    "stepId": "yvonne_stage_4_step_03"
+  },
+  "zhuangfy_stage_1_step_02": {
+    "iconDesc": {
+      "id": -5293302644450039536,
+      "text": null
+    },
+    "stepDesc": {
+      "id": -6697209529236761028,
+      "text": null
+    },
+    "stepIcon": "icon_attack_funnel",
+    "stepId": "zhuangfy_stage_1_step_02"
+  }
+}

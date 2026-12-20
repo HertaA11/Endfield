@@ -1,0 +1,2449 @@
+{
+  "id": "int_platform_automove",
+  "factionIndex": 4,
+  "name": "int_platform_automove",
+  "bornTag": [
+    {
+      "tagId": -1672050065
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "int_tPlatform_02_postmodel_0",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "propertyList": [
+        {
+          "key": "use_dynamic_res",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "dynamic_entity_id",
+          "value": {
+            "type": 26,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ],
+      "propertyDataList": [
+        {
+          "isProperty": false,
+          "propertyName": "IsMoving",
+          "propertyType": 4
+        },
+        {
+          "isProperty": false,
+          "propertyName": "PlayerStepOn",
+          "propertyType": 5
+        }
+      ],
+      "syncGameplayLock": false
+    },
+    {
+      "propertyList": [
+        {
+          "key": "destroy_self",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "propertyList": [
+        {
+          "key": "spline_id",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_move_pause_resume",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "speed",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "use_curve_control_speed",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "speed_variation_curve_key",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "tween",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "distance",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_move_direction",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "use_rotate_damping",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotate_damping",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_move_up_direction",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_move_mode",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_is_reverse",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "sync_speed_to_audio",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "audio_key",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "sync_speed_to_perform",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "speed_to_perform_scale_factor",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_start_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_target_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "initial_phase",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "curve_start_index_list",
+          "value": {
+            "type": 4,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_target_index_list",
+          "value": {
+            "type": 4,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_time_control_speed_list",
+          "value": {
+            "type": 2,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_segment_fixed_duration",
+          "value": {
+            "type": 6,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_segment_speed",
+          "value": {
+            "type": 6,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_node_index_list",
+          "value": {
+            "type": 4,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "wait_for_nearby_list",
+          "value": {
+            "type": 2,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_node_wait_time_list",
+          "value": {
+            "type": 6,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "curve_move_suppress_start_key_node",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "propertyList": [
+        {
+          "key": "shape",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "center",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "guide_id",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        },
+        {
+          "key": "id",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        },
+        {
+          "key": "wiki_id",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        },
+        {
+          "key": "duration",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "override_guide_timeliness",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "guide_trigger_by_state",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ],
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "radius": 0.0,
+      "shapeType": 0,
+      "size": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [],
+  "aoiRadiusType": 0,
+  "configProperties": [],
+  "dataMap": null,
+  "facOccDis": 0.5,
+  "hideInDialog": false,
+  "mountPoints": [],
+  "propertyIdToKeyMap": {
+    "1": "state"
+  },
+  "propertyKeyToIdMap": {
+    "state": 1
+  },
+  "relatedGuideTimestampGameVar": null,
+  "saveProperties": [
+    {
+      "key": "state",
+      "value": {
+        "type": 3,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "templateVariant": {
+    "int_platform_automove_4m_4m": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {},
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_movingplat_4mx4m"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_5m_5m": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {},
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_movingplat_5mx5m"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_floatingtower": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_floatingtower_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_ice_01": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "duration",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1092616192,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "guide_id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "guide_group_platform_rdtplotus"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "guide_text_platform_rdtplotus_title"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "radius",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1086324736,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "wiki_id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "wiki_tut_adv_platform_rdtplotus"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_ice_01_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": true,
+        "value": [
+          "guide_group_platform_rdtplotus"
+        ]
+      }
+    },
+    "int_platform_automove_ice_02": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "duration",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1092616192,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "guide_id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "guide_group_platform_rdtplotus"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "guide_text_platform_rdtplotus_title"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "radius",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1086324736,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "wiki_id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "wiki_tut_adv_platform_rdtplotus"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_ice_02_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": true,
+        "value": [
+          "guide_group_platform_rdtplotus"
+        ]
+      }
+    },
+    "int_platform_automove_indie_dg017_1": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_dg017_1_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_indie_dg017_2": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_dg017_2_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_indie_dg017_3": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_dg017_3_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_indie_dg017_4": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_dg017_4_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_lotus": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "duration",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1092616192,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "guide_id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "guide_group_platform_rdtplotus"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "guide_text_platform_rdtplotus_title"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "radius",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1086324736,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "wiki_id",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "wiki_tut_adv_platform_rdtplotus"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_lotus_postmodel"
+      },
+      "mountPoints": {
+        "enabled": true,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": true,
+        "value": [
+          "guide_group_platform_rdtplotus"
+        ]
+      }
+    },
+    "int_platform_automove_machine01": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "speed",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 1082130432,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_box01_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_rock_01": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_rock_01_postmodel"
+      },
+      "mountPoints": {
+        "enabled": true,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_rock_01_1": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_rock_01_postmodel_01"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_rock_01_2": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_rock_01_postmodel_02"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_rock_02": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {
+        "Comp_InteractiveCustomCurveMove": {
+          "value": [
+            {
+              "key": "audio_key",
+              "value": {
+                "type": 7,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": "au_rtpc_moving_lotus_speed"
+                  }
+                ]
+              }
+            },
+            {
+              "key": "curve_segment_fixed_duration",
+              "value": {
+                "type": 6,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "curve_time_control_speed_list",
+              "value": {
+                "type": 2,
+                "valueArray": []
+              }
+            },
+            {
+              "key": "initial_phase",
+              "value": {
+                "type": 5,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "sync_speed_to_audio",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 1,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "Comp_ShowGuide": {
+          "value": [
+            {
+              "key": "guide_trigger_by_state",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            },
+            {
+              "key": "override_guide_timeliness",
+              "value": {
+                "type": 1,
+                "valueArray": [
+                  {
+                    "valueBit64": 0,
+                    "valueString": ""
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_platform_automove_rock_02_postmodel"
+      },
+      "mountPoints": {
+        "enabled": false,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_platform_automove_wltech": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {},
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_jinlong_movingfloor_postmodel"
+      },
+      "mountPoints": {
+        "enabled": true,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    }
+  },
+  "tempProperties": null,
+  "useGlobalVar": false,
+  "useMapVar": false
+}

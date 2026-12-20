@@ -1,0 +1,338 @@
+{
+  "8": {
+    "icon": "",
+    "name": {
+      "id": -2423704450931423249,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower002",
+          "indie_battletower004",
+          "indie_battletower003"
+        ],
+        "weekShowName": {
+          "id": 8994095955884828093,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower022",
+          "indie_battletower023",
+          "indie_battletower019"
+        ],
+        "weekShowName": {
+          "id": -2902847042823366347,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower026",
+          "indie_battletower020",
+          "indie_battletower007"
+        ],
+        "weekShowName": {
+          "id": 7592689744371839032,
+          "text": null
+        }
+      }
+    }
+  },
+  "1": {
+    "icon": "",
+    "name": {
+      "id": -4373092150072718372,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower005",
+          "indie_battletower006",
+          "indie_battletower004"
+        ],
+        "weekShowName": {
+          "id": -8340433689162014294,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower006",
+          "indie_battletower001",
+          "indie_battletower007"
+        ],
+        "weekShowName": {
+          "id": -5985972127516519092,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower003",
+          "indie_battletower001",
+          "indie_battletower004"
+        ],
+        "weekShowName": {
+          "id": -4151443326723401934,
+          "text": null
+        }
+      }
+    }
+  },
+  "2": {
+    "icon": "",
+    "name": {
+      "id": 2207402286650866030,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower001",
+          "indie_battletower008",
+          "indie_battletower005"
+        ],
+        "weekShowName": {
+          "id": 3668636829619592320,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower002",
+          "indie_battletower008",
+          "indie_battletower007"
+        ],
+        "weekShowName": {
+          "id": -2106945129256762423,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower003",
+          "indie_battletower002",
+          "indie_battletower004"
+        ],
+        "weekShowName": {
+          "id": 3615509162485881684,
+          "text": null
+        }
+      }
+    }
+  },
+  "3": {
+    "icon": "",
+    "name": {
+      "id": -822577008335178343,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower005",
+          "indie_battletower003",
+          "indie_battletower004"
+        ],
+        "weekShowName": {
+          "id": 7196791789317429230,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower009",
+          "indie_battletower014",
+          "indie_battletower006"
+        ],
+        "weekShowName": {
+          "id": -1129565144403291537,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower010",
+          "indie_battletower002",
+          "indie_battletower007"
+        ],
+        "weekShowName": {
+          "id": -1552455585964781588,
+          "text": null
+        }
+      }
+    }
+  },
+  "4": {
+    "icon": "",
+    "name": {
+      "id": 7614947631598535401,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower007",
+          "indie_battletower010",
+          "indie_battletower009"
+        ],
+        "weekShowName": {
+          "id": -3555933583977749759,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower012",
+          "indie_battletower013",
+          "indie_battletower001"
+        ],
+        "weekShowName": {
+          "id": 7557814058135024791,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower011",
+          "indie_battletower008",
+          "indie_battletower002"
+        ],
+        "weekShowName": {
+          "id": -6256525556974007817,
+          "text": null
+        }
+      }
+    }
+  },
+  "5": {
+    "icon": "",
+    "name": {
+      "id": -5192664143753669273,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower004",
+          "indie_battletower003",
+          "indie_battletower012"
+        ],
+        "weekShowName": {
+          "id": -6582230740389683497,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower015",
+          "indie_battletower018",
+          "indie_battletower011"
+        ],
+        "weekShowName": {
+          "id": 739272948718893673,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower016",
+          "indie_battletower001",
+          "indie_battletower010"
+        ],
+        "weekShowName": {
+          "id": 8307526666768405320,
+          "text": null
+        }
+      }
+    }
+  },
+  "6": {
+    "icon": "",
+    "name": {
+      "id": -1513659863129799028,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower008",
+          "indie_battletower016",
+          "indie_battletower007"
+        ],
+        "weekShowName": {
+          "id": 2106944312653207277,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower017",
+          "indie_battletower019",
+          "indie_battletower005"
+        ],
+        "weekShowName": {
+          "id": -9187139618589426193,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower020",
+          "indie_battletower006",
+          "indie_battletower014"
+        ],
+        "weekShowName": {
+          "id": -8251957875943771019,
+          "text": null
+        }
+      }
+    }
+  },
+  "7": {
+    "icon": "",
+    "name": {
+      "id": -5559916544335592365,
+      "text": null
+    },
+    "weeks": {
+      "3": {
+        "includeGameIdList": [
+          "indie_battletower013",
+          "indie_battletower005",
+          "indie_battletower006"
+        ],
+        "weekShowName": {
+          "id": -1902221142690520973,
+          "text": null
+        }
+      },
+      "1": {
+        "includeGameIdList": [
+          "indie_battletower021",
+          "indie_battletower024",
+          "indie_battletower002"
+        ],
+        "weekShowName": {
+          "id": 2567818678257610380,
+          "text": null
+        }
+      },
+      "2": {
+        "includeGameIdList": [
+          "indie_battletower025",
+          "indie_battletower009",
+          "indie_battletower015"
+        ],
+        "weekShowName": {
+          "id": -169189273170702734,
+          "text": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "test": {
+    "iconId": "icon_scan"
+  },
+  "zfydef_thunder": {
+    "iconId": "icon_zfydef_thunder"
+  },
+  "agtrinit_createtree_hdg034": {
+    "iconId": "icon_battle_boss_agtrinit_hdg034"
+  },
+  "cornerstone_enhance": {
+    "iconId": "icon_cornerstone_enhance"
+  },
+  "cornerstone_general": {
+    "iconId": "icon_cornerstone_general"
+  }
+}

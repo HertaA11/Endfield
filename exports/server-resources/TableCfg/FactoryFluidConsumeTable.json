@@ -1,0 +1,12 @@
+{
+  "liquid_cleaner_1": {
+    "id": "liquid_cleaner_1",
+    "liquidable": [
+      "item_liquid_sewage",
+      "item_liquid_xiranite_poly",
+      "item_liquid_xiranite_lowpoly",
+      "item_gas_copper_bright_turbid"
+    ],
+    "msPerRound": 2000
+  }
+}

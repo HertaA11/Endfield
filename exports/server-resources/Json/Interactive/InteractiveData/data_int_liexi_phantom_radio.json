@@ -1,0 +1,958 @@
+{
+  "id": "int_liexi_phantom_radio",
+  "factionIndex": 4,
+  "name": "int_liexi_phantom_radio",
+  "bornTag": [
+    {
+      "tagId": 897573633
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "int_empty_postmodel",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "propertyList": [
+        {
+          "key": "value_bool",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "dont_log_error",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "target_list",
+          "value": {
+            "type": 14,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "follow_type",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": []
+          }
+        }
+      ]
+    },
+    {
+      "propertyList": [
+        {
+          "key": "shape",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 2,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1092616192,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "center",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1077936128,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1077936128,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1077936128,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "interactive_direction_check",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_area_offset",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_area_radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1092616192,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_area_height",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1084227584,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_angle",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1135869952,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_angle_offset",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "player_direction_check",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "is_important",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "in_trigger_volume_performance",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [],
+  "aoiRadiusType": 0,
+  "configProperties": [
+    {
+      "key": "camEffect",
+      "value": {
+        "type": 7,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": "P_fxlsq_indie_dg002__dream_pp"
+          }
+        ]
+      }
+    },
+    {
+      "key": "effect",
+      "value": {
+        "type": 7,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": "P_liexi_phantom_01"
+          }
+        ]
+      }
+    },
+    {
+      "key": "radioId",
+      "value": {
+        "type": 7,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": null
+          }
+        ]
+      }
+    }
+  ],
+  "dataMap": {
+    "actionList": [
+      {
+        "_dontLogWarning": false,
+        "_ID": 1,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "2c80491a",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 2,
+        "_value": {
+          "constValue": false,
+          "idRef": 23,
+          "paramSource": -1,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 2,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "77ddc2ee",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 3,
+        "_effectSaveId": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "effectId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 3,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "28f9acbe",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 4,
+        "_value": {
+          "constValue": false,
+          "idRef": 24,
+          "paramSource": -1,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 4,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "43d506b8",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_effectSaveId": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ppId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 6,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "8b8122c1",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 7,
+        "_value": {
+          "constValue": false,
+          "idRef": 22,
+          "paramSource": -1,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 7,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "eec082e4",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 8,
+        "_effectKey": {
+          "constValue": "",
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "effect"
+        },
+        "_effectSaveId": {
+          "paramTarget": 0,
+          "path": "$7@_effectSaveId"
+        },
+        "_finishOnDead": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_followRot": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_offset": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 8,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "2e07b841",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 9,
+        "_key": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "effectId"
+        },
+        "_value": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "$7@_effectSaveId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 9,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "8ca8a2fe",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 10,
+        "_seconds": {
+          "constValue": 1.0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 10,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "e6b1754b",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_condition": {
+          "constValue": true,
+          "idRef": 21,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_onFalseID": 12,
+        "_onTrueID": 11
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 11,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "9de6869b",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_info": {
+          "constValue": "RadioId为空！！",
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 12,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "20d75168",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_idList": [
+          13,
+          18
+        ]
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 13,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "6abd6302",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 14,
+        "_attenuationType": {
+          "constValue": 36,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_enableAdvancedOptions": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_entityPtr": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        },
+        "_fromBegin": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_index": {
+          "constValue": -1,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_noFlushAfterLoading": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_npcProxyId": null,
+        "_onlyOnce": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_radioId": {
+          "constValue": "",
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "radioId"
+        },
+        "_reverbOffset": {
+          "constValue": 1.0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_useNpcProxy": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_voOffset": {
+          "constValue": 1.0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 18,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "e06e7383",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 19,
+        "_value": {
+          "constValue": false,
+          "idRef": 25,
+          "paramSource": -1,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 14,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "4cada79d",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 15,
+        "_effectSaveId": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "effectId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 19,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "36bd98bb",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 20,
+        "_effectKey": {
+          "constValue": "",
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "camEffect"
+        },
+        "_effectSaveId": {
+          "paramTarget": 0,
+          "path": "$19@_effectSaveId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 15,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "d6feb612",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 16,
+        "_effectSaveId": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ppId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 20,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "09f6a253",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_key": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ppId"
+        },
+        "_value": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "$19@_effectSaveId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 16,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "695468a2",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_callClientOutputUIDs": null,
+        "_eventArgsPtr": {
+          "constValue": {
+            "key": "event_args"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_eventName": {
+          "constValue": "#695468a2",
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_useCustomEvent": false,
+        "_waitForCallback": true,
+        "_withEventArgs": false
+      }
+    ],
+    "getterList": [
+      {
+        "_dontLogWarning": false,
+        "_ID": 23,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "f428302e",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_valueA": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "effectId"
+        },
+        "_valueB": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 24,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "32692de3",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_valueA": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ppId"
+        },
+        "_valueB": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 22,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "fc1f5d69",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_comparer": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        },
+        "_value": {
+          "constValue": 0,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 21,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "7de536c6",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_value": {
+          "constValue": "",
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "radioId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 25,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "93660460",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_value": {
+          "constValue": "",
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "radioId"
+        }
+      }
+    ],
+    "headerList": [
+      {
+        "_dontLogWarning": false,
+        "_ID": 0,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "d21c13ee",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_filterLevel": 0,
+        "_filterMask": 0,
+        "_filterMode": false,
+        "_nextID": 1,
+        "_priority": 0,
+        "_triggerActiveDuring": 0,
+        "_validate": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_targetEntity": null,
+        "_targetEntityList": {
+          "constValue": null,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_targetEntityListOutput": null,
+        "_triggerTarget": 0
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 5,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "8a57bb88",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_filterLevel": 0,
+        "_filterMask": 0,
+        "_filterMode": false,
+        "_nextID": 6,
+        "_priority": 0,
+        "_triggerActiveDuring": 0,
+        "_validate": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_targetEntity": null,
+        "_targetEntityList": {
+          "constValue": null,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_targetEntityListOutput": null,
+        "_triggerTarget": 0
+      }
+    ]
+  },
+  "facOccDis": 0.0,
+  "hideInDialog": false,
+  "mountPoints": [],
+  "propertyIdToKeyMap": {
+    "1": "state",
+    "1026": "effect",
+    "1027": "radioId",
+    "1028": "camEffect"
+  },
+  "propertyKeyToIdMap": {
+    "camEffect": 1028,
+    "effect": 1026,
+    "radioId": 1027,
+    "state": 1
+  },
+  "relatedGuideTimestampGameVar": null,
+  "saveProperties": [
+    {
+      "key": "state",
+      "value": {
+        "type": 3,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "templateVariant": {},
+  "tempProperties": [
+    {
+      "key": "effectId",
+      "value": {
+        "type": 3,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "ppId",
+      "value": {
+        "type": 3,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": null
+          }
+        ]
+      }
+    }
+  ],
+  "useGlobalVar": false,
+  "useMapVar": false
+}

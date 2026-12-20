@@ -1,0 +1,562 @@
+{
+  "id": "int_erosion_core",
+  "factionIndex": 4,
+  "name": "int_erosion_core",
+  "bornTag": [
+    {
+      "tagId": 984306050
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "int_ErosionCore",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "propertyList": [
+        {
+          "key": "shape",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "extent",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "center",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1056964608,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "height",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "load_from_table",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "active_skill",
+          "value": {
+            "type": 8,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "passive_skill",
+          "value": {
+            "type": 8,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "skill_blackboard",
+          "value": {
+            "type": 8,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "battle_enable_extra_check",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "bomb_check_ignore_raycast",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "use_self_blackboard",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "play_battle_hit_effect",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "trigger_hit_cd",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "disable_added_buff",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "skill_blackboard_self",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        }
+      ],
+      "battleShapeData": {
+        "_center": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "_centerXKey": "",
+        "_centerYKey": "",
+        "_centerZKey": "",
+        "_extent": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "_extentXKey": "",
+        "_extentYKey": "",
+        "_extentZKey": "",
+        "_height": 1.0,
+        "_heightKey": "",
+        "_radius": 0.5,
+        "_radiusKey": "",
+        "_rotationOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "_shape": 1,
+        "_useCenterKey": false,
+        "_useExtentKey": false
+      },
+      "enableExtraCheck": true
+    },
+    {
+      "propertyList": [],
+      "audioData": {
+        "audioNameDict": {
+          "4": [
+            "au_int_erosion_core_appear"
+          ],
+          "7": [
+            "au_int_erosion_core_idle_loop"
+          ],
+          "9": [
+            "au_int_erosion_core_hit"
+          ],
+          "10": [
+            "au_int_erosion_core_disappear"
+          ]
+        },
+        "customAudioData": [],
+        "openAudio": true,
+        "useActiveStencil": false,
+        "useAttackStencil": true,
+        "useCollectStencil": false,
+        "useCustomStencil": false,
+        "useDestroyStencil": false,
+        "useDynamicLevel": false,
+        "useInteractStencil": false,
+        "useRepairStencil": false,
+        "useTiggerStencil": false,
+        "useWorkStencil": true
+      }
+    },
+    {
+      "propertyList": [
+        {
+          "key": "use_interactive_behit",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "interactive_behit_config_key",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "ErosionCore"
+              }
+            ]
+          }
+        },
+        {
+          "key": "mount_point",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 52,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "propertyList": null,
+      "propertyStateData": [
+        {
+          "attackTags": 0,
+          "checkPerformTag": false,
+          "conditionExpression": "A",
+          "conditions": [
+            {
+              "conditionType": 1,
+              "gameEventsUpdateConfig": {
+                "events": [],
+                "needHide": false
+              },
+              "groupName": "A",
+              "levelEntityConfig": {
+                "isEnabled": false
+              },
+              "noUseConfig": {
+                "isUnlock": false
+              },
+              "propertyData": {
+                "bValue": false,
+                "compareType": 0,
+                "propertyName": "state",
+                "useBool": false,
+                "value": 1
+              },
+              "systemStateConfig": {
+                "succeed": false,
+                "systemState": 0,
+                "systemType": 0
+              },
+              "systemUnlockConfig": {
+                "isInvert": false,
+                "systemType": 0
+              },
+              "targetEntityConfig": {
+                "ignore": false,
+                "ignorePropertyName": null,
+                "propertyName": null,
+                "target": null,
+                "value": 0
+              }
+            }
+          ],
+          "eventId": null,
+          "expectedNewValue": 0,
+          "hasCustomLevelEvent": false,
+          "ignoreClientExpectedValue": false,
+          "ignoreInSpace": false,
+          "invokeOnceBeforeEndScan": true,
+          "isContinuous": false,
+          "logicCD": 0.0,
+          "optionIcon": null,
+          "optionName": {
+            "key": null
+          },
+          "performTag": 1,
+          "stepOnForceTrigger": false,
+          "stepOnStayTime": 0.0,
+          "triggerBasePropertyChanged": false,
+          "triggerId": 0,
+          "triggerType": 3
+        }
+      ],
+      "triggerBehaviourBase": null
+    },
+    {
+      "propertyList": null,
+      "propertyStateData": [
+        {
+          "attackTags": 0,
+          "checkPerformTag": false,
+          "conditionExpression": "B",
+          "conditions": [
+            {
+              "conditionType": 1,
+              "gameEventsUpdateConfig": {
+                "events": [],
+                "needHide": false
+              },
+              "groupName": "B",
+              "levelEntityConfig": {
+                "isEnabled": false
+              },
+              "noUseConfig": {
+                "isUnlock": false
+              },
+              "propertyData": {
+                "bValue": false,
+                "compareType": 1,
+                "propertyName": "state",
+                "useBool": false,
+                "value": 2
+              },
+              "systemStateConfig": {
+                "succeed": false,
+                "systemState": 0,
+                "systemType": 0
+              },
+              "systemUnlockConfig": {
+                "isInvert": false,
+                "systemType": 0
+              },
+              "targetEntityConfig": {
+                "ignore": false,
+                "ignorePropertyName": null,
+                "propertyName": null,
+                "target": null,
+                "value": 0
+              }
+            }
+          ],
+          "eventId": null,
+          "expectedNewValue": 0,
+          "hasCustomLevelEvent": false,
+          "ignoreClientExpectedValue": false,
+          "ignoreInSpace": false,
+          "invokeOnceBeforeEndScan": true,
+          "isContinuous": false,
+          "logicCD": 0.0,
+          "optionIcon": null,
+          "optionName": {
+            "key": null
+          },
+          "performTag": 1,
+          "stepOnForceTrigger": false,
+          "stepOnStayTime": 0.0,
+          "triggerBasePropertyChanged": false,
+          "triggerId": 1,
+          "triggerType": 4
+        }
+      ],
+      "triggerBehaviourBase": null
+    },
+    {
+      "propertyList": []
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [
+    {
+      "key": "state",
+      "value": {
+        "type": 3,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "aoiRadiusType": 0,
+  "configProperties": [
+    {
+      "key": "erosion_unlock_global_var",
+      "value": {
+        "type": 7,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "erosion_unlock_use_global_var",
+      "value": {
+        "type": 1,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "num_list",
+      "value": {
+        "type": 4,
+        "valueArray": []
+      }
+    },
+    {
+      "key": "position_list",
+      "value": {
+        "type": 12,
+        "valueArray": []
+      }
+    },
+    {
+      "key": "variable",
+      "value": {
+        "type": 1,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "dataMap": null,
+  "facOccDis": 0.5,
+  "hideInDialog": false,
+  "mountPoints": [
+    {
+      "mountPoint": 52,
+      "name": "VB_Hit"
+    }
+  ],
+  "propertyIdToKeyMap": {
+    "4": "state",
+    "1025": "position_list",
+    "1027": "num_list",
+    "1029": "erosion_unlock_use_global_var",
+    "1030": "erosion_unlock_global_var",
+    "1031": "variable"
+  },
+  "propertyKeyToIdMap": {
+    "erosion_unlock_global_var": 1030,
+    "erosion_unlock_use_global_var": 1029,
+    "num_list": 1027,
+    "position_list": 1025,
+    "state": 4,
+    "variable": 1031
+  },
+  "relatedGuideTimestampGameVar": null,
+  "saveProperties": [],
+  "templateVariant": {},
+  "tempProperties": null,
+  "useGlobalVar": false,
+  "useMapVar": true
+}

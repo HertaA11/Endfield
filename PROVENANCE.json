@@ -1,0 +1,201 @@
+{
+  "snapshot": "r18",
+  "client_version": "1.7.2",
+  "source_archive": "Campofinale_optimized(1).zip",
+  "source_archive_sha256": "aaba731ec77ab4b61fe37f576382da21b9966e86344b64ac76cb7c8a5df2032f",
+  "changes_from_source_archive": [
+    {
+      "path": "server/Campofinale.Protocol/Campofinale.proto",
+      "kind": "modified"
+    },
+    {
+      "path": "server/Campofinale.Protocol/CsMsgId.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/Campofinale.Protocol/ScMsgId.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/ConfigFile.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Crypto/ChaChaStream.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Database/Database.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Game/BitsetManager.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Game/GameConstants.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Game/MissionSys/GameMission.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Game/MissionSys/GameQuest.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Game/MissionSys/MissionSystem.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Game/SceneManager.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Http/CurrentRemoteConfig.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Http/Dispatch.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Http/SDK.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Network/ClientTransport.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Network/Packet.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/NotifyManager.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsActivityReflowNewGainOneTimeReward.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsBattleOp.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsBitsetRemove.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsBitsetRemoveAll.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsCharBagSetCurrTeamIndex.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsCharBagSetTeam.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsCharBagSetTeamLeader.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsCreateRole.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsFriendChatMsgSend.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsGameTimeFreeze.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsLogin.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsMissionEventTrigger.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsPing.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsSceneLoadFinish.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsSceneSetLevelScriptActive.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsSceneTouchTriggerVolumeReq.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsTrackMission.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Cs/HandleCsUpdateQuestObjective.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Sc/PacketScActivitySync.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Sc/PacketScFactorySync.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Sc/PacketScSelfSceneInfo.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Sc/PacketScSpaceshipSync.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Packets/Sc/PacketScSyncAllRoleScene.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Player.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Resource/GameEnums.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Resource/Json/MissionRuntimeAsset.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Resource/ResourceManager.cs",
+      "kind": "modified"
+    },
+    {
+      "path": "server/src/Resource/Table/ActivityReflowTable.cs",
+      "kind": "added"
+    },
+    {
+      "path": "server/src/Server.cs",
+      "kind": "modified"
+    }
+  ],
+  "running_server_dll_sha256": "461691cdfcb2d639b37cb467599eae5129c4f2462d4612ff820c175eb3cfa8d6",
+  "resources": "exports/server-resources",
+  "database_included": false,
+  "credentials_included": false,
+  "full_story_verified": false
+}

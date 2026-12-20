@@ -1,0 +1,551 @@
+{
+  "airWalls": [],
+  "aiTransData": [],
+  "autoSpawnedInteractives": [],
+  "blackbox": null,
+  "buildableCondition": null,
+  "cameraPoses": [],
+  "charPatrol": [],
+  "doodadGroup": [],
+  "dynamicOccludeAreas": [],
+  "enemies": [],
+  "enemyGroup": [],
+  "enemyPatrol": [],
+  "environmentVolumes": [],
+  "factoryMines": [],
+  "factoryPredefineData": {
+    "powerGates": []
+  },
+  "factoryRegions": [],
+  "functionArea": {
+    "baseData": [
+      {
+        "bufferDistance": 0.0,
+        "defaultOff": false,
+        "enableFactoryHide": false,
+        "euler": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "factoryHideDesc": null,
+        "functionType": 2,
+        "hasCondition": false,
+        "index": 0,
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "playerCenterChannelMask": 1,
+        "posList": null,
+        "postion": {
+          "x": -1625.300048828125,
+          "y": 417.66162109375,
+          "z": -338.6999816894531
+        },
+        "radius": 0.0,
+        "shapeType": 1,
+        "size": {
+          "x": 160.0,
+          "y": 30.0,
+          "z": 80.69999694824219
+        },
+        "uniqueId": 25600040001
+      }
+    ],
+    "functionAreaConditions": [],
+    "ranges": [
+      {
+        "m_center": {
+          "x": -1625.300048828125,
+          "y": 417.66162109375,
+          "z": -338.6999816894531
+        },
+        "m_size": {
+          "x": 160.0,
+          "y": 30.0,
+          "z": 80.70001220703125
+        }
+      }
+    ],
+    "specificDatas": [
+      {
+        "conditionalEntries": null,
+        "depthText": {
+          "key": "scene_map02_lv002_regiontoast_deep_33"
+        },
+        "mainTitle": {
+          "key": "scene_map02_lv002_sub01_tips_1"
+        },
+        "priority": 1,
+        "saveId": 293,
+        "subTitle": {
+          "key": "scene_map02_lv002_regiontoast_tips_33"
+        }
+      }
+    ]
+  },
+  "guideHints": [],
+  "interactiveLockData": [
+    {
+      "locks": [
+        {
+          "interactiveId": 0,
+          "miniGameIds": null,
+          "optionUnlock": {
+            "key": ""
+          },
+          "overrideViewConfigHash": "",
+          "panelBtnTxt": {
+            "key": ""
+          },
+          "panelDecoTxt": {
+            "key": ""
+          },
+          "panelDesc": {
+            "key": ""
+          },
+          "panelDescTitle": {
+            "key": ""
+          },
+          "panelIconSpritePath": "",
+          "panelTextConfigured": false,
+          "panelTitle": {
+            "key": ""
+          },
+          "questId": "e6m1_q#14",
+          "seamlessBlendToPerf": false,
+          "skipSubmitBoard": false,
+          "submitId": "",
+          "toastFailed": {
+            "key": ""
+          },
+          "toastSuccess": {
+            "key": ""
+          },
+          "unlockType": 4
+        }
+      ],
+      "logicIdGlobal": 25600040001
+    }
+  ],
+  "interactives": [
+    {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 0,
+      "createState": 0,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_campfire_v2",
+      "entityType": 32,
+      "forceLoad": true,
+      "keepCrossMap": false,
+      "levelLogicId": 25600040000,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -1663.3050537109375,
+        "y": 408.3420104980469,
+        "z": -323.66400146484375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {
+        "50": [
+          {
+            "key": "use_level_event_click",
+            "value": {
+              "type": 2,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": ""
+                }
+              ]
+            }
+          },
+          {
+            "key": "level_event_id_click",
+            "value": {
+              "type": 8,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": null
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": null
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": null
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": null
+                }
+              ]
+            }
+          },
+          {
+            "key": "click_option_name_list",
+            "value": {
+              "type": 8,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": "lang_int_campfire_option_1"
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": "lang_int_campfire_option_2"
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": "lang_int_campfire_option_3"
+                },
+                {
+                  "valueBit64": 0,
+                  "valueString": "lang_int_campfire_option_4"
+                }
+              ]
+            }
+          }
+        ],
+        "51": [
+          {
+            "key": "use_level_event_trigger",
+            "value": {
+              "type": 2,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": ""
+                }
+              ]
+            }
+          },
+          {
+            "key": "level_event_id_trigger",
+            "value": {
+              "type": 8,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": {
+        "conditionOperator": 1,
+        "reverse": false,
+        "subConditions": [
+          {
+            "compareOperator": 0,
+            "compareTarget": 3,
+            "missionId": "e6m1"
+          },
+          {
+            "compareOperator": 0,
+            "compareTarget": 2,
+            "missionId": "e6m1"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "key": "position",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -993006869,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137452713,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1012641543,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 0,
+      "createState": 0,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_event_trigger",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 25600040001,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -1710.4139404296875,
+        "y": 409.1600036621094,
+        "z": -338.510009765625
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {
+        "0": [
+          {
+            "key": "size",
+            "value": {
+              "type": 11,
+              "valueArray": [
+                {
+                  "valueBit64": 1077936128,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1084227584,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1084227584,
+                  "valueString": ""
+                }
+              ]
+            }
+          },
+          {
+            "key": "check_angle_offset",
+            "value": {
+              "type": 5,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": ""
+                }
+              ]
+            }
+          }
+        ],
+        "43": [
+          {
+            "key": "available_list",
+            "value": {
+              "type": 4,
+              "valueArray": []
+            }
+          }
+        ],
+        "50": [
+          {
+            "key": "use_level_event_click",
+            "value": {
+              "type": 2,
+              "valueArray": [
+                {
+                  "valueBit64": 1,
+                  "valueString": ""
+                }
+              ]
+            }
+          },
+          {
+            "key": "level_event_id_click",
+            "value": {
+              "type": 8,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": "teleport_map02_lv002"
+                }
+              ]
+            }
+          },
+          {
+            "key": "click_option_name_list",
+            "value": {
+              "type": 8,
+              "valueArray": [
+                {
+                  "valueBit64": 0,
+                  "valueString": "key_hint_dungeon_leave"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": {
+        "conditionOperator": 1,
+        "reverse": false,
+        "subConditions": [
+          {
+            "compareOperator": 0,
+            "compareTarget": 3,
+            "missionId": "e6m1"
+          },
+          {
+            "compareOperator": 0,
+            "compareTarget": 2,
+            "missionId": "e6m1"
+          }
+        ]
+      },
+      "properties": []
+    }
+  ],
+  "levelIdNum": 256,
+  "levelScriptBriefDataDict": {
+    "25600040000": {
+      "dataPath": {
+        "hash": -3111440052469950131
+      },
+      "interactiveActiveRiskEntityIdList": [
+        25600040000
+      ],
+      "levelScriptType": 0,
+      "maxStage": 1,
+      "parentLevelScriptId": 0,
+      "properties": [
+        {
+          "key": "door_open",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        },
+        {
+          "key": "camp_active",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        }
+      ],
+      "propertyIdToKeyMap": {
+        "1": "door_open",
+        "3": "camp_active"
+      },
+      "refWorldEntityIdList": null,
+      "scriptId": 25600040000
+    },
+    "25600040001": {
+      "dataPath": {
+        "hash": -6628397796679940571
+      },
+      "interactiveActiveRiskEntityIdList": [
+        25600040001
+      ],
+      "levelScriptType": 0,
+      "maxStage": 1,
+      "parentLevelScriptId": 0,
+      "properties": [],
+      "propertyIdToKeyMap": {},
+      "refWorldEntityIdList": null,
+      "scriptId": 25600040001
+    }
+  },
+  "levelScriptDataPathDict": {},
+  "levelUIs": [],
+  "levelWideConfigs": {},
+  "mapVolumeDatas": [],
+  "missionAreas": [],
+  "npcAttractPointData": [],
+  "npcClusters": [],
+  "npcGroup": [],
+  "npcPatrol": [],
+  "npcs": [],
+  "patrols": [],
+  "predefinedParams": [],
+  "riftVolumes": [],
+  "safeZone": {
+    "boxes": []
+  },
+  "sceneId": "indie_dg005",
+  "sludgeDatas": [],
+  "spawners": [],
+  "specificData": null,
+  "splines": [],
+  "waterVolumes": [],
+  "worldWayPointData": []
+}

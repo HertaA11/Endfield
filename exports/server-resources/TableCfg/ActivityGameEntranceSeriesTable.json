@@ -1,0 +1,57 @@
+{
+  "activity_puzzle_1": {
+    "introMissionId": "",
+    "seriesMap": {
+      "activity_puzzle_v1d1": {
+        "achieveId": "achv_event_wuling_challenge_dung",
+        "bgImg": "activity_bg_dungeon",
+        "bgPrefab": "ActivityChallengeDungeonBgV1D1",
+        "name": {
+          "id": 3912150395501237730,
+          "text": null
+        },
+        "sortId": 2
+      },
+      "activity_puzzle_v1d7": {
+        "achieveId": "achv_event_wuling_challenge_dung_04",
+        "bgImg": "activity_bg_dungeon",
+        "bgPrefab": "ActivityChallengeDungeonBgV1D7",
+        "name": {
+          "id": -6121330234314046012,
+          "text": null
+        },
+        "sortId": 5
+      },
+      "activity_puzzle_v1d6": {
+        "achieveId": "achv_event_wuling_challenge_dung_03",
+        "bgImg": "activity_bg_dungeon",
+        "bgPrefab": "ActivityChallengeDungeonBgV1D6",
+        "name": {
+          "id": 6109282669232800390,
+          "text": null
+        },
+        "sortId": 4
+      },
+      "activity_puzzle_v1d0": {
+        "achieveId": "achv_event_tundra_challenge_dung",
+        "bgImg": "activity_bg_dungeon",
+        "bgPrefab": "ActivityChallengeDungeonBgV1D0",
+        "name": {
+          "id": 7097341103228430754,
+          "text": null
+        },
+        "sortId": 1
+      },
+      "activity_puzzle_v1d4": {
+        "achieveId": "achv_event_wuling_challenge_dung_02",
+        "bgImg": "activity_bg_dungeon",
+        "bgPrefab": "ActivityChallengeDungeonBgV1D4",
+        "name": {
+          "id": -1177206493420244590,
+          "text": null
+        },
+        "sortId": 3
+      }
+    }
+  }
+}

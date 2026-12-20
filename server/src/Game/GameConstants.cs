@@ -1,0 +1,30 @@
+﻿namespace Campofinale.Game
+{
+    public static class GameConstants
+    {
+        //TODO, have to check if this is really userful for support different platform or if android version doesn't need the GAME_VERSION_ASSET_URL (probably not?)
+        //So, in case is useful only if the android build it's different than 0.5.28
+        /*public static List<GameVersionConst> GAME_VERSIONS = new()
+        {
+            new GameVersionConst("0.5.28"), //Windows CBT2
+            new GameVersionConst("0.5.5"), //Android CBT2
+
+        };*/
+
+        //Not used on top ^
+        public static string GAME_VERSION = "1.7.2";
+        public static string GAME_VERSION_ANDROID = "1.7.2";
+        public static string GAME_VERSION_ASSET_URL = "https://beyond.hg-cdn.com/uXUuLlNbIYmMMTlN/0.5/update/6/1/Windows/0.5.28_U1mgxrslUitdn3hb/files";//CBT 2 
+        public static int MAX_TEAMS_NUMBER = 5; //Not used yet
+        public static (ulong, string) SERVER_UID = (99, "99"); //Not used yet, to implement!!
+
+        // 场景 ID（硬编码场景编号的语义收敛）
+        public const int SceneIdBase = 87;      // 基地 / 默认主场景
+        public const int SceneIdSpaceship = 98; // 飞船场景
+
+        // 抽卡稀有度等级
+        public const int RarityFourStar = 4;    // 四星
+        public const int RarityFiveStar = 5;    // 五星
+        public const int RaritySixStar = 6;     // 六星
+    }
+}

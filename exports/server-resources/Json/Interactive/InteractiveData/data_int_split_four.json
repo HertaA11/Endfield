@@ -1,0 +1,1268 @@
+{
+  "id": "int_split_four",
+  "factionIndex": 4,
+  "name": "int_split_four",
+  "bornTag": [
+    {
+      "tagId": -1672050065
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "int_splitPlatform_04_postmodel",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "propertyList": [
+        {
+          "key": "value_bool",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "dont_log_error",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "target_list",
+          "value": {
+            "type": 14,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "follow_type",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": []
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": []
+          }
+        }
+      ]
+    },
+    {
+      "propertyList": [
+        {
+          "key": "shape",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "center",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1079949394,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1084017869,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "interactive_direction_check",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_area_offset",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_area_radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1092616192,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_area_height",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1084227584,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_angle",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1135869952,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "check_angle_offset",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "player_direction_check",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "is_important",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "in_trigger_volume_performance",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [],
+  "aoiRadiusType": 0,
+  "configProperties": [
+    {
+      "key": "firstBack",
+      "value": {
+        "type": 11,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          },
+          {
+            "valueBit64": -1069547520,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "firstMove",
+      "value": {
+        "type": 11,
+        "valueArray": [
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 1077936128,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "secondBack",
+      "value": {
+        "type": 11,
+        "valueArray": [
+          {
+            "valueBit64": -1069547520,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "secondMove",
+      "value": {
+        "type": 11,
+        "valueArray": [
+          {
+            "valueBit64": 1077936128,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          },
+          {
+            "valueBit64": 0,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "dataMap": {
+    "actionList": [
+      {
+        "_dontLogWarning": false,
+        "_ID": 1,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "8624d215",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 2,
+        "_value": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ifAvailable"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 2,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "7484257d",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 3,
+        "_key": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ifAvailable"
+        },
+        "_value": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 3,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "cefb8476",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 4,
+        "_seconds": {
+          "constValue": 0.20000000298023224,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 4,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "608898d2",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_idList": [
+          6,
+          5
+        ]
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 6,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "18abdfb3",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 7,
+        "_duration": {
+          "constValue": 2.5,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_ease": {
+          "constValue": 1,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_endPos": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "MoveHere"
+        },
+        "_entity": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        },
+        "_relativeMoveDistance": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "firstMove"
+        },
+        "_tweenId": {
+          "paramTarget": 0,
+          "path": "$6@_tweenId"
+        },
+        "_useRelative": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 5,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "3ab788e2",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_configKey": {
+          "constValue": {
+            "key": "camera_shake_config_common_007SplitPlatform"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_position": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": 26,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_shakeId": {
+          "paramTarget": 0,
+          "path": "$5@_shakeId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 7,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "b3e1d966",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_idList": [
+          9,
+          8
+        ]
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 9,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "fb0380b3",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 10,
+        "_duration": {
+          "constValue": 2.5,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_ease": {
+          "constValue": 1,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_endPos": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "MoveHere"
+        },
+        "_entity": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        },
+        "_relativeMoveDistance": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "secondMove"
+        },
+        "_tweenId": {
+          "paramTarget": 0,
+          "path": "$9@_tweenId"
+        },
+        "_useRelative": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 8,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "601cfeed",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_configKey": {
+          "constValue": {
+            "key": "camera_shake_config_common_007SplitPlatform"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_position": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": 27,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_shakeId": {
+          "paramTarget": 0,
+          "path": "$8@_shakeId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 10,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "15e09031",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 11,
+        "_configKey": {
+          "constValue": {
+            "key": "camera_shake_config_common_007SplitPlatform"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_position": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": 27,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_shakeId": {
+          "paramTarget": 0,
+          "path": "$10@_shakeId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 11,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "484850c1",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 12,
+        "_seconds": {
+          "constValue": 1.5,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 12,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "c953035e",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_idList": [
+          14,
+          13
+        ]
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 14,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "63379c67",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 15,
+        "_duration": {
+          "constValue": 2.5,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_ease": {
+          "constValue": 1,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_endPos": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "MoveHere"
+        },
+        "_entity": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        },
+        "_relativeMoveDistance": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "secondBack"
+        },
+        "_tweenId": {
+          "paramTarget": 0,
+          "path": "$14@_tweenId"
+        },
+        "_useRelative": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 13,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "3367c803",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_configKey": {
+          "constValue": {
+            "key": "camera_shake_config_common_007SplitPlatform"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_position": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": 29,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_shakeId": {
+          "paramTarget": 0,
+          "path": "$13@_shakeId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 15,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "06dcd141",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_idList": [
+          17,
+          16
+        ]
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 17,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "a9b53807",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 18,
+        "_duration": {
+          "constValue": 2.5,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_ease": {
+          "constValue": 1,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_endPos": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "MoveHere"
+        },
+        "_entity": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        },
+        "_relativeMoveDistance": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": -1,
+          "paramSource": 200,
+          "path": "firstBack"
+        },
+        "_tweenId": {
+          "paramTarget": 0,
+          "path": "$17@_tweenId"
+        },
+        "_useRelative": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 16,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "e1a05ff3",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_configKey": {
+          "constValue": {
+            "key": "camera_shake_config_common_007SplitPlatform"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_position": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": 30,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_shakeId": {
+          "paramTarget": 0,
+          "path": "$16@_shakeId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 18,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "9ae9ae4f",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": 19,
+        "_configKey": {
+          "constValue": {
+            "key": "camera_shake_config_common_007SplitPlatform"
+          },
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_position": {
+          "constValue": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "idRef": 30,
+          "paramSource": -1,
+          "path": ""
+        },
+        "_shakeId": {
+          "paramTarget": 0,
+          "path": "$18@_shakeId"
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 19,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "c5bd1c5f",
+        "scopeMask": 1,
+        "useCurrentScope": true,
+        "useGraphScope": true,
+        "_nextID": -1,
+        "_key": {
+          "constValue": false,
+          "idRef": -1,
+          "paramSource": 100,
+          "path": "ifAvailable"
+        },
+        "_value": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        }
+      }
+    ],
+    "getterList": [
+      {
+        "_dontLogWarning": false,
+        "_ID": 26,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "fd8baca8",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 27,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "3595af20",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 27,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "3595af20",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 29,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "eeeff6a4",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 30,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "8f3836c9",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      },
+      {
+        "_dontLogWarning": false,
+        "_ID": 30,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "8f3836c9",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_target": {
+          "constValue": {
+            "logicId": 0,
+            "slotId": 0,
+            "useSlotId": false
+          },
+          "idRef": -1,
+          "paramSource": 1001,
+          "path": ""
+        }
+      }
+    ],
+    "headerList": [
+      {
+        "_dontLogWarning": false,
+        "_ID": 0,
+        "_releaseWhenExecutionFinished": false,
+        "_uid": "f40d867a",
+        "scopeMask": 1,
+        "useCurrentScope": false,
+        "useGraphScope": true,
+        "_filterLevel": 0,
+        "_filterMask": 0,
+        "_filterMode": false,
+        "_nextID": 1,
+        "_priority": 0,
+        "_triggerActiveDuring": 0,
+        "_validate": {
+          "constValue": true,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_targetEntity": null,
+        "_targetEntityList": {
+          "constValue": null,
+          "idRef": -1,
+          "paramSource": 0,
+          "path": ""
+        },
+        "_targetEntityListOutput": null,
+        "_triggerTarget": 0
+      }
+    ]
+  },
+  "facOccDis": 0.5,
+  "hideInDialog": false,
+  "mountPoints": [],
+  "propertyIdToKeyMap": {
+    "1025": "firstMove",
+    "1026": "secondMove",
+    "1027": "firstBack",
+    "1028": "secondBack"
+  },
+  "propertyKeyToIdMap": {
+    "firstBack": 1027,
+    "firstMove": 1025,
+    "secondBack": 1028,
+    "secondMove": 1026
+  },
+  "relatedGuideTimestampGameVar": null,
+  "saveProperties": [],
+  "templateVariant": {
+    "int_split_four_01": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {},
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_splitPlatform_03_postmodel"
+      },
+      "mountPoints": {
+        "enabled": true,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_split_four_02": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {},
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": true,
+        "value": "int_splitPlatform_02_postmodel"
+      },
+      "mountPoints": {
+        "enabled": true,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    },
+    "int_split_four_03": {
+      "aoiRadiusType": {
+        "enabled": false,
+        "value": 0
+      },
+      "bornTag": {
+        "enabled": false,
+        "value": []
+      },
+      "componentDiffProperties": {},
+      "delayRecyclePerformTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "delayToRecycleTime": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "diffProperties": [],
+      "facOccDis": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "factionIndex": {
+        "enabled": false,
+        "value": 4
+      },
+      "globalVarDiff": [],
+      "hideInDialog": {
+        "enabled": false,
+        "value": false
+      },
+      "mapVarDiff": [],
+      "modelId": {
+        "enabled": false,
+        "value": ""
+      },
+      "mountPoints": {
+        "enabled": true,
+        "value": []
+      },
+      "relatedGuideTimestampGameVar": {
+        "enabled": false,
+        "value": null
+      }
+    }
+  },
+  "tempProperties": [
+    {
+      "key": "ifAvailable",
+      "value": {
+        "type": 1,
+        "valueArray": [
+          {
+            "valueBit64": 1,
+            "valueString": null
+          }
+        ]
+      }
+    }
+  ],
+  "useGlobalVar": false,
+  "useMapVar": false
+}

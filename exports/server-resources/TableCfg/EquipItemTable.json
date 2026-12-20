@@ -1,0 +1,1385 @@
+{
+  "item_sp_2_moss_2_agrange_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -1328329696692907716,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 790557329841835232,
+      "text": null
+    },
+    "itemId": "item_sp_2_moss_2_agrange_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_inkbiter_1_wgshoal_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 1,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -4536734839963778380,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -3098149765093317961,
+      "text": null
+    },
+    "itemId": "item_inkbiter_1_wgshoal_1_1",
+    "levelUpChargeCount": 3,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_hsmob_1_grass_2_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -3609851333872018116,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 2070541847597618565,
+      "text": null
+    },
+    "itemId": "item_hsmob_1_grass_2_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_slimeml_1_agrange_1_moss_2_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 1,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -6655564193092092111,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -2686656630512167098,
+      "text": null
+    },
+    "itemId": "item_slimeml_1_agrange_1_moss_2_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_agfly_1_agmelee_1_moss_2_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -3348579060409097400,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 6193745100079865950,
+      "text": null
+    },
+    "itemId": "item_agfly_1_agmelee_1_moss_2_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_rec_hp_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -8054378962185786291,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -6918270636110910292,
+      "text": null
+    },
+    "itemId": "item_bottled_rec_hp_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_hscrane_1_hsmob_1_grass_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.4",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 9221496008641322428,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 3780203522613000284,
+      "text": null
+    },
+    "itemId": "item_hscrane_1_hsmob_1_grass_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_agmelee_1_moss_1_lbmob_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 5395481818643033259,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -680512979851725075,
+      "text": null
+    },
+    "itemId": "item_agmelee_1_moss_1_lbmob_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_rec_hp_3": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -6109773244964004084,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4976438653912981635,
+      "text": null
+    },
+    "itemId": "item_bottled_rec_hp_3",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_dog_1_slimeml_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 1,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -9049302157487501850,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 7288363644661233375,
+      "text": null
+    },
+    "itemId": "item_dog_1_slimeml_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_bottled_flower2spc_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 2425671572270357544,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 859076467510387896,
+      "text": null
+    },
+    "itemId": "item_bottled_flower2spc_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_flower2spc_3": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 7945965798870911085,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 3331996200539629935,
+      "text": null
+    },
+    "itemId": "item_bottled_flower2spc_3",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_rec_hp_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 2903669325111643494,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -1439202190793498927,
+      "text": null
+    },
+    "itemId": "item_bottled_rec_hp_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_bottled_food_3": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -5175369612815585321,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -8457878035559146175,
+      "text": null
+    },
+    "itemId": "item_bottled_food_3",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_corp2_animal_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 0.5,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 5,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 9032151526114615526,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 8684772601235769851,
+      "text": null
+    },
+    "itemId": "item_corp2_animal_1",
+    "levelUpChargeCount": 3,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_flower2spc_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -2027835744601761337,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4377184491355635014,
+      "text": null
+    },
+    "itemId": "item_bottled_flower2spc_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_food_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 3297876608961002819,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -8417053270349903258,
+      "text": null
+    },
+    "itemId": "item_bottled_food_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_food_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -6131556303160143714,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4650949147196682735,
+      "text": null
+    },
+    "itemId": "item_bottled_food_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_rec_hp_4": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -839793960751993448,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -647958977540911332,
+      "text": null
+    },
+    "itemId": "item_bottled_rec_hp_4",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_sp_1_moss_1_agmelee_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -2439730942564348662,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4192524234984748527,
+      "text": null
+    },
+    "itemId": "item_sp_1_moss_1_agmelee_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_bottled_rec_hp_5": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -6713988442431560068,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 4300210357620426996,
+      "text": null
+    },
+    "itemId": "item_bottled_rec_hp_5",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_food_5": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -1495345835989830834,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 4693844237441593555,
+      "text": null
+    },
+    "itemId": "item_bottled_food_5",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_bottled_food_4": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 3116006572262803160,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 3827766662081059094,
+      "text": null
+    },
+    "itemId": "item_bottled_food_4",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_corp1_animal_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.4",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -5084474309644287553,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -7783177320252267692,
+      "text": null
+    },
+    "itemId": "item_corp1_animal_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_plant_moss_spc_powder_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 8263784840394966437,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 7116457935022373852,
+      "text": null
+    },
+    "itemId": "item_plant_moss_spc_powder_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_lbmob_1_moss_2_bottled_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 0.5,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 5,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -5051812314509565471,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 1289146831834411556,
+      "text": null
+    },
+    "itemId": "item_lbmob_1_moss_2_bottled_1",
+    "levelUpChargeCount": 3,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_grass1spc_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -2811002798759876007,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 3052876948374771408,
+      "text": null
+    },
+    "itemId": "item_bottled_grass1spc_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_corp4_grass2_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.4",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -2107394969692806102,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -3876801649026392313,
+      "text": null
+    },
+    "itemId": "item_corp4_grass2_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_corp4_spc": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 1,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 2157856763967374904,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 4489670239906424568,
+      "text": null
+    },
+    "itemId": "item_corp4_spc",
+    "levelUpChargeCount": 3,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_bottled_moss_2_animal_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.35",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 8122163191126807773,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4693592637798770463,
+      "text": null
+    },
+    "itemId": "item_bottled_moss_2_animal_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_plant_grass_powder_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -363590511558523555,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 9029221409402710790,
+      "text": null
+    },
+    "itemId": "item_plant_grass_powder_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_plant_grass_powder_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 3299261730324011796,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 248490109843525928,
+      "text": null
+    },
+    "itemId": "item_plant_grass_powder_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_flower1spc_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -5474378461976084960,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 2510827832689144878,
+      "text": null
+    },
+    "itemId": "item_bottled_flower1spc_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_bottled_flower1spc_3": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 1774486067577461173,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4527368866314728073,
+      "text": null
+    },
+    "itemId": "item_bottled_flower1spc_3",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_bottled_insec1_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 4,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 8640531877366130860,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 7915809737687752706,
+      "text": null
+    },
+    "itemId": "item_bottled_insec1_2",
+    "levelUpChargeCount": 2,
+    "levelUpRecoverUpperCount": 0,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 0,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_slimeml_1_erhound_1_agfly_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 0.5,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 5,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 6861366044094665774,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -948169165157717398,
+      "text": null
+    },
+    "itemId": "item_slimeml_1_erhound_1_agfly_1_1",
+    "levelUpChargeCount": 3,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_grass1spc_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 2709895782467526152,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -8796290394733510884,
+      "text": null
+    },
+    "itemId": "item_bottled_grass1spc_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_plant_moss_powder_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -3399592080340277525,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -2246780726082083952,
+      "text": null
+    },
+    "itemId": "item_plant_moss_powder_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_wgslime_1_hsmob_1_grass_2_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.35",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 4382109395031010839,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 1254664909988494515,
+      "text": null
+    },
+    "itemId": "item_wgslime_1_hsmob_1_grass_2_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_bottled_flower1spc_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 3815229642279144409,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 3393588303512952334,
+      "text": null
+    },
+    "itemId": "item_bottled_flower1spc_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_wgthorns_1_mushbug_spmushroom1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 4,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -1427311010168582659,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 8768367607049677511,
+      "text": null
+    },
+    "itemId": "item_wgthorns_1_mushbug_spmushroom1_1",
+    "levelUpChargeCount": 2,
+    "levelUpRecoverUpperCount": 0,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 0,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_insec1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 4,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 7325222698210257940,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 1636356658842109830,
+      "text": null
+    },
+    "itemId": "item_bottled_insec1_1",
+    "levelUpChargeCount": 2,
+    "levelUpRecoverUpperCount": 0,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 0,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_plant_grass_spc_powder_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 4595419945012922973,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 2018656827438378933,
+      "text": null
+    },
+    "itemId": "item_plant_grass_spc_powder_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_lbmob_1_lbshamman_1_sp_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "any",
+      "0.25"
+    ],
+    "condType": 3,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 8013758586754842089,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 9163309280433076254,
+      "text": null
+    },
+    "itemId": "item_lbmob_1_lbshamman_1_sp_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_plant_grass_spc_powder_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 866368306635958242,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 2396858191554347599,
+      "text": null
+    },
+    "itemId": "item_plant_grass_spc_powder_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_plant_moss_spc_powder_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 0,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -6412244077357986291,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 1965822311190836598,
+      "text": null
+    },
+    "itemId": "item_plant_moss_spc_powder_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 1,
+    "useTarget": 1
+  },
+  "item_slwood_1_hshog_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 0.5,
+    "chargeCount": 2,
+    "checkTarget": 1,
+    "condParams": [],
+    "condType": 5,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 234990178062301369,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 4564938997629838276,
+      "text": null
+    },
+    "itemId": "item_slwood_1_hshog_1_1",
+    "levelUpChargeCount": 3,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_dog_hsmob_corp_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.6",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 8200191701273600433,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 2425052054398872109,
+      "text": null
+    },
+    "itemId": "item_dog_hsmob_corp_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 0
+  },
+  "item_bottled_grass2spc_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 588622282212307786,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4402393827992851102,
+      "text": null
+    },
+    "itemId": "item_bottled_grass2spc_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_lbshamman_1_agmelee_1_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "any",
+      "0.25"
+    ],
+    "condType": 3,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -5782139704286528083,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 830620358317259146,
+      "text": null
+    },
+    "itemId": "item_lbshamman_1_agmelee_1_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_bottled_grass2spc_1": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": -6555615673410933593,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": -4325639937973091609,
+      "text": null
+    },
+    "itemId": "item_bottled_grass2spc_1",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  },
+  "item_plant_moss_powder_2": {
+    "autoCheckNotInFight": true,
+    "castTime": 2.0,
+    "chargeCount": 3,
+    "checkTarget": 1,
+    "condParams": [
+      "0.5",
+      "lt"
+    ],
+    "condType": 0,
+    "cooldown": 3.0,
+    "equipDesc": {
+      "id": 189205103366716769,
+      "text": null
+    },
+    "equipExtraDesc": {
+      "id": 1668255067512812388,
+      "text": null
+    },
+    "itemId": "item_plant_moss_powder_2",
+    "levelUpChargeCount": 4,
+    "levelUpRecoverUpperCount": 1,
+    "recoverTime": 60.0,
+    "recoverUpperCount": 1,
+    "toMainCharCount": 0,
+    "useTarget": 1
+  }
+}

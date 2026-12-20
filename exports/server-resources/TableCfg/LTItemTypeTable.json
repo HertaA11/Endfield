@@ -1,0 +1,26 @@
+{
+  "85": {
+    "daysBeforeExpireToNotify": 3,
+    "presetItemType": 86
+  },
+  "103": {
+    "daysBeforeExpireToNotify": 3,
+    "presetItemType": 104
+  },
+  "63": {
+    "daysBeforeExpireToNotify": 3,
+    "presetItemType": 62
+  },
+  "82": {
+    "daysBeforeExpireToNotify": 3,
+    "presetItemType": 81
+  },
+  "94": {
+    "daysBeforeExpireToNotify": 3,
+    "presetItemType": 93
+  },
+  "89": {
+    "daysBeforeExpireToNotify": 3,
+    "presetItemType": 90
+  }
+}

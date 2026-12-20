@@ -1,0 +1,3686 @@
+{
+  "indie_contract002": {
+    "activityId": "activity_contingency_contract_1",
+    "contractColMap": {
+      "23": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 23,
+            "conflictId": "",
+            "groupId": 1125,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 112501,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c_cc002_c1",
+            "groupId": 1100,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110002,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "1": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c_cc002_c1",
+            "groupId": 1100,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110001,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "2": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 2,
+            "conflictId": "",
+            "groupId": 1101,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110101,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "3": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c_cc002_c4",
+            "groupId": 1106,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110602,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c_cc002_c4",
+            "groupId": 1106,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110601,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "4": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "",
+            "groupId": 1132,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 113201,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 1
+          },
+          "3": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "",
+            "groupId": 1107,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 110703,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "5": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c_cc002_c5",
+            "groupId": 1108,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110802,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c_cc002_c5",
+            "groupId": 1108,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110801,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "6": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 6,
+            "conflictId": "",
+            "groupId": 1112,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 111201,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "7": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 7,
+            "conflictId": "",
+            "groupId": 1128,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 112801,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "8": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c_cc002_c8",
+            "groupId": 1113,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 111301,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "3": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c_cc002_c8",
+            "groupId": 1113,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 111303,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "9": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c_cc002_c9",
+            "groupId": 1110,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 111001,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "3": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c_cc002_c9",
+            "groupId": 1110,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 111003,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "10": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "c_cc002_hate",
+            "groupId": 1126,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 112701,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "3": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1104,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 110403,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "11": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "c_cc002_time1",
+            "groupId": 1138,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 113803,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "c_cc002_time1",
+            "groupId": 1138,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 113801,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "2": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "c_cc002_time1",
+            "groupId": 1138,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 113802,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "12": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 12,
+            "conflictId": "c_cc002_key1",
+            "groupId": 1103,
+            "keyId": "key1_v1d6",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110302,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "13": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 13,
+            "conflictId": "c_cc002_key1",
+            "groupId": 1135,
+            "keyId": "key1_v1d6",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 113502,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "14": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 14,
+            "conflictId": "c_cc002_key1",
+            "groupId": 1105,
+            "keyId": "key1_v1d6",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110502,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 1
+          }
+        }
+      },
+      "15": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c_cc002_c13",
+            "groupId": 1129,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 112901,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c_cc002_c13",
+            "groupId": 1129,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 112903,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "16": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c_cc002_c14",
+            "groupId": 1109,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 110901,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c_cc002_c14",
+            "groupId": 1109,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 110903,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "17": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "",
+            "groupId": 1116,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 111602,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "",
+            "groupId": 1136,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 113603,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "18": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 18,
+            "conflictId": "",
+            "groupId": 1133,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 113302,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "19": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 19,
+            "conflictId": "",
+            "groupId": 1134,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 113402,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 19,
+            "conflictId": "",
+            "groupId": 1117,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 111703,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "20": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 20,
+            "conflictId": "c_cc002_c18",
+            "groupId": 1137,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 113702,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          },
+          "1": {
+            "canPreview": false,
+            "column": 20,
+            "conflictId": "c_cc002_c18",
+            "groupId": 1137,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 113701,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "21": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 21,
+            "conflictId": "c_cc002_c19",
+            "groupId": 1123,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 112302,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 21,
+            "conflictId": "c_cc002_c19",
+            "groupId": 1123,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 112303,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "22": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c_cc002_c20",
+            "groupId": 1124,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 112402,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c_cc002_c20",
+            "groupId": 1124,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 112403,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      }
+    },
+    "contractGroupMap": {
+      "1107": {
+        "contractMap": {
+          "110703": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "",
+            "groupId": 1107,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 110703,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1134": {
+        "contractMap": {
+          "113402": {
+            "canPreview": false,
+            "column": 19,
+            "conflictId": "",
+            "groupId": 1134,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 113402,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1108": {
+        "contractMap": {
+          "110802": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c_cc002_c5",
+            "groupId": 1108,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110802,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "110801": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c_cc002_c5",
+            "groupId": 1108,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110801,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1135": {
+        "contractMap": {
+          "113502": {
+            "canPreview": false,
+            "column": 13,
+            "conflictId": "c_cc002_key1",
+            "groupId": 1135,
+            "keyId": "key1_v1d6",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 113502,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1109": {
+        "contractMap": {
+          "110901": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c_cc002_c14",
+            "groupId": 1109,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 110901,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "110903": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c_cc002_c14",
+            "groupId": 1109,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 110903,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1136": {
+        "contractMap": {
+          "113603": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "",
+            "groupId": 1136,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 113603,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1110": {
+        "contractMap": {
+          "111001": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c_cc002_c9",
+            "groupId": 1110,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 111001,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "111003": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c_cc002_c9",
+            "groupId": 1110,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 111003,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1137": {
+        "contractMap": {
+          "113702": {
+            "canPreview": false,
+            "column": 20,
+            "conflictId": "c_cc002_c18",
+            "groupId": 1137,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 113702,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          },
+          "113701": {
+            "canPreview": false,
+            "column": 20,
+            "conflictId": "c_cc002_c18",
+            "groupId": 1137,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 113701,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1138": {
+        "contractMap": {
+          "113802": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "c_cc002_time1",
+            "groupId": 1138,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 113802,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "113803": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "c_cc002_time1",
+            "groupId": 1138,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 113803,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 1
+          },
+          "113801": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "c_cc002_time1",
+            "groupId": 1138,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 113801,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1112": {
+        "contractMap": {
+          "111201": {
+            "canPreview": false,
+            "column": 6,
+            "conflictId": "",
+            "groupId": 1112,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 111201,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1113": {
+        "contractMap": {
+          "111301": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c_cc002_c8",
+            "groupId": 1113,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 111301,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "111303": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c_cc002_c8",
+            "groupId": 1113,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 111303,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1116": {
+        "contractMap": {
+          "111602": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "",
+            "groupId": 1116,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 111602,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1117": {
+        "contractMap": {
+          "111703": {
+            "canPreview": false,
+            "column": 19,
+            "conflictId": "",
+            "groupId": 1117,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 111703,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1123": {
+        "contractMap": {
+          "112302": {
+            "canPreview": false,
+            "column": 21,
+            "conflictId": "c_cc002_c19",
+            "groupId": 1123,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 112302,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "112303": {
+            "canPreview": false,
+            "column": 21,
+            "conflictId": "c_cc002_c19",
+            "groupId": 1123,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 112303,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1124": {
+        "contractMap": {
+          "112402": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c_cc002_c20",
+            "groupId": 1124,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 112402,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "112403": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c_cc002_c20",
+            "groupId": 1124,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 112403,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1125": {
+        "contractMap": {
+          "112501": {
+            "canPreview": false,
+            "column": 23,
+            "conflictId": "",
+            "groupId": 1125,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 112501,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1126": {
+        "contractMap": {
+          "112701": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "c_cc002_hate",
+            "groupId": 1126,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 112701,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1100": {
+        "contractMap": {
+          "110002": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c_cc002_c1",
+            "groupId": 1100,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110002,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "110001": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c_cc002_c1",
+            "groupId": 1100,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110001,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "1101": {
+        "contractMap": {
+          "110101": {
+            "canPreview": false,
+            "column": 2,
+            "conflictId": "",
+            "groupId": 1101,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110101,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "1128": {
+        "contractMap": {
+          "112801": {
+            "canPreview": false,
+            "column": 7,
+            "conflictId": "",
+            "groupId": 1128,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 112801,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1129": {
+        "contractMap": {
+          "112901": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c_cc002_c13",
+            "groupId": 1129,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 1,
+            "tagId": 112901,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "112903": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c_cc002_c13",
+            "groupId": 1129,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 3,
+            "tagId": 112903,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1103": {
+        "contractMap": {
+          "110302": {
+            "canPreview": false,
+            "column": 12,
+            "conflictId": "c_cc002_key1",
+            "groupId": 1103,
+            "keyId": "key1_v1d6",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110302,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1104": {
+        "contractMap": {
+          "110403": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1104,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 110403,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1105": {
+        "contractMap": {
+          "110502": {
+            "canPreview": false,
+            "column": 14,
+            "conflictId": "c_cc002_key1",
+            "groupId": 1105,
+            "keyId": "key1_v1d6",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110502,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1132": {
+        "contractMap": {
+          "113201": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "",
+            "groupId": 1132,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 113201,
+            "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1106": {
+        "contractMap": {
+          "110602": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c_cc002_c4",
+            "groupId": 1106,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 110602,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "110601": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c_cc002_c4",
+            "groupId": 1106,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 110601,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1133": {
+        "contractMap": {
+          "113302": {
+            "canPreview": false,
+            "column": 18,
+            "conflictId": "",
+            "groupId": 1133,
+            "keyId": "",
+            "lockIds": [
+              "key1_v1d6"
+            ],
+            "row": 2,
+            "tagId": 113302,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      }
+    },
+    "contractMap": {
+      "113802": {
+        "canPreview": false,
+        "column": 11,
+        "conflictId": "c_cc002_time1",
+        "groupId": 1138,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 113802,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "113803": {
+        "canPreview": false,
+        "column": 11,
+        "conflictId": "c_cc002_time1",
+        "groupId": 1138,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 113803,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 1
+      },
+      "110801": {
+        "canPreview": false,
+        "column": 5,
+        "conflictId": "c_cc002_c5",
+        "groupId": 1108,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 110801,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "110802": {
+        "canPreview": false,
+        "column": 5,
+        "conflictId": "c_cc002_c5",
+        "groupId": 1108,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 110802,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "110101": {
+        "canPreview": false,
+        "column": 2,
+        "conflictId": "",
+        "groupId": 1101,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 110101,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "112402": {
+        "canPreview": false,
+        "column": 22,
+        "conflictId": "c_cc002_c20",
+        "groupId": 1124,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 2,
+        "tagId": 112402,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "112403": {
+        "canPreview": false,
+        "column": 22,
+        "conflictId": "c_cc002_c20",
+        "groupId": 1124,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 3,
+        "tagId": 112403,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "111001": {
+        "canPreview": false,
+        "column": 9,
+        "conflictId": "c_cc002_c9",
+        "groupId": 1110,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 111001,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "111703": {
+        "canPreview": false,
+        "column": 19,
+        "conflictId": "",
+        "groupId": 1117,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 3,
+        "tagId": 111703,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "113302": {
+        "canPreview": false,
+        "column": 18,
+        "conflictId": "",
+        "groupId": 1133,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 2,
+        "tagId": 113302,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "111003": {
+        "canPreview": false,
+        "column": 9,
+        "conflictId": "c_cc002_c9",
+        "groupId": 1110,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 111003,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "110302": {
+        "canPreview": false,
+        "column": 12,
+        "conflictId": "c_cc002_key1",
+        "groupId": 1103,
+        "keyId": "key1_v1d6",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 110302,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "111201": {
+        "canPreview": false,
+        "column": 6,
+        "conflictId": "",
+        "groupId": 1112,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 111201,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "113502": {
+        "canPreview": false,
+        "column": 13,
+        "conflictId": "c_cc002_key1",
+        "groupId": 1135,
+        "keyId": "key1_v1d6",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 113502,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "112801": {
+        "canPreview": false,
+        "column": 7,
+        "conflictId": "",
+        "groupId": 1128,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 112801,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "110502": {
+        "canPreview": false,
+        "column": 14,
+        "conflictId": "c_cc002_key1",
+        "groupId": 1105,
+        "keyId": "key1_v1d6",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 110502,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 1
+      },
+      "113701": {
+        "canPreview": false,
+        "column": 20,
+        "conflictId": "c_cc002_c18",
+        "groupId": 1137,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 1,
+        "tagId": 113701,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 10
+      },
+      "113702": {
+        "canPreview": false,
+        "column": 20,
+        "conflictId": "c_cc002_c18",
+        "groupId": 1137,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 2,
+        "tagId": 113702,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 10
+      },
+      "110001": {
+        "canPreview": false,
+        "column": 1,
+        "conflictId": "c_cc002_c1",
+        "groupId": 1100,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 110001,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "110703": {
+        "canPreview": false,
+        "column": 4,
+        "conflictId": "",
+        "groupId": 1107,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 110703,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "112302": {
+        "canPreview": false,
+        "column": 21,
+        "conflictId": "c_cc002_c19",
+        "groupId": 1123,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 2,
+        "tagId": 112302,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "110002": {
+        "canPreview": false,
+        "column": 1,
+        "conflictId": "c_cc002_c1",
+        "groupId": 1100,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 110002,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "112303": {
+        "canPreview": false,
+        "column": 21,
+        "conflictId": "c_cc002_c19",
+        "groupId": 1123,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 3,
+        "tagId": 112303,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 10
+      },
+      "111602": {
+        "canPreview": false,
+        "column": 17,
+        "conflictId": "",
+        "groupId": 1116,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 2,
+        "tagId": 111602,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "113201": {
+        "canPreview": false,
+        "column": 4,
+        "conflictId": "",
+        "groupId": 1132,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 113201,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 1
+      },
+      "110901": {
+        "canPreview": false,
+        "column": 16,
+        "conflictId": "c_cc002_c14",
+        "groupId": 1109,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 1,
+        "tagId": 110901,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "112501": {
+        "canPreview": false,
+        "column": 23,
+        "conflictId": "",
+        "groupId": 1125,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 1,
+        "tagId": 112501,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "110903": {
+        "canPreview": false,
+        "column": 16,
+        "conflictId": "c_cc002_c14",
+        "groupId": 1109,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 3,
+        "tagId": 110903,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "113402": {
+        "canPreview": false,
+        "column": 19,
+        "conflictId": "",
+        "groupId": 1134,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 2,
+        "tagId": 113402,
+        "unlockActivityStage": "activity_contingency_contract_1_stage_2",
+        "unlockScore": 10
+      },
+      "112701": {
+        "canPreview": false,
+        "column": 10,
+        "conflictId": "c_cc002_hate",
+        "groupId": 1126,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 112701,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "110403": {
+        "canPreview": false,
+        "column": 10,
+        "conflictId": "",
+        "groupId": 1104,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 110403,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "111301": {
+        "canPreview": false,
+        "column": 8,
+        "conflictId": "c_cc002_c8",
+        "groupId": 1113,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 111301,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "112901": {
+        "canPreview": false,
+        "column": 15,
+        "conflictId": "c_cc002_c13",
+        "groupId": 1129,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 1,
+        "tagId": 112901,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "113603": {
+        "canPreview": false,
+        "column": 17,
+        "conflictId": "",
+        "groupId": 1136,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 3,
+        "tagId": 113603,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "110601": {
+        "canPreview": false,
+        "column": 3,
+        "conflictId": "c_cc002_c4",
+        "groupId": 1106,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 110601,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "111303": {
+        "canPreview": false,
+        "column": 8,
+        "conflictId": "c_cc002_c8",
+        "groupId": 1113,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 111303,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "110602": {
+        "canPreview": false,
+        "column": 3,
+        "conflictId": "c_cc002_c4",
+        "groupId": 1106,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 110602,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "112903": {
+        "canPreview": false,
+        "column": 15,
+        "conflictId": "c_cc002_c13",
+        "groupId": 1129,
+        "keyId": "",
+        "lockIds": [
+          "key1_v1d6"
+        ],
+        "row": 3,
+        "tagId": 112903,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "113801": {
+        "canPreview": false,
+        "column": 11,
+        "conflictId": "c_cc002_time1",
+        "groupId": 1138,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 113801,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      }
+    }
+  },
+  "indie_contract001": {
+    "activityId": "activity_contingency_contract_0",
+    "contractColMap": {
+      "23": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 23,
+            "conflictId": "c1022",
+            "groupId": 1022,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 102201,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 10
+          },
+          "3": {
+            "canPreview": false,
+            "column": 23,
+            "conflictId": "c1022",
+            "groupId": 1022,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 3,
+            "tagId": 102202,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c1028",
+            "groupId": 1028,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 102803,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "1": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c1028",
+            "groupId": 1028,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 102801,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "2": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c1028",
+            "groupId": 1028,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102802,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "2": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 2,
+            "conflictId": "c1002",
+            "groupId": 1002,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100202,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "1": {
+            "canPreview": false,
+            "column": 2,
+            "conflictId": "c1002",
+            "groupId": 1002,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100201,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "3": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c1021",
+            "groupId": 1021,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 102103,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 0
+          },
+          "1": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c1021",
+            "groupId": 1021,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 102101,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "2": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c1021",
+            "groupId": 1021,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102102,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "4": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "c9001",
+            "groupId": 9001,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 900103,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "c9001",
+            "groupId": 9001,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 900101,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "2": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "c9001",
+            "groupId": 9001,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 900102,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "5": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c1009",
+            "groupId": 1009,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100902,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c1009",
+            "groupId": 1009,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100901,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "6": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 6,
+            "conflictId": "c1006",
+            "groupId": 1006,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100602,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 6,
+            "conflictId": "c1006",
+            "groupId": 1006,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100601,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "7": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 7,
+            "conflictId": "c1013",
+            "groupId": 1013,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 101301,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "3": {
+            "canPreview": false,
+            "column": 7,
+            "conflictId": "c1013",
+            "groupId": 1013,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 101303,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "8": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c1020",
+            "groupId": 1020,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102002,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c1020",
+            "groupId": 1020,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 102001,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "9": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c1005",
+            "groupId": 1005,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100502,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c1005",
+            "groupId": 1005,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100501,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "10": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1008,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 100803,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1010,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 101001,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "2": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1023,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102302,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "11": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "",
+            "groupId": 1014,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 101402,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "",
+            "groupId": 1034,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 103401,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 1
+          },
+          "2": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "",
+            "groupId": 1033,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 103302,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "12": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 12,
+            "conflictId": "c1000c1001",
+            "groupId": 1000,
+            "keyId": "key2",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 100003,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "13": {
+        "contractRowMap": {
+          "3": {
+            "canPreview": false,
+            "column": 13,
+            "conflictId": "c1000c1001",
+            "groupId": 1032,
+            "keyId": "key2",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 103203,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "14": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 14,
+            "conflictId": "",
+            "groupId": 1012,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101201,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 14,
+            "conflictId": "",
+            "groupId": 1031,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 103102,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "15": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c1015",
+            "groupId": 1015,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101502,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "1": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c1015",
+            "groupId": 1015,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101501,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "16": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c1003",
+            "groupId": 1003,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 100302,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "1": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c1003",
+            "groupId": 1003,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 100301,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "17": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "c1004",
+            "groupId": 1004,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 100402,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "1": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "c1004",
+            "groupId": 1004,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 100401,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "18": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 18,
+            "conflictId": "",
+            "groupId": 1016,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101603,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 10
+          },
+          "1": {
+            "canPreview": false,
+            "column": 18,
+            "conflictId": "c1017c1019",
+            "groupId": 1017,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101701,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "19": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 19,
+            "conflictId": "c1017c1019",
+            "groupId": 1018,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101801,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "20": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 20,
+            "conflictId": "c1017c1019",
+            "groupId": 1019,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101901,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "21": {
+        "contractRowMap": {
+          "1": {
+            "canPreview": false,
+            "column": 21,
+            "conflictId": "c1017c1019",
+            "groupId": 1024,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 102401,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "22": {
+        "contractRowMap": {
+          "2": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c1011",
+            "groupId": 1011,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101102,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "1": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c1011",
+            "groupId": 1011,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101101,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      }
+    },
+    "contractGroupMap": {
+      "1015": {
+        "contractMap": {
+          "101502": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c1015",
+            "groupId": 1015,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101502,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "101501": {
+            "canPreview": false,
+            "column": 15,
+            "conflictId": "c1015",
+            "groupId": 1015,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101501,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1016": {
+        "contractMap": {
+          "101603": {
+            "canPreview": false,
+            "column": 18,
+            "conflictId": "",
+            "groupId": 1016,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101603,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1017": {
+        "contractMap": {
+          "101701": {
+            "canPreview": false,
+            "column": 18,
+            "conflictId": "c1017c1019",
+            "groupId": 1017,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101701,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1018": {
+        "contractMap": {
+          "101801": {
+            "canPreview": false,
+            "column": 19,
+            "conflictId": "c1017c1019",
+            "groupId": 1018,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101801,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1019": {
+        "contractMap": {
+          "101901": {
+            "canPreview": false,
+            "column": 20,
+            "conflictId": "c1017c1019",
+            "groupId": 1019,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101901,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1020": {
+        "contractMap": {
+          "102002": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c1020",
+            "groupId": 1020,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102002,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "102001": {
+            "canPreview": false,
+            "column": 8,
+            "conflictId": "c1020",
+            "groupId": 1020,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 102001,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1021": {
+        "contractMap": {
+          "102102": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c1021",
+            "groupId": 1021,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102102,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "102103": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c1021",
+            "groupId": 1021,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 102103,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 0
+          },
+          "102101": {
+            "canPreview": false,
+            "column": 3,
+            "conflictId": "c1021",
+            "groupId": 1021,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 102101,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "1022": {
+        "contractMap": {
+          "102202": {
+            "canPreview": false,
+            "column": 23,
+            "conflictId": "c1022",
+            "groupId": 1022,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 3,
+            "tagId": 102202,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 10
+          },
+          "102201": {
+            "canPreview": false,
+            "column": 23,
+            "conflictId": "c1022",
+            "groupId": 1022,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 102201,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1023": {
+        "contractMap": {
+          "102302": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1023,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102302,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1024": {
+        "contractMap": {
+          "102401": {
+            "canPreview": false,
+            "column": 21,
+            "conflictId": "c1017c1019",
+            "groupId": 1024,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 102401,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "9001": {
+        "contractMap": {
+          "900102": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "c9001",
+            "groupId": 9001,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 900102,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "900103": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "c9001",
+            "groupId": 9001,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 900103,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "900101": {
+            "canPreview": false,
+            "column": 4,
+            "conflictId": "c9001",
+            "groupId": 9001,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 900101,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1028": {
+        "contractMap": {
+          "102801": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c1028",
+            "groupId": 1028,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 102801,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "102802": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c1028",
+            "groupId": 1028,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 102802,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "102803": {
+            "canPreview": false,
+            "column": 1,
+            "conflictId": "c1028",
+            "groupId": 1028,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 102803,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "1000": {
+        "contractMap": {
+          "100003": {
+            "canPreview": false,
+            "column": 12,
+            "conflictId": "c1000c1001",
+            "groupId": 1000,
+            "keyId": "key2",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 100003,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1002": {
+        "contractMap": {
+          "100202": {
+            "canPreview": false,
+            "column": 2,
+            "conflictId": "c1002",
+            "groupId": 1002,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100202,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          },
+          "100201": {
+            "canPreview": false,
+            "column": 2,
+            "conflictId": "c1002",
+            "groupId": 1002,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100201,
+            "unlockActivityStage": "",
+            "unlockScore": 0
+          }
+        }
+      },
+      "1031": {
+        "contractMap": {
+          "103102": {
+            "canPreview": false,
+            "column": 14,
+            "conflictId": "",
+            "groupId": 1031,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 103102,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1003": {
+        "contractMap": {
+          "100302": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c1003",
+            "groupId": 1003,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 100302,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "100301": {
+            "canPreview": false,
+            "column": 16,
+            "conflictId": "c1003",
+            "groupId": 1003,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 100301,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1032": {
+        "contractMap": {
+          "103203": {
+            "canPreview": false,
+            "column": 13,
+            "conflictId": "c1000c1001",
+            "groupId": 1032,
+            "keyId": "key2",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 103203,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1004": {
+        "contractMap": {
+          "100402": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "c1004",
+            "groupId": 1004,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 100402,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "100401": {
+            "canPreview": false,
+            "column": 17,
+            "conflictId": "c1004",
+            "groupId": 1004,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 100401,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1033": {
+        "contractMap": {
+          "103302": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "",
+            "groupId": 1033,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 103302,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1005": {
+        "contractMap": {
+          "100502": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c1005",
+            "groupId": 1005,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100502,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "100501": {
+            "canPreview": false,
+            "column": 9,
+            "conflictId": "c1005",
+            "groupId": 1005,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100501,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1034": {
+        "contractMap": {
+          "103401": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "",
+            "groupId": 1034,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 103401,
+            "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1006": {
+        "contractMap": {
+          "100602": {
+            "canPreview": false,
+            "column": 6,
+            "conflictId": "c1006",
+            "groupId": 1006,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100602,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "100601": {
+            "canPreview": false,
+            "column": 6,
+            "conflictId": "c1006",
+            "groupId": 1006,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100601,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1008": {
+        "contractMap": {
+          "100803": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1008,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 100803,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1009": {
+        "contractMap": {
+          "100902": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c1009",
+            "groupId": 1009,
+            "keyId": "",
+            "lockIds": [],
+            "row": 2,
+            "tagId": 100902,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "100901": {
+            "canPreview": false,
+            "column": 5,
+            "conflictId": "c1009",
+            "groupId": 1009,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 100901,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1010": {
+        "contractMap": {
+          "101001": {
+            "canPreview": false,
+            "column": 10,
+            "conflictId": "",
+            "groupId": 1010,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 101001,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1011": {
+        "contractMap": {
+          "101102": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c1011",
+            "groupId": 1011,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101102,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          },
+          "101101": {
+            "canPreview": false,
+            "column": 22,
+            "conflictId": "c1011",
+            "groupId": 1011,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 1,
+            "tagId": 101101,
+            "unlockActivityStage": "",
+            "unlockScore": 10
+          }
+        }
+      },
+      "1012": {
+        "contractMap": {
+          "101201": {
+            "canPreview": false,
+            "column": 14,
+            "conflictId": "",
+            "groupId": 1012,
+            "keyId": "",
+            "lockIds": [
+              "key2"
+            ],
+            "row": 2,
+            "tagId": 101201,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1013": {
+        "contractMap": {
+          "101301": {
+            "canPreview": false,
+            "column": 7,
+            "conflictId": "c1013",
+            "groupId": 1013,
+            "keyId": "",
+            "lockIds": [],
+            "row": 1,
+            "tagId": 101301,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          },
+          "101303": {
+            "canPreview": false,
+            "column": 7,
+            "conflictId": "c1013",
+            "groupId": 1013,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 101303,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      },
+      "1014": {
+        "contractMap": {
+          "101402": {
+            "canPreview": false,
+            "column": 11,
+            "conflictId": "",
+            "groupId": 1014,
+            "keyId": "",
+            "lockIds": [],
+            "row": 3,
+            "tagId": 101402,
+            "unlockActivityStage": "",
+            "unlockScore": 1
+          }
+        }
+      }
+    },
+    "contractMap": {
+      "100602": {
+        "canPreview": false,
+        "column": 6,
+        "conflictId": "c1006",
+        "groupId": 1006,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 100602,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101201": {
+        "canPreview": false,
+        "column": 14,
+        "conflictId": "",
+        "groupId": 1012,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 101201,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101801": {
+        "canPreview": false,
+        "column": 19,
+        "conflictId": "c1017c1019",
+        "groupId": 1018,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 101801,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "102401": {
+        "canPreview": false,
+        "column": 21,
+        "conflictId": "c1017c1019",
+        "groupId": 1024,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 102401,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "101301": {
+        "canPreview": false,
+        "column": 7,
+        "conflictId": "c1013",
+        "groupId": 1013,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 101301,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101303": {
+        "canPreview": false,
+        "column": 7,
+        "conflictId": "c1013",
+        "groupId": 1013,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 101303,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101901": {
+        "canPreview": false,
+        "column": 20,
+        "conflictId": "c1017c1019",
+        "groupId": 1019,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 101901,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "100201": {
+        "canPreview": false,
+        "column": 2,
+        "conflictId": "c1002",
+        "groupId": 1002,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 100201,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "100202": {
+        "canPreview": false,
+        "column": 2,
+        "conflictId": "c1002",
+        "groupId": 1002,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 100202,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "103102": {
+        "canPreview": false,
+        "column": 14,
+        "conflictId": "",
+        "groupId": 1031,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 103102,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "100803": {
+        "canPreview": false,
+        "column": 10,
+        "conflictId": "",
+        "groupId": 1008,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 100803,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101402": {
+        "canPreview": false,
+        "column": 11,
+        "conflictId": "",
+        "groupId": 1014,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 101402,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "102001": {
+        "canPreview": false,
+        "column": 8,
+        "conflictId": "c1020",
+        "groupId": 1020,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 102001,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "900101": {
+        "canPreview": false,
+        "column": 4,
+        "conflictId": "c9001",
+        "groupId": 9001,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 900101,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "102002": {
+        "canPreview": false,
+        "column": 8,
+        "conflictId": "c1020",
+        "groupId": 1020,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 102002,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "900102": {
+        "canPreview": false,
+        "column": 4,
+        "conflictId": "c9001",
+        "groupId": 9001,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 900102,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "100301": {
+        "canPreview": false,
+        "column": 16,
+        "conflictId": "c1003",
+        "groupId": 1003,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 100301,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "900103": {
+        "canPreview": false,
+        "column": 4,
+        "conflictId": "c9001",
+        "groupId": 9001,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 900103,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "100302": {
+        "canPreview": false,
+        "column": 16,
+        "conflictId": "c1003",
+        "groupId": 1003,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 100302,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "100901": {
+        "canPreview": false,
+        "column": 5,
+        "conflictId": "c1009",
+        "groupId": 1009,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 100901,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "100902": {
+        "canPreview": false,
+        "column": 5,
+        "conflictId": "c1009",
+        "groupId": 1009,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 100902,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101501": {
+        "canPreview": false,
+        "column": 15,
+        "conflictId": "c1015",
+        "groupId": 1015,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 101501,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "103203": {
+        "canPreview": false,
+        "column": 13,
+        "conflictId": "c1000c1001",
+        "groupId": 1032,
+        "keyId": "key2",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 103203,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101502": {
+        "canPreview": false,
+        "column": 15,
+        "conflictId": "c1015",
+        "groupId": 1015,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 101502,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "102101": {
+        "canPreview": false,
+        "column": 3,
+        "conflictId": "c1021",
+        "groupId": 1021,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 102101,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "102102": {
+        "canPreview": false,
+        "column": 3,
+        "conflictId": "c1021",
+        "groupId": 1021,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 102102,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "100401": {
+        "canPreview": false,
+        "column": 17,
+        "conflictId": "c1004",
+        "groupId": 1004,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 100401,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "102103": {
+        "canPreview": false,
+        "column": 3,
+        "conflictId": "c1021",
+        "groupId": 1021,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 102103,
+        "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+        "unlockScore": 0
+      },
+      "100402": {
+        "canPreview": false,
+        "column": 17,
+        "conflictId": "c1004",
+        "groupId": 1004,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 100402,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "101001": {
+        "canPreview": false,
+        "column": 10,
+        "conflictId": "",
+        "groupId": 1010,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 101001,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "103302": {
+        "canPreview": false,
+        "column": 11,
+        "conflictId": "",
+        "groupId": 1033,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 103302,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "101603": {
+        "canPreview": false,
+        "column": 18,
+        "conflictId": "",
+        "groupId": 1016,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 101603,
+        "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+        "unlockScore": 10
+      },
+      "102201": {
+        "canPreview": false,
+        "column": 23,
+        "conflictId": "c1022",
+        "groupId": 1022,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 102201,
+        "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+        "unlockScore": 10
+      },
+      "102202": {
+        "canPreview": false,
+        "column": 23,
+        "conflictId": "c1022",
+        "groupId": 1022,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 3,
+        "tagId": 102202,
+        "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+        "unlockScore": 10
+      },
+      "100501": {
+        "canPreview": false,
+        "column": 9,
+        "conflictId": "c1005",
+        "groupId": 1005,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 100501,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "102801": {
+        "canPreview": false,
+        "column": 1,
+        "conflictId": "c1028",
+        "groupId": 1028,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 102801,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "100502": {
+        "canPreview": false,
+        "column": 9,
+        "conflictId": "c1005",
+        "groupId": 1005,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 100502,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "102802": {
+        "canPreview": false,
+        "column": 1,
+        "conflictId": "c1028",
+        "groupId": 1028,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 102802,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "101101": {
+        "canPreview": false,
+        "column": 22,
+        "conflictId": "c1011",
+        "groupId": 1011,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 101101,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "102803": {
+        "canPreview": false,
+        "column": 1,
+        "conflictId": "c1028",
+        "groupId": 1028,
+        "keyId": "",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 102803,
+        "unlockActivityStage": "",
+        "unlockScore": 0
+      },
+      "103401": {
+        "canPreview": false,
+        "column": 11,
+        "conflictId": "",
+        "groupId": 1034,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 103401,
+        "unlockActivityStage": "activity_contingency_contract_0_stage_2",
+        "unlockScore": 1
+      },
+      "101102": {
+        "canPreview": false,
+        "column": 22,
+        "conflictId": "c1011",
+        "groupId": 1011,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 2,
+        "tagId": 101102,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "101701": {
+        "canPreview": false,
+        "column": 18,
+        "conflictId": "c1017c1019",
+        "groupId": 1017,
+        "keyId": "",
+        "lockIds": [
+          "key2"
+        ],
+        "row": 1,
+        "tagId": 101701,
+        "unlockActivityStage": "",
+        "unlockScore": 10
+      },
+      "102302": {
+        "canPreview": false,
+        "column": 10,
+        "conflictId": "",
+        "groupId": 1023,
+        "keyId": "",
+        "lockIds": [],
+        "row": 2,
+        "tagId": 102302,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "100003": {
+        "canPreview": false,
+        "column": 12,
+        "conflictId": "c1000c1001",
+        "groupId": 1000,
+        "keyId": "key2",
+        "lockIds": [],
+        "row": 3,
+        "tagId": 100003,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      },
+      "100601": {
+        "canPreview": false,
+        "column": 6,
+        "conflictId": "c1006",
+        "groupId": 1006,
+        "keyId": "",
+        "lockIds": [],
+        "row": 1,
+        "tagId": 100601,
+        "unlockActivityStage": "",
+        "unlockScore": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,1128 @@
+{
+  "actionMap": {
+    "dataMap": {
+      "actionList": [
+        {
+          "_dontLogWarning": false,
+          "_ID": 6,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "a7986d03",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_curOptionIndex": null,
+          "_cutsceneId": {
+            "constValue": "cutscene_c27m3_diren_runout",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_enablePresetOption": null,
+          "_isMultiplePreload": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_lastOptionIndex": null,
+          "_multiCutsceneId": null,
+          "_newOptionIndex": null,
+          "_optionOperation": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_showAfterPreloadFinish": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 11,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "67cf6d37",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 12,
+          "_cutsceneId": {
+            "constValue": "cutscene_c27m3_diren_runout",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_existingEnemy": {
+            "constValue": [],
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_existingInteractives": {
+            "constValue": [],
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_existingSceneObjects": {
+            "constValue": [],
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_extraStreamPosition": {
+            "constValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_needLoadExtraStream": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_nodeEnablePreload": true,
+          "_preloadPriority": 0,
+          "_shouldWaitForFinish": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "afterMask": {
+            "constValue": {
+              "audioBlackScreenBehaviour": {
+                "presetBehaviour": 1,
+                "customRetainFlags": 2,
+                "isOverrideFadeInTime": false,
+                "overrideFadeInTimeSeconds": 0.0,
+                "isOverrideFadeOutTime": false,
+                "overrideFadeOutTimeSeconds": 0.0
+              },
+              "curve": null,
+              "customMaskType": 0,
+              "fadeInDuration": 0.5,
+              "fadeOutDuration": 0.0,
+              "maskType": 1,
+              "useCurve": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "beforeMask": {
+            "constValue": {
+              "audioBlackScreenBehaviour": {
+                "presetBehaviour": 1,
+                "customRetainFlags": 2,
+                "isOverrideFadeInTime": false,
+                "overrideFadeInTimeSeconds": 0.0,
+                "isOverrideFadeOutTime": false,
+                "overrideFadeOutTimeSeconds": 0.0
+              },
+              "curve": {
+                "preWrapMode": 8,
+                "postWrapMode": 8,
+                "keys": []
+              },
+              "customMaskType": 0,
+              "fadeInDuration": 1.0,
+              "fadeOutDuration": 0.5,
+              "maskType": 1,
+              "useCurve": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "overrideAfterMaskConfig": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "overrideBeforeMaskConfig": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 12,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "e1c391a7",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 13,
+          "afterMask": {
+            "constValue": {
+              "audioBlackScreenBehaviour": {
+                "presetBehaviour": 1,
+                "customRetainFlags": 2,
+                "isOverrideFadeInTime": false,
+                "overrideFadeInTimeSeconds": 0.0,
+                "isOverrideFadeOutTime": false,
+                "overrideFadeOutTimeSeconds": 0.0
+              },
+              "curve": null,
+              "customMaskType": 0,
+              "fadeInDuration": 0.5,
+              "fadeOutDuration": 0.5,
+              "maskType": 1,
+              "useCurve": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "beforeMask": {
+            "constValue": {
+              "audioBlackScreenBehaviour": {
+                "presetBehaviour": 1,
+                "customRetainFlags": 2,
+                "isOverrideFadeInTime": false,
+                "overrideFadeInTimeSeconds": 0.0,
+                "isOverrideFadeOutTime": false,
+                "overrideFadeOutTimeSeconds": 0.0
+              },
+              "curve": null,
+              "customMaskType": 0,
+              "fadeInDuration": 0.0,
+              "fadeOutDuration": 0.5,
+              "maskType": 1,
+              "useCurve": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "levelIdStr": {
+            "constValue": "",
+            "idRef": -1,
+            "paramSource": 1000,
+            "path": ""
+          },
+          "position": {
+            "constValue": {
+              "x": -730.7000122070312,
+              "y": 235.24000549316406,
+              "z": -1233.2099609375
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "rotationEuler": {
+            "constValue": {
+              "x": 0.0,
+              "y": 227.47000122070312,
+              "z": 0.0
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "teleportId": {
+            "constValue": "TpForLs_10100280007_e1c391a7",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "teleportUIType": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_dialogId": {
+            "constValue": "dlg_c27m3_10",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 13,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "708e2d9b",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_callClientOutputUIDs": null,
+          "_eventArgsPtr": {
+            "constValue": {
+              "key": "event_args"
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_eventName": {
+            "constValue": "#708e2d9b",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_useCustomEvent": false,
+          "_waitForCallback": true,
+          "_withEventArgs": false
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 29,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "ba2afc23",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_fromBegin": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_index": {
+            "constValue": -1,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_noFlushAfterLoading": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_onlyOnce": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_radioId": {
+            "constValue": "radio_c27m3_5",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        }
+      ],
+      "getterList": [],
+      "headerList": [
+        {
+          "_dontLogWarning": false,
+          "_ID": 5,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "4c4bb79e",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": false,
+          "_nextID": 6,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 10,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "b65e9f70",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": true,
+          "_nextID": 11,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0,
+          "_triggerSlotIdFilter": {
+            "constValue": 80002,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_triggerSlotIdOutput": null
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 28,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "898a7018",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": false,
+          "_nextID": 29,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0,
+          "_eventArgsPtr": null,
+          "_eventKey": {
+            "constValue": "#898a7018",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        }
+      ]
+    },
+    "paramBlackboard": {
+      "value": []
+    }
+  },
+  "activeShapeList": [
+    {
+      "eulerAngles": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "offset": {
+        "x": -728.6475830078125,
+        "y": 235.01661682128906,
+        "z": -1231.898193359375
+      },
+      "radius": 90.0,
+      "size": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "type": 2
+    }
+  ],
+  "allowStartOnTravelPole": false,
+  "allowTick": false,
+  "enablePreload": false,
+  "endType": 1,
+  "enemies": {
+    "30004": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 10100280007,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0053_hsmob",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -730.5,
+        "y": 234.96600341796875,
+        "z": -1225.863037109375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 319.7760009765625,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Levelact01",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 15,
+      "overrideAIAttrData": {
+        "innerCircleRange": 10.569999694824219,
+        "longSightRange": 12.0,
+        "shortSightRange": 5.53000020980835
+      },
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    },
+    "30005": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 10100280007,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0084_hshunt",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -722.8460083007812,
+        "y": 235.08099365234375,
+        "z": -1227.8280029296875
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 298.30499267578125,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Levelact04",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 15,
+      "overrideAIAttrData": {
+        "innerCircleRange": 10.569999694824219,
+        "longSightRange": 12.0,
+        "shortSightRange": 5.53000020980835
+      },
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    },
+    "30006": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 10100280007,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0053_hsmob",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -734.9199829101562,
+        "y": 235.55999755859375,
+        "z": -1231.6219482421875
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 336.51800537109375,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Levelact01",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 15,
+      "overrideAIAttrData": {
+        "innerCircleRange": 10.569999694824219,
+        "longSightRange": 12.0,
+        "shortSightRange": 5.53000020980835
+      },
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    },
+    "30007": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 10100280007,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0084_hshunt",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -730.2349853515625,
+        "y": 235.85400390625,
+        "z": -1236.7320556640625
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 328.1759948730469,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Levelact03",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 15,
+      "overrideAIAttrData": {
+        "innerCircleRange": 10.569999694824219,
+        "longSightRange": 12.0,
+        "shortSightRange": 5.53000020980835
+      },
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    },
+    "30008": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 10100280007,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0053_hsmob",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -730.47802734375,
+        "y": 234.98300170898438,
+        "z": -1229.718017578125
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 307.760986328125,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Talk02",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 15,
+      "overrideAIAttrData": {
+        "innerCircleRange": 10.569999694824219,
+        "longSightRange": 12.0,
+        "shortSightRange": 5.53000020980835
+      },
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    }
+  },
+  "exitBuffer": 0.0,
+  "exitBufferOverride": false,
+  "interactiveActiveRiskEntityIdList": null,
+  "interactiveLocks": {},
+  "interactives": {},
+  "levelScriptType": 0,
+  "lstTemplatePath": "",
+  "maxStage": 0,
+  "modules": {},
+  "npcs": {},
+  "parentLevelScriptId": 0,
+  "properties": null,
+  "propertyIdToKeyMap": null,
+  "refWorldEntityIdList": null,
+  "resetModeWhenActive": 0,
+  "resetModeWhenEnd": 0,
+  "scriptId": 10100280007,
+  "startShapeList": null,
+  "startType": 1,
+  "taskMap": {
+    "1fb37c35": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "e9f9acdf": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "e9f9acdf",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 4,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30006,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 12,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": true
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    },
+    "7445884d": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "51eb3795": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "51eb3795",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 4,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30008,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 12,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": true
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    },
+    "8ac71758": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "6ee4eee0": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "6ee4eee0",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 4,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30004,
+                  "useSlotId": true
+                },
+                {
+                  "logicId": 0,
+                  "slotId": 30005,
+                  "useSlotId": true
+                },
+                {
+                  "logicId": 0,
+                  "slotId": 30006,
+                  "useSlotId": true
+                },
+                {
+                  "logicId": 0,
+                  "slotId": 30007,
+                  "useSlotId": true
+                },
+                {
+                  "logicId": 0,
+                  "slotId": 30008,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 12,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": true
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    },
+    "aeb37b7a": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "32798e4d": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "32798e4d",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 4,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30005,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 12,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": true
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    },
+    "c89892e1": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "75c156ae": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "75c156ae",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 0,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_key": {
+              "constValue": "enemykilled",
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_mapId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_scriptId": {
+              "constValue": {
+                "scriptId": 0,
+                "<levelId>k__BackingField": 0
+              },
+              "idRef": -1,
+              "paramSource": 1002,
+              "path": ""
+            },
+            "_value": {
+              "constValue": 3,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            }
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    },
+    "d08e71e2": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "87111bf6": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "87111bf6",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 4,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30004,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 12,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": true
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    },
+    "e08b2460": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "722ea0c3": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "722ea0c3",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 4,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30007,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 12,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": true
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    }
+  },
+  "triggerVolumes": {
+    "80001": {
+      "enterCheckOnGround": false,
+      "exitShapeStartIndex": -1,
+      "isImportant": false,
+      "shapeList": [
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": -728.6475830078125,
+            "y": 235.01661682128906,
+            "z": -1231.898193359375
+          },
+          "radius": 10.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 2,
+          "size": {
+            "x": 3.0,
+            "y": 3.0,
+            "z": 3.0
+          }
+        }
+      ],
+      "slotId": 80001,
+      "triggerCountLimit": 1,
+      "triggerOnPole": false,
+      "waitSrvRes": false,
+      "usePointCheck": false
+    },
+    "80002": {
+      "enterCheckOnGround": false,
+      "exitShapeStartIndex": -1,
+      "isImportant": false,
+      "shapeList": [
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": -728.6475830078125,
+            "y": 235.01661682128906,
+            "z": -1231.898193359375
+          },
+          "radius": 30.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 2,
+          "size": {
+            "x": 3.0,
+            "y": 3.0,
+            "z": 3.0
+          }
+        }
+      ],
+      "slotId": 80002,
+      "triggerCountLimit": 1,
+      "triggerOnPole": false,
+      "waitSrvRes": false,
+      "usePointCheck": false
+    }
+  }
+}

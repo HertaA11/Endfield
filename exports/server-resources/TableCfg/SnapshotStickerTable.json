@@ -1,0 +1,863 @@
+{
+  "sticker_bp_5": {
+    "desc": {
+      "id": -3697772386756371426,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_5",
+    "id": "sticker_bp_5",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_5",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": -3383859320311756049,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 105,
+    "sourceText": {
+      "id": 1017479655683444967,
+      "text": null
+    }
+  },
+  "sticker_activity_4": {
+    "desc": {
+      "id": 450735362029586389,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_activity_4",
+    "id": "sticker_activity_4",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_activity_4",
+    "jumpId": "item_obtain_activity_checkin_universe",
+    "name": {
+      "id": -2039122778400754963,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 304,
+    "sourceText": {
+      "id": 269448111983585404,
+      "text": null
+    }
+  },
+  "sticker_bp_2": {
+    "desc": {
+      "id": -7418499411239994004,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_2",
+    "id": "sticker_bp_2",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_2",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": -894125251916651132,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 102,
+    "sourceText": {
+      "id": 2466835605096494839,
+      "text": null
+    }
+  },
+  "sticker_activity_1": {
+    "desc": {
+      "id": 3781233514450608100,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_activity_1",
+    "id": "sticker_activity_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_activity_1",
+    "jumpId": "item_obtain_activity_submit_food_1",
+    "name": {
+      "id": 489815909255288334,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 301,
+    "sourceText": {
+      "id": -8764632724441764901,
+      "text": null
+    }
+  },
+  "sticker_10": {
+    "desc": {
+      "id": 5974609380181905863,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_10",
+    "id": "sticker_10",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_10",
+    "jumpId": "",
+    "name": {
+      "id": -529386900960024837,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 210,
+    "sourceText": {
+      "id": -7750227311027547169,
+      "text": null
+    }
+  },
+  "sticker_giftpack_5": {
+    "desc": {
+      "id": -8363960802159307678,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_giftpack_5",
+    "id": "sticker_giftpack_5",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_giftpack_5",
+    "jumpId": "item_obtain_payshop_pack",
+    "name": {
+      "id": 1872066821686574199,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 605,
+    "sourceText": {
+      "id": 336457666795185044,
+      "text": null
+    }
+  },
+  "sticker_11": {
+    "desc": {
+      "id": 6216187123271813599,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_11",
+    "id": "sticker_11",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_11",
+    "jumpId": "",
+    "name": {
+      "id": 5262502698505007643,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 211,
+    "sourceText": {
+      "id": 603360732892307430,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d7_5": {
+    "desc": {
+      "id": 7006351353001550353,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d7_5",
+    "id": "sticker_channel_v1d7_5",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d7_5",
+    "jumpId": "",
+    "name": {
+      "id": -4851070465170032391,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 312,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_birthday_2027": {
+    "desc": {
+      "id": 8705454592037604724,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_birthday_2027",
+    "id": "sticker_birthday_2027",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_birthday_2027",
+    "jumpId": "",
+    "name": {
+      "id": 7667116762849600188,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 502,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_birthday_2026": {
+    "desc": {
+      "id": -1338794232137556141,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_birthday_2026",
+    "id": "sticker_birthday_2026",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_birthday_2026",
+    "jumpId": "",
+    "name": {
+      "id": 2237515372117798908,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 501,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_bp_1": {
+    "desc": {
+      "id": -5730362403404017558,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_1",
+    "id": "sticker_bp_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_1",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": -7017605943452332889,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 101,
+    "sourceText": {
+      "id": -4289811709317502108,
+      "text": null
+    }
+  },
+  "sticker_bp_4": {
+    "desc": {
+      "id": -3980969691430201050,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_4",
+    "id": "sticker_bp_4",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_4",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": -8469068128718442708,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 104,
+    "sourceText": {
+      "id": 2088985104998299437,
+      "text": null
+    }
+  },
+  "sticker_mkting_4": {
+    "desc": {
+      "id": 4860899797227962453,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_mkting_4",
+    "id": "sticker_mkting_4",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_mkting_4",
+    "jumpId": "",
+    "name": {
+      "id": -28253620686284853,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 404,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_activity_5": {
+    "desc": {
+      "id": -6713965908799882969,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_activity_5",
+    "id": "sticker_activity_5",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_activity_5",
+    "jumpId": "item_obtain_activity_contingency_contract_1",
+    "name": {
+      "id": -946361953876677138,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 306,
+    "sourceText": {
+      "id": 5016737240347105918,
+      "text": null
+    }
+  },
+  "sticker_bp_3": {
+    "desc": {
+      "id": 5896837542400548399,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_3",
+    "id": "sticker_bp_3",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_3",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": 2351281113499789958,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 103,
+    "sourceText": {
+      "id": 1940588906927242629,
+      "text": null
+    }
+  },
+  "sticker_bp_7": {
+    "desc": {
+      "id": 7997331116435253865,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_7",
+    "id": "sticker_bp_7",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_7",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": -8173815127095885235,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 107,
+    "sourceText": {
+      "id": -6920051617181730525,
+      "text": null
+    }
+  },
+  "sticker_mkting_1": {
+    "desc": {
+      "id": 3296924065926491732,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_mkting_1",
+    "id": "sticker_mkting_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_mkting_1",
+    "jumpId": "",
+    "name": {
+      "id": 9126533758789309054,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 401,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_mkting_5": {
+    "desc": {
+      "id": 2471228297896416104,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_mkting_5",
+    "id": "sticker_mkting_5",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_mkting_5",
+    "jumpId": "",
+    "name": {
+      "id": 1479466353182238454,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 405,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_mkting_2": {
+    "desc": {
+      "id": 6263045206202372041,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_mkting_2",
+    "id": "sticker_mkting_2",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_mkting_2",
+    "jumpId": "",
+    "name": {
+      "id": 4499988901776301501,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 402,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_6": {
+    "desc": {
+      "id": 414424285248395904,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_6",
+    "id": "sticker_6",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_6",
+    "jumpId": "item_obtain_kitestation",
+    "name": {
+      "id": -6565834307443881274,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 206,
+    "sourceText": {
+      "id": -5200073023492336162,
+      "text": null
+    }
+  },
+  "sticker_activity_3": {
+    "desc": {
+      "id": -8880868307430630125,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_activity_3",
+    "id": "sticker_activity_3",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_activity_3",
+    "jumpId": "item_obtain_activity_contingency_contract_0",
+    "name": {
+      "id": 3062361085809917984,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 303,
+    "sourceText": {
+      "id": 4763539375231183609,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d6_1": {
+    "desc": {
+      "id": -7262274183431932932,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d6_1",
+    "id": "sticker_channel_v1d6_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d6_1",
+    "jumpId": "",
+    "name": {
+      "id": -1869705091254783575,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 307,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_7": {
+    "desc": {
+      "id": -881040329022292389,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_7",
+    "id": "sticker_7",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_7",
+    "jumpId": "",
+    "name": {
+      "id": 6555771631374845671,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 207,
+    "sourceText": {
+      "id": 5364340504584084806,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d7_4": {
+    "desc": {
+      "id": 8162700527428817029,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d7_4",
+    "id": "sticker_channel_v1d7_4",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d7_4",
+    "jumpId": "",
+    "name": {
+      "id": 7283429824796484040,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 311,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_4": {
+    "desc": {
+      "id": 6755686675018285589,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_4",
+    "id": "sticker_4",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_4",
+    "jumpId": "item_obtain_kitestation",
+    "name": {
+      "id": -8036331141701191487,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 204,
+    "sourceText": {
+      "id": -8385307655071781694,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d7_1": {
+    "desc": {
+      "id": -295703951053700987,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d7_1",
+    "id": "sticker_channel_v1d7_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d7_1",
+    "jumpId": "",
+    "name": {
+      "id": 4057807306994074324,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 308,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_5": {
+    "desc": {
+      "id": 5512982861005490741,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_2",
+    "id": "sticker_5",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_2",
+    "jumpId": "item_obtain_kitestation",
+    "name": {
+      "id": -7518069560772106402,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 205,
+    "sourceText": {
+      "id": 5173057168486346409,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d7_2": {
+    "desc": {
+      "id": -9215058275152239782,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d7_2",
+    "id": "sticker_channel_v1d7_2",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d7_2",
+    "jumpId": "",
+    "name": {
+      "id": 1033749281043586308,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 309,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_2": {
+    "desc": {
+      "id": -7102669148548870714,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_5",
+    "id": "sticker_2",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_5",
+    "jumpId": "",
+    "name": {
+      "id": -6076987250037220458,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 202,
+    "sourceText": {
+      "id": -1841776760306630496,
+      "text": null
+    }
+  },
+  "sticker_giftpack_3": {
+    "desc": {
+      "id": 2008338669071138999,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_giftpack_3",
+    "id": "sticker_giftpack_3",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_giftpack_3",
+    "jumpId": "item_obtain_payshop_pack",
+    "name": {
+      "id": -6997620005812625061,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 603,
+    "sourceText": {
+      "id": 8420500163510585476,
+      "text": null
+    }
+  },
+  "sticker_3": {
+    "desc": {
+      "id": 3197852041463913505,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_3",
+    "id": "sticker_3",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_3",
+    "jumpId": "item_obtain_kitestation",
+    "name": {
+      "id": -5357451033321669098,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 203,
+    "sourceText": {
+      "id": -515893721520442427,
+      "text": null
+    }
+  },
+  "sticker_1": {
+    "desc": {
+      "id": 1777373509031422143,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_1",
+    "id": "sticker_1",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_1",
+    "jumpId": "",
+    "name": {
+      "id": -4303036307331513608,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 201,
+    "sourceText": {
+      "id": 4670412355699066359,
+      "text": null
+    }
+  },
+  "sticker_bp_6": {
+    "desc": {
+      "id": -1008371568953730433,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_6",
+    "id": "sticker_bp_6",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_6",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": 959144754907662238,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 106,
+    "sourceText": {
+      "id": -1810544206673376092,
+      "text": null
+    }
+  },
+  "sticker_8": {
+    "desc": {
+      "id": -4422116080542742057,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_8",
+    "id": "sticker_8",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_8",
+    "jumpId": "",
+    "name": {
+      "id": 6515357337749996523,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 208,
+    "sourceText": {
+      "id": -2927407061217330837,
+      "text": null
+    }
+  },
+  "sticker_bp_8": {
+    "desc": {
+      "id": 6566982289644911562,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_bp_8",
+    "id": "sticker_bp_8",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_bp_8",
+    "jumpId": "item_obtain_bp",
+    "name": {
+      "id": 6796353589971992181,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 108,
+    "sourceText": {
+      "id": 4405757753159544313,
+      "text": null
+    }
+  },
+  "sticker_9": {
+    "desc": {
+      "id": -499373646079645209,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_9",
+    "id": "sticker_9",
+    "isDefaultUnlock": true,
+    "itemId": "item_shot_sticker_9",
+    "jumpId": "",
+    "name": {
+      "id": 4475758150743165387,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 209,
+    "sourceText": {
+      "id": 7250361485257794030,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d7_3": {
+    "desc": {
+      "id": 3419284129207772720,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d7_3",
+    "id": "sticker_channel_v1d7_3",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d7_3",
+    "jumpId": "",
+    "name": {
+      "id": -2285695015481491932,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 310,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  },
+  "sticker_giftpack_4": {
+    "desc": {
+      "id": 7372189025159890804,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_giftpack_4",
+    "id": "sticker_giftpack_4",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_giftpack_4",
+    "jumpId": "item_obtain_payshop_pack",
+    "name": {
+      "id": 7569343550466986570,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 604,
+    "sourceText": {
+      "id": -2565964954407103168,
+      "text": null
+    }
+  },
+  "sticker_giftpack_1": {
+    "desc": {
+      "id": -2926252927800751029,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_giftpack_1",
+    "id": "sticker_giftpack_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_giftpack_1",
+    "jumpId": "item_obtain_payshop_pack",
+    "name": {
+      "id": -4243873224152663756,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 601,
+    "sourceText": {
+      "id": -8630511562476449999,
+      "text": null
+    }
+  },
+  "sticker_activity_2": {
+    "desc": {
+      "id": 6204406006515920166,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_activity_2",
+    "id": "sticker_activity_2",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_activity_2",
+    "jumpId": "item_obtain_activity_submit_food_2",
+    "name": {
+      "id": 3424807885840648329,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 302,
+    "sourceText": {
+      "id": 5369388744709015490,
+      "text": null
+    }
+  },
+  "sticker_channel_v1d3d6_1": {
+    "desc": {
+      "id": 8446221411710935969,
+      "text": null
+    },
+    "icon": "icon_shot_sticker_channel_v1d3d6_1",
+    "id": "sticker_channel_v1d3d6_1",
+    "isDefaultUnlock": false,
+    "itemId": "item_shot_sticker_channel_v1d3d6_1",
+    "jumpId": "",
+    "name": {
+      "id": -8149872193063322734,
+      "text": null
+    },
+    "rewardTaskId": "",
+    "sortId": 305,
+    "sourceText": {
+      "id": 0,
+      "text": null
+    }
+  }
+}

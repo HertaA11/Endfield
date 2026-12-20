@@ -1,0 +1,392 @@
+using Campofinale.Database;
+using Campofinale.Protocol;
+using Campofinale.Resource;
+using Campofinale.Resource.Json;
+
+namespace Campofinale.Game.MissionSys;
+
+public class MissionSystem
+{
+    public Player owner;
+    public List<GameMission> missions = new();
+    public List<GameQuest> quests = new();
+    public string curMission = "e0m0";
+
+    public MissionSystem(Player owner) { this.owner = owner; }
+
+    private MissionRuntimeAsset? GetMissionData(string id) =>
+        ResourceManager.missionDataTable.Find(mission => mission.missionId == id);
+
+    public MissionRuntimeAsset.QuestInfo? GetQuestData(string id) =>
+        ResourceManager.missionDataTable.SelectMany(mission => mission.questDic.Values)
+            .FirstOrDefault(quest => quest.questId == id);
+
+    public GameQuest? GetQuestById(string id) => quests.Find(quest => quest.questId == id);
+
+    public ScSyncAllMission ToProto()
+    {
+        if (!owner.MissionsEnabled)
+        {
+            var sandbox = new ScSyncAllMission();
+            foreach (var mission in ResourceManager.missionDataTable)
+            {
+                var entry = new Mission
+                {
+                    MissionId = mission.missionId,
+                    MissionState = (int)MissionState.Completed,
+                    SucceedId = mission.onMissionCompletedId
+                };
+                PopulateMissionProperties(entry, mission);
+                sandbox.Missions.TryAdd(mission.missionId, entry);
+            }
+            return sandbox;
+        }
+
+        var sync = new ScSyncAllMission { TrackMissionId = curMission };
+        foreach (var mission in missions)
+        {
+            var data = GetMissionData(mission.missionId);
+            if (data == null) continue;
+            var entry = new Mission
+            {
+                MissionId = mission.missionId,
+                MissionState = (int)mission.state,
+                SucceedId = mission.state == MissionState.Completed ? data.onMissionCompletedId : -1
+            };
+            PopulateMissionProperties(entry, data, mission.variables);
+            sync.Missions.TryAdd(mission.missionId, entry);
+        }
+        foreach (var quest in quests)
+        {
+            var data = GetQuestData(quest.questId);
+            if (data == null || quest.state == QuestState.None) continue;
+            sync.CurQuests.TryAdd(quest.questId, BuildQuest(quest, data));
+        }
+        return sync;
+    }
+
+    private static void PopulateMissionProperties(Mission mission, MissionRuntimeAsset data,
+        IReadOnlyDictionary<string, int>? variables = null)
+    {
+        if (data.properties == null || data.propertyIdToKeyMap == null) return;
+        foreach (var mapping in data.propertyIdToKeyMap)
+        {
+            var property = data.properties.Find(entry => entry?.key == mapping.Value);
+            if (property?.value?.valueArray == null) continue;
+            var parameter = property.ToProto();
+            if (parameter == null) continue;
+            if (property.value.type == ParamRealType.Int
+                && variables != null && variables.TryGetValue(property.key, out int value))
+            {
+                parameter.ValueIntList.Clear();
+                parameter.ValueIntList.Add(value);
+            }
+            mission.Properties[mapping.Key] = parameter;
+        }
+    }
+
+    private Quest BuildQuest(GameQuest quest, MissionRuntimeAsset.QuestInfo data)
+    {
+        var result = new Quest { QuestId = quest.questId, QuestState = (int)quest.state };
+        foreach (var objective in data.objectiveList)
+        {
+            var condition = objective.condition;
+            if (string.IsNullOrEmpty(condition?.uniqueId)) continue;
+            int value = quest.objectiveValues.GetValueOrDefault(condition.uniqueId);
+            result.QuestObjectives.Add(new QuestObjective
+            {
+                ConditionId = condition.uniqueId,
+                IsComplete = quest.state == QuestState.Completed
+                    || (quest.objectiveValues.ContainsKey(condition.uniqueId) && IsComplete(condition, value)),
+                Values = { { condition.uniqueId, value } }
+            });
+        }
+        return result;
+    }
+
+    // Dynamic expressions are deliberately left to the real server event logic.
+    private static bool IsComplete(MissionRuntimeAsset.QuestInfo.QuestObjective.ObjectiveCond condition, int value)
+    {
+        if (condition._progressToCompare?.constValue is not int target
+            || condition._comparer?.constValue is not int comparison)
+            return false;
+        return comparison switch
+        {
+            0 => value == target,
+            1 => value != target,
+            2 => value > target,
+            3 => value >= target,
+            4 => value < target,
+            5 => value <= target,
+            _ => false
+        };
+    }
+
+    private MissionData Snapshot() => new()
+    {
+        roleId = owner.roleId,
+        curMission = curMission,
+        missions = missions.Select(mission => new GameMission(mission.missionId, mission.state)
+        {
+            variables = new Dictionary<string, int>(mission.variables ?? new(), StringComparer.Ordinal)
+        }).ToList(),
+        quests = quests.Select(quest => new GameQuest(quest.questId, quest.state)
+        {
+            objectiveValues = new Dictionary<string, int>(quest.objectiveValues, StringComparer.Ordinal)
+        }).ToList()
+    };
+
+    public void Save()
+    {
+        if (owner.MissionsEnabled) DatabaseManager.db.UpsertMissionData(Snapshot());
+    }
+    public Task SaveAsync() => owner.MissionsEnabled
+        ? DatabaseManager.db.UpsertMissionDataAsync(Snapshot()) : Task.CompletedTask;
+
+    public void Load()
+    {
+        var data = DatabaseManager.db.LoadMissionData(owner.roleId);
+        if (data != null)
+        {
+            missions = data.missions ?? new();
+            quests = data.quests ?? new();
+            foreach (var quest in quests)
+                quest.objectiveValues ??= new(StringComparer.Ordinal);
+            foreach (var mission in missions)
+                mission.variables ??= new(StringComparer.Ordinal);
+            curMission = data.curMission ?? "";
+            if (!string.IsNullOrEmpty(curMission) && !CanTrack(curMission)) curMission = "";
+        }
+        EnsureInitialized();
+    }
+
+    public void EnsureInitialized(string initialMissionId = "e0m0")
+    {
+        if (!owner.MissionsEnabled || missions.Count != 0 || quests.Count != 0) return;
+        if (GetMissionData(initialMissionId) == null) return;
+        AddMission(initialMissionId, MissionState.Processing);
+        curMission = initialMissionId;
+        Save();
+    }
+
+    public void AddMission(string id, MissionState state = MissionState.Available, bool notify = false)
+    {
+        if (!owner.MissionsEnabled) return;
+        var data = GetMissionData(id);
+        if (data == null || missions.Any(mission => mission.missionId == id)) return;
+        missions.Add(new GameMission(id, state));
+        foreach (var questData in data.questDic.Values)
+            if (GetQuestById(questData.questId) == null)
+                quests.Add(new GameQuest(questData.questId, QuestState.None));
+        var activated = state == MissionState.Processing ? ActivateReadyQuests(data) : new List<GameQuest>();
+        Save();
+        if (!notify) return;
+        owner.Send(ScMsgId.ScMissionStateUpdate, new ScMissionStateUpdate
+        {
+            MissionId = id,
+            MissionState = (int)state,
+            SucceedId = state == MissionState.Completed ? data.onMissionCompletedId : -1
+        });
+        foreach (var quest in activated) NotifyQuest(quest, data.questDic[quest.questId]);
+    }
+
+    private List<GameQuest> ActivateReadyQuests(MissionRuntimeAsset mission)
+    {
+        var activated = new List<GameQuest>();
+        foreach (var data in mission.questDic.Values.OrderBy(quest => quest.flowIndex))
+        {
+            var quest = GetQuestById(data.questId);
+            if (quest == null || quest.state != QuestState.None) continue;
+            if ((data.prevQuestIdList ?? new()).Any(previous => GetQuestById(previous)?.state != QuestState.Completed))
+                continue;
+            quest.state = QuestState.Processing;
+            activated.Add(quest);
+        }
+        return activated;
+    }
+
+    public void AddQuest(MissionRuntimeAsset.QuestInfo data, bool notify = false)
+    {
+        if (!owner.MissionsEnabled) return;
+        if (GetQuestById(data.questId) != null) return;
+        var quest = new GameQuest(data.questId);
+        quests.Add(quest);
+        Save();
+        if (notify) NotifyQuest(quest, data);
+    }
+
+    public void ProcessQuest(string id)
+    {
+        if (!owner.MissionsEnabled) return;
+        var quest = GetQuestById(id);
+        var data = GetQuestData(id);
+        if (quest == null || data == null || quest.state == QuestState.Completed) return;
+        if ((data.prevQuestIdList ?? new()).Any(previous => GetQuestById(previous)?.state != QuestState.Completed)) return;
+        quest.state = QuestState.Processing;
+        Save();
+        NotifyQuest(quest, data);
+    }
+
+    public bool SetMissionVariable(string missionId, string key, int value, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled || string.IsNullOrEmpty(key)) return false;
+        var mission = missions.Find(entry => entry.missionId == missionId);
+        var data = GetMissionData(missionId);
+        if (mission == null || data?.propertyIdToKeyMap == null) return false;
+        var property = data.properties?.Find(entry => entry?.key == key
+            && entry.value?.type == ParamRealType.Int);
+        if (property?.value?.valueArray == null) return false;
+        int? propertyId = data.propertyIdToKeyMap.Where(entry => entry.Value == key)
+            .Select(entry => (int?)entry.Key).FirstOrDefault();
+        if (!propertyId.HasValue) return false;
+        var parameter = property.ToProto();
+        if (parameter == null) return false;
+        parameter.ValueIntList.Clear();
+        parameter.ValueIntList.Add(value);
+        mission.variables ??= new(StringComparer.Ordinal);
+        if (mission.variables.GetValueOrDefault(key) == value && mission.variables.ContainsKey(key))
+            return true;
+        mission.variables[key] = value;
+        owner.Send(ScMsgId.ScUpdateMissionProperty, new ScUpdateMissionProperty
+        {
+            MissionId = missionId,
+            Properties = { { propertyId.Value, parameter } }
+        }, sequence);
+        Save();
+        return true;
+    }
+
+    public bool SetServerObjectiveValue(string questId, string conditionId, int value, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled) return false;
+        var quest = GetQuestById(questId);
+        var data = GetQuestData(questId);
+        if (quest == null || data == null || quest.state != QuestState.Processing
+            || string.IsNullOrEmpty(conditionId) || value < 0)
+            return false;
+        if (!data.objectiveList.Any(objective => objective.condition?.uniqueId == conditionId))
+            return false;
+        quest.objectiveValues[conditionId] = value;
+        var complete = data.objectiveList.Count > 0 && data.objectiveList.All(objective =>
+            objective.condition != null
+            && quest.objectiveValues.TryGetValue(objective.condition.uniqueId, out int current)
+            && IsComplete(objective.condition, current));
+        if (complete)
+            CompleteQuest(questId, sequence);
+        else
+        {
+            Save();
+            owner.Send(ScMsgId.ScQuestObjectivesUpdate, new ScQuestObjectivesUpdate
+            {
+                QuestId = questId,
+                QuestObjectives = { BuildQuest(quest, data).QuestObjectives }
+            }, sequence);
+        }
+        return true;
+    }
+
+    private void NotifyQuest(GameQuest quest, MissionRuntimeAsset.QuestInfo data, ulong sequence = 0)
+    {
+        owner.Send(ScMsgId.ScQuestObjectivesUpdate, new ScQuestObjectivesUpdate
+        {
+            QuestId = quest.questId,
+            QuestObjectives = { BuildQuest(quest, data).QuestObjectives }
+        }, sequence);
+        owner.Send(ScMsgId.ScQuestStateUpdate, new ScQuestStateUpdate
+        {
+            QuestId = quest.questId,
+            QuestState = (int)quest.state,
+            RoleBaseInfo = owner.GetRoleBaseInfo()
+        }, sequence);
+    }
+
+    public bool UpdateObjectives(CsUpdateQuestObjective request, ulong sequence)
+    {
+        var quest = GetQuestById(request.QuestId);
+        var data = GetQuestData(request.QuestId);
+        if (!owner.MissionsEnabled || quest == null || data == null || quest.state != QuestState.Processing) return false;
+        var allowed = data.objectiveList.Select(objective => objective.condition?.uniqueId)
+            .OfType<string>().Where(id => id.Length > 0).ToHashSet(StringComparer.Ordinal);
+        var next = new Dictionary<string, int>(quest.objectiveValues, StringComparer.Ordinal);
+        foreach (var operation in request.ObjectiveValueOps)
+        {
+            if (!allowed.Contains(operation.ConditionId) || operation.Value < 0) return false;
+            var condition = data.objectiveList.First(objective =>
+                objective.condition?.uniqueId == operation.ConditionId).condition;
+            // These placeholders are advanced by real server script events,
+            // never by accepting an arbitrary client-supplied completion value.
+            if (string.IsNullOrEmpty(condition.conditionType)
+                || condition.conditionType.Contains("GameConditionServerPlaceHolder", StringComparison.Ordinal))
+                return false;
+            long value = operation.IsAdd
+                ? (long)next.GetValueOrDefault(operation.ConditionId) + operation.Value
+                : operation.Value;
+            if (value > int.MaxValue) return false;
+            next[operation.ConditionId] = (int)value;
+        }
+        quest.objectiveValues = next;
+        // Zero-valued comparisons still require a real objective update.
+        bool complete = request.ObjectiveValueOps.Count > 0 && data.objectiveList.Count > 0
+            && data.objectiveList.All(objective => objective.condition != null
+                && next.TryGetValue(objective.condition.uniqueId, out int value)
+                && IsComplete(objective.condition, value));
+        if (complete) CompleteQuest(request.QuestId, sequence);
+        else
+        {
+            Save();
+            owner.Send(ScMsgId.ScQuestObjectivesUpdate, new ScQuestObjectivesUpdate
+            {
+                QuestId = quest.questId,
+                QuestObjectives = { BuildQuest(quest, data).QuestObjectives }
+            }, sequence);
+        }
+        return true;
+    }
+
+    public void CompleteQuest(string id, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled) return;
+        var quest = GetQuestById(id);
+        var data = GetQuestData(id);
+        if (quest == null || data == null || quest.state != QuestState.Processing) return;
+        quest.state = QuestState.Completed;
+        var mission = ResourceManager.missionDataTable.Find(entry => entry.questDic.ContainsKey(id));
+        var activated = mission == null ? new List<GameQuest>() : ActivateReadyQuests(mission);
+        Save();
+        NotifyQuest(quest, data, sequence);
+        foreach (var next in activated) NotifyQuest(next, mission!.questDic[next.questId], sequence);
+        // The real mission event must complete the mission and grant its rewards.
+    }
+
+    private bool CanTrack(string id) => missions.Any(mission => mission.missionId == id
+        && (mission.state is MissionState.Available or MissionState.Processing)
+        && GetMissionData(id) != null);
+
+    public bool TrackMission(string id, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled) return false;
+        if (!string.IsNullOrEmpty(id) && !CanTrack(id)) return false;
+        curMission = id;
+        Save();
+        owner.Send(ScMsgId.ScTrackMissionChange, new ScTrackMissionChange { MissionId = curMission }, sequence);
+        return true;
+    }
+
+    public void CompleteMission(string id)
+    {
+        if (!owner.MissionsEnabled) return;
+        var mission = missions.Find(entry => entry.missionId == id);
+        var data = GetMissionData(id);
+        if (mission == null || data == null || mission.state == MissionState.Completed) return;
+        mission.state = MissionState.Completed;
+        if (curMission == id) curMission = "";
+        Save();
+        owner.Send(ScMsgId.ScMissionStateUpdate, new ScMissionStateUpdate
+        {
+            MissionId = id,
+            MissionState = (int)mission.state,
+            SucceedId = data.onMissionCompletedId
+        });
+        owner.Send(ScMsgId.ScTrackMissionChange, new ScTrackMissionChange { MissionId = curMission });
+    }
+}

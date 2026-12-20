@@ -1,0 +1,1576 @@
+{
+  "actionMap": {
+    "dataMap": {
+      "actionList": [
+        {
+          "_dontLogWarning": false,
+          "_ID": 1,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "a881698f",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 2,
+          "_value": {
+            "constValue": false,
+            "idRef": 36,
+            "paramSource": -1,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 2,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "00d2a9e9",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 7,
+          "_allowUnstuck": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_handle": {
+            "paramTarget": 0,
+            "path": "$2@_handle"
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 7,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "2aa0b2e7",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 9,
+          "_character": {
+            "constValue": {
+              "logicId": 0,
+              "slotId": 0,
+              "useSlotId": false
+            },
+            "idRef": 37,
+            "paramSource": -1,
+            "path": ""
+          },
+          "_gait": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_handle": {
+            "paramTarget": 0,
+            "path": "$7@_handle"
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 9,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "e954f4fa",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 10,
+          "_actionMask": {
+            "constValue": -1,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_advanced": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_enablePlayerInput": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 10,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "3f0a1532",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 11,
+          "alpha": {
+            "constValue": 0.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "blendCurveKey": null,
+          "blendStyle": {
+            "constValue": 2,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "blendTime": {
+            "constValue": 2.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "controlState": {
+            "paramTarget": 0,
+            "path": "$10@controlState"
+          },
+          "controlStateId": {
+            "paramTarget": 0,
+            "path": "$10@controlStateId"
+          },
+          "direction1": {
+            "constValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "direction2": null,
+          "exitParam": {
+            "constValue": {
+              "applyHorizontalAngle": false,
+              "horizontalAngleRelativeToCharacter": false,
+              "horizontalAngle": 0.0,
+              "applyVerticalValue": false,
+              "verticalValue": 0.0,
+              "applyZoomScale": false,
+              "zoomScale": 0.0
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "flattenLookAt": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "horizontalBaseAngle": {
+            "constValue": 0.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "horizontalSpeedFactor": {
+            "constValue": 0.05000000074505806,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "initParam": {
+            "constValue": {
+              "applyHorizontalAngle": false,
+              "horizontalAngleRelativeToCharacter": false,
+              "horizontalAngle": 0.0,
+              "applyVerticalValue": false,
+              "verticalValue": 0.0,
+              "applyZoomScale": false,
+              "zoomScale": 0.0
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "lookAt1": {
+            "constValue": {
+              "logicId": 0,
+              "slotId": 0,
+              "useSlotId": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "lookAt1Type": {
+            "constValue": 1,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "lookAt2": {
+            "constValue": {
+              "logicId": 0,
+              "slotId": 0,
+              "useSlotId": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "lookAt2Type": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "lookAtHeight": {
+            "constValue": 0.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "mountPoint1": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "mountPoint2": null,
+          "noInputDampingTime": {
+            "constValue": 1.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "npcProxyId1": {
+            "constValue": "aglina_map01_c13m3FinalChat",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "npcProxyId2": null,
+          "position1": {
+            "constValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "idRef": -1,
+            "paramSource": 200,
+            "path": "LookAtPos"
+          },
+          "position2": null,
+          "rotation1": null,
+          "rotation2": null,
+          "useExitParam": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "useInitialParam": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "verticalBaseValue": {
+            "constValue": 0.20000000298023224,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "verticalSpeedFactor": {
+            "constValue": 0.05000000074505806,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 11,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "892fd47c",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 13,
+          "_blendCurveKey": null,
+          "_blendStyle": {
+            "constValue": 1,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_blendTime": {
+            "constValue": 2.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_controlState": {
+            "paramTarget": 0,
+            "path": "$11@_controlState"
+          },
+          "_controlStateId": {
+            "paramTarget": 0,
+            "path": "$11@_controlStateId"
+          },
+          "_overrideBlend": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_stateConfig": {
+            "constValue": "LD/CCS_LD_FlatGroundOvershoulderMidShot_c6m2",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 13,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "4bdf667b",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 14,
+          "_fromBegin": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_index": {
+            "constValue": -1,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_noFlushAfterLoading": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_onlyOnce": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_radioId": {
+            "constValue": "radio_c6m1_20",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 14,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "2d683040",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 15,
+          "_seconds": {
+            "constValue": 6.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 15,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "3a4a20a8",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 12,
+          "_blendCurveKey": null,
+          "_blendStyle": {
+            "constValue": 2,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_blendTime": {
+            "constValue": 1.5,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_controlState": {
+            "constValue": null,
+            "idRef": -1,
+            "paramSource": 100,
+            "path": "$10@controlState"
+          },
+          "_controlStateId": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_overrideBlend": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 12,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "31afae35",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 8,
+          "_blendCurveKey": null,
+          "_blendStyle": {
+            "constValue": 2,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_blendTime": {
+            "constValue": 2.0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_controlState": {
+            "constValue": null,
+            "idRef": -1,
+            "paramSource": 100,
+            "path": "$11@_controlState"
+          },
+          "_controlStateId": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_overrideBlend": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 8,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "bd350d49",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 3,
+          "_character": {
+            "constValue": {
+              "logicId": 0,
+              "slotId": 0,
+              "useSlotId": false
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_handle": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 100,
+            "path": "$7@_handle"
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 3,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "6df06e27",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 4,
+          "_handle": {
+            "constValue": 0,
+            "idRef": -1,
+            "paramSource": 100,
+            "path": "$2@_handle"
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 4,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "d31e13b9",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 5,
+          "_actionMask": {
+            "constValue": -1,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_advanced": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_enablePlayerInput": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 5,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "390af558",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_callClientOutputUIDs": null,
+          "_eventArgsPtr": {
+            "constValue": {
+              "key": "event_args"
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_eventName": {
+            "constValue": "#390af558",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_useCustomEvent": false,
+          "_waitForCallback": true,
+          "_withEventArgs": false
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 31,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "c79369ab",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_caseIDList": [
+            -1,
+            32
+          ],
+          "_caseValueList": [
+            0,
+            1
+          ],
+          "_defaultID": 0,
+          "_value": {
+            "constValue": 0,
+            "idRef": 35,
+            "paramSource": -1,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 32,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "1cc8dd5d",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": 33,
+          "_id": {
+            "constValue": "8977f351",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "leaderIdType": 0,
+          "newLeaderPresetId": {
+            "constValue": "",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "usePresetLeader": false
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 33,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "a53ef34e",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_callClientOutputUIDs": null,
+          "_eventArgsPtr": {
+            "constValue": {
+              "key": "event_args"
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_eventName": {
+            "constValue": "#a53ef34e",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_useCustomEvent": false,
+          "_waitForCallback": true,
+          "_withEventArgs": false
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 39,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "c76616b1",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_callClientOutputUIDs": null,
+          "_eventArgsPtr": {
+            "constValue": {
+              "key": "event_args"
+            },
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_eventName": {
+            "constValue": "#c76616b1",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_useCustomEvent": false,
+          "_waitForCallback": true,
+          "_withEventArgs": false
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 42,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "1ffb76aa",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_caseIDList": [
+            -1,
+            43
+          ],
+          "_caseValueList": [
+            "chr_9000_endmin",
+            "chr_0006_wolfgd"
+          ],
+          "_defaultID": 0,
+          "_value": {
+            "constValue": "",
+            "idRef": 44,
+            "paramSource": -1,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 43,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "60786ba7",
+          "scopeMask": 1,
+          "useCurrentScope": true,
+          "useGraphScope": true,
+          "_nextID": -1,
+          "_entity": {
+            "constValue": {
+              "logicId": 0,
+              "slotId": 0,
+              "useSlotId": false
+            },
+            "idRef": -1,
+            "paramSource": 100,
+            "path": "$41@_entityOutput"
+          },
+          "_patrolId": {
+            "constValue": 2800280000,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_restart": {
+            "constValue": false,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        }
+      ],
+      "getterList": [
+        {
+          "_dontLogWarning": false,
+          "_ID": 36,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "85f3d9db",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_path": {
+            "constValue": "radioPlayed",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_target": {
+            "constValue": {
+              "scriptId": 0,
+              "<levelId>k__BackingField": 0
+            },
+            "idRef": -1,
+            "paramSource": 1002,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 37,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "c300174b",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 35,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "3344714e",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_scriptPtr": {
+            "constValue": {
+              "scriptId": 0,
+              "<levelId>k__BackingField": 0
+            },
+            "idRef": -1,
+            "paramSource": 1002,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 44,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "bf292fbc",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_entity": {
+            "constValue": {
+              "logicId": 0,
+              "slotId": 0,
+              "useSlotId": false
+            },
+            "idRef": -1,
+            "paramSource": 100,
+            "path": "$41@_entityOutput"
+          }
+        }
+      ],
+      "headerList": [
+        {
+          "_dontLogWarning": false,
+          "_ID": 0,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "48fb4fa8",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": true,
+          "_nextID": 1,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0,
+          "_triggerSlotIdFilter": {
+            "constValue": 80001,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_triggerSlotIdOutput": {
+            "paramTarget": 100,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 30,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "1e12431f",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": true,
+          "_nextID": 31,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0,
+          "_triggerSlotIdFilter": {
+            "constValue": 80002,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_triggerSlotIdOutput": {
+            "paramTarget": 100,
+            "path": ""
+          }
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 38,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "231b84a1",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": true,
+          "_nextID": 39,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0,
+          "_triggerSlotIdFilter": {
+            "constValue": 80003,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_triggerSlotIdOutput": null
+        },
+        {
+          "_dontLogWarning": false,
+          "_ID": 41,
+          "_releaseWhenExecutionFinished": false,
+          "_uid": "4c556d04",
+          "scopeMask": 1,
+          "useCurrentScope": false,
+          "useGraphScope": true,
+          "_filterLevel": 0,
+          "_filterMask": 0,
+          "_filterMode": false,
+          "_nextID": 42,
+          "_priority": 0,
+          "_triggerActiveDuring": 0,
+          "_validate": {
+            "constValue": true,
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          },
+          "_targetScript": null,
+          "_triggerTarget": 0,
+          "_entityOutput": {
+            "paramTarget": 0,
+            "path": "$41@_entityOutput"
+          },
+          "_scriptedIdFilter": {
+            "constValue": "8977f351",
+            "idRef": -1,
+            "paramSource": 0,
+            "path": ""
+          }
+        }
+      ]
+    },
+    "paramBlackboard": {
+      "value": []
+    }
+  },
+  "activeShapeList": [
+    {
+      "eulerAngles": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "offset": {
+        "x": -358.636962890625,
+        "y": 197.35800170898438,
+        "z": 613.9527587890625
+      },
+      "radius": 125.0,
+      "size": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "type": 2
+    }
+  ],
+  "allowStartOnTravelPole": false,
+  "allowTick": false,
+  "enablePreload": false,
+  "endType": 1,
+  "enemies": {
+    "30001": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 2800280005,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0029_lbmob",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -358.822998046875,
+        "y": 197.36300659179688,
+        "z": 613.7249755859375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 223.802001953125,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Levelact01",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 30,
+      "overrideAIAttrData": null,
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    },
+    "30002": {
+      "aoiRadiusType": 0,
+      "belongLevelScriptId": 2800280005,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "eny_0029_lbmob",
+      "entityType": 16,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -361.3609924316406,
+        "y": 197.36199951171875,
+        "z": 612.5150146484375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 66.30799865722656,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "aiBlackboard": null,
+      "bornBehaviorData": null,
+      "bornTemplateId": "Levelact02",
+      "buffs": [],
+      "enemyDefaultActionType": 0,
+      "enemyGroupId": 0,
+      "enemyPatrolId": 0,
+      "extraDelayToRecycleTime": null,
+      "idleBreakAnimations": null,
+      "isDangerousEnemy": false,
+      "level": 30,
+      "overrideAIAttrData": null,
+      "overrideAIConfig": null,
+      "overrideIdleBreak": false,
+      "patrolCfgType": 0,
+      "respawnable": true
+    }
+  },
+  "exitBuffer": 0.0,
+  "exitBufferOverride": false,
+  "interactiveActiveRiskEntityIdList": null,
+  "interactiveLocks": {},
+  "interactives": {
+    "40002": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 2800280005,
+      "createState": 0,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_scannable_trace",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": -355.95599365234375,
+        "y": 193.5229949951172,
+        "z": 603.7269897460938
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {
+        "98": [
+          {
+            "key": "hide_when_scan_ends",
+            "value": {
+              "type": 1,
+              "valueArray": [
+                {
+                  "valueBit64": 1,
+                  "valueString": ""
+                }
+              ]
+            }
+          },
+          {
+            "key": "point_list",
+            "value": {
+              "type": 12,
+              "valueArray": [
+                {
+                  "valueBit64": -1011583349,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128682784,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142509544,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011581203,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128684696,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142487963,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011624295,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128685562,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142481337,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011672500,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128684145,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142492715,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011723820,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128685798,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142526540,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011822942,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128689939,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142516569,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011986432,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128674843,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142491272,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1012102451,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128666200,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142449973,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1012117767,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128671299,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142393538,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1012086629,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128610005,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142342147,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1012056680,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128535185,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142302895,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1012026778,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128462097,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142264677,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011994365,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128391877,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142219253,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011933399,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128391877,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142190843,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011860238,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128376996,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142203651,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011797059,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128308157,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142217970,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011747446,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128260267,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142228973,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011696432,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128205558,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142240247,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011632488,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128148689,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142254313,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011550362,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128121396,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142274151,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011446086,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128114719,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142298796,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011360389,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128113219,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142320859,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011260552,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128117238,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142373596,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": -1011245543,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1128111807,
+                  "valueString": ""
+                },
+                {
+                  "valueBit64": 1142403300,
+                  "valueString": ""
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": []
+    }
+  },
+  "levelScriptType": 0,
+  "lstTemplatePath": "",
+  "maxStage": 0,
+  "modules": {},
+  "npcs": {},
+  "parentLevelScriptId": 0,
+  "properties": null,
+  "propertyIdToKeyMap": null,
+  "refWorldEntityIdList": null,
+  "resetModeWhenActive": 0,
+  "resetModeWhenEnd": 0,
+  "scriptId": 2800280005,
+  "startShapeList": null,
+  "startType": 1,
+  "taskMap": {
+    "49e2b14b": {
+      "canBeTracked": false,
+      "conditionDict": {
+        "440a26ee": {
+          "condition": {
+            "scopeMask": 1,
+            "uniqueId": "440a26ee",
+            "useCurrentScope": false,
+            "useGraphScope": true,
+            "_comparer": {
+              "constValue": 0,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_enemyIds": {
+              "constValue": [
+                {
+                  "logicId": 0,
+                  "slotId": 30001,
+                  "useSlotId": true
+                },
+                {
+                  "logicId": 0,
+                  "slotId": 30002,
+                  "useSlotId": true
+                }
+              ],
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "_sceneId": {
+              "constValue": "",
+              "idRef": -1,
+              "paramSource": 1000,
+              "path": ""
+            },
+            "_targetValue": {
+              "constValue": 2,
+              "idRef": -1,
+              "paramSource": 0,
+              "path": ""
+            },
+            "needKillAll": false
+          },
+          "isMainObjective": true,
+          "objectiveEnum": 0
+        }
+      },
+      "needManualCheck": false,
+      "taskType": 0
+    }
+  },
+  "triggerVolumes": {
+    "80001": {
+      "enterCheckOnGround": false,
+      "exitShapeStartIndex": -1,
+      "isImportant": false,
+      "shapeList": [
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": -358.636962890625,
+            "y": 197.35800170898438,
+            "z": 613.9527587890625
+          },
+          "radius": 30.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 2,
+          "size": {
+            "x": 3.0,
+            "y": 3.0,
+            "z": 3.0
+          }
+        }
+      ],
+      "slotId": 80001,
+      "triggerCountLimit": 1,
+      "triggerOnPole": false,
+      "waitSrvRes": false,
+      "usePointCheck": false
+    },
+    "80002": {
+      "enterCheckOnGround": false,
+      "exitShapeStartIndex": -1,
+      "isImportant": false,
+      "shapeList": [
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": -371.4069519042969,
+            "y": 189.41360473632812,
+            "z": 602.812744140625
+          },
+          "radius": 10.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 2,
+          "size": {
+            "x": 3.0,
+            "y": 3.0,
+            "z": 3.0
+          }
+        }
+      ],
+      "slotId": 80002,
+      "triggerCountLimit": 1,
+      "triggerOnPole": false,
+      "waitSrvRes": false,
+      "usePointCheck": false
+    },
+    "80003": {
+      "enterCheckOnGround": false,
+      "exitShapeStartIndex": -1,
+      "isImportant": false,
+      "shapeList": [
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": -358.636962890625,
+            "y": 197.35800170898438,
+            "z": 613.9527587890625
+          },
+          "radius": 30.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 2,
+          "size": {
+            "x": 3.0,
+            "y": 3.0,
+            "z": 3.0
+          }
+        }
+      ],
+      "slotId": 80003,
+      "triggerCountLimit": 1,
+      "triggerOnPole": false,
+      "waitSrvRes": false,
+      "usePointCheck": false
+    }
+  }
+}

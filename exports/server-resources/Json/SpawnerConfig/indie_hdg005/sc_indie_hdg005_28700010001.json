@@ -1,0 +1,1701 @@
+{
+  "configId": "sc_indie_hdg005_28700010001",
+  "enemyLibrary": [
+    {
+      "bornBehaviorData": null,
+      "bornBuffList": [
+        {
+          "blackboard": [],
+          "buffId": "buff_common_born"
+        },
+        {
+          "blackboard": [
+            {
+              "key": "ratio_atkup",
+              "useString": false,
+              "valueFloat": 0.10000000149011612,
+              "valueString": ""
+            },
+            {
+              "key": "interval_atkup",
+              "useString": false,
+              "valueFloat": 6.0,
+              "valueString": ""
+            },
+            {
+              "key": "stack_speed",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "stack_heal",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "multiplier_speed",
+              "useString": false,
+              "valueFloat": 0.0,
+              "valueString": ""
+            },
+            {
+              "key": "ratio_heal",
+              "useString": false,
+              "valueFloat": 0.0,
+              "valueString": ""
+            },
+            {
+              "key": "trigger_heal",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            }
+          ],
+          "buffId": "buff_harddung_monitor_hdg005"
+        }
+      ],
+      "bornTemplateId": "",
+      "enemyId": "eny_0033_lbhunt_hdg005",
+      "enemyLevel": 60,
+      "forceToBattle": false,
+      "key": "63D2AF12",
+      "overrideAIConfig": "EnemyEnterBattle",
+      "patrolGait": 0,
+      "preWarnAudioEventKey": "au_interactive_monsterspawn_speical_1s",
+      "preWarnEffectFixedRotation": {
+        "enabled": false,
+        "value": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "preWarnEffectKey": "P_fxbat_monsterspawn_common_01",
+      "preWarnTime": 1.0
+    },
+    {
+      "bornBehaviorData": null,
+      "bornBuffList": [
+        {
+          "blackboard": [
+            {
+              "key": "trigger_heal",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "ratio_heal",
+              "useString": false,
+              "valueFloat": 0.0,
+              "valueString": ""
+            },
+            {
+              "key": "multiplier_speed",
+              "useString": false,
+              "valueFloat": 0.0,
+              "valueString": ""
+            },
+            {
+              "key": "stack_heal",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "stack_speed",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "ratio_atkup",
+              "useString": false,
+              "valueFloat": 0.10000000149011612,
+              "valueString": ""
+            },
+            {
+              "key": "interval_atkup",
+              "useString": false,
+              "valueFloat": 6.0,
+              "valueString": ""
+            }
+          ],
+          "buffId": "buff_harddung_monitor_hdg005"
+        },
+        {
+          "blackboard": [],
+          "buffId": "buff_common_born"
+        }
+      ],
+      "bornTemplateId": "",
+      "enemyId": "eny_0066_lbhunt2_hdg005",
+      "enemyLevel": 60,
+      "forceToBattle": false,
+      "key": "F5898FE1",
+      "overrideAIConfig": "EnemyEnterBattle",
+      "patrolGait": 0,
+      "preWarnAudioEventKey": "au_interactive_monsterspawn_speical_1s",
+      "preWarnEffectFixedRotation": {
+        "enabled": false,
+        "value": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "preWarnEffectKey": "P_fxbat_monsterspawn_common_01",
+      "preWarnTime": 1.0
+    },
+    {
+      "bornBehaviorData": null,
+      "bornBuffList": [
+        {
+          "blackboard": [],
+          "buffId": "buff_common_born"
+        },
+        {
+          "blackboard": [
+            {
+              "key": "ratio_atkup",
+              "useString": false,
+              "valueFloat": 0.10000000149011612,
+              "valueString": ""
+            },
+            {
+              "key": "interval_atkup",
+              "useString": false,
+              "valueFloat": 6.0,
+              "valueString": ""
+            },
+            {
+              "key": "stack_speed",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "stack_heal",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            },
+            {
+              "key": "multiplier_speed",
+              "useString": false,
+              "valueFloat": 0.0,
+              "valueString": ""
+            },
+            {
+              "key": "ratio_heal",
+              "useString": false,
+              "valueFloat": 0.0,
+              "valueString": ""
+            },
+            {
+              "key": "trigger_heal",
+              "useString": false,
+              "valueFloat": 999.0,
+              "valueString": ""
+            }
+          ],
+          "buffId": "buff_harddung_monitor_hdg005"
+        }
+      ],
+      "bornTemplateId": "",
+      "enemyId": "eny_0007_mimicw_hdg005",
+      "enemyLevel": 60,
+      "forceToBattle": false,
+      "key": "3201AA96",
+      "overrideAIConfig": "EnemyEnterBattle",
+      "patrolGait": 0,
+      "preWarnAudioEventKey": "au_interactive_monsterspawn_speical_2s",
+      "preWarnEffectFixedRotation": {
+        "enabled": false,
+        "value": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "preWarnEffectKey": "P_fxbat_monsterspawn_common_02",
+      "preWarnTime": 2.0
+    }
+  ],
+  "preprocessList": null,
+  "routeMap": {
+    "203": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 203
+    },
+    "241": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 241
+    },
+    "242": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 242
+    },
+    "244": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 244
+    },
+    "246": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 246
+    },
+    "250": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 250
+    },
+    "256": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 256
+    },
+    "260": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 260
+    },
+    "264": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 264
+    },
+    "270": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 270
+    },
+    "274": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 274
+    },
+    "278": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 278
+    },
+    "284": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 284
+    },
+    "288": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 288
+    },
+    "292": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 292
+    },
+    "298": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 298
+    },
+    "300": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 300
+    },
+    "302": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 302
+    },
+    "304": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": false,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 304
+    }
+  },
+  "settings": {
+    "autoComplete": true,
+    "enemyLevelUseLevelGrade": false,
+    "forbidDrop": true,
+    "noNavmeshMove": false,
+    "preloadEffectKeyList": [
+      "P_fxbat_monsterspawn_common_01_asset"
+    ],
+    "stopExploreMusic": true
+  },
+  "waveMap": {
+    "1": {
+      "deadlineBeginDeltaTime": 0.0,
+      "defaultDisable": false,
+      "groupMap": {
+        "1": {
+          "actionMap": {
+            "1": {
+              "actionId": 203,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 203,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "2": {
+              "actionId": 246,
+              "defaultDisable": false,
+              "timestamp": 5.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 246,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "3": {
+              "actionId": 250,
+              "defaultDisable": false,
+              "timestamp": 8.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 250,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "4": {
+              "actionId": 298,
+              "defaultDisable": false,
+              "timestamp": 11.0,
+              "faceMainCharacter": true,
+              "libraryKey": "F5898FE1",
+              "position": {
+                "x": 2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 298,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 1,
+          "groupId": 200,
+          "groupKey": "101",
+          "groupMaxCount": 1,
+          "groupMode": 0,
+          "groupModeKillCount": 0,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": true,
+          "timestamp": 0.0
+        },
+        "2": {
+          "actionMap": {
+            "1": {
+              "actionId": 256,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": -2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 163.0,
+                "z": 0.0
+              },
+              "routeId": 256,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "2": {
+              "actionId": 260,
+              "defaultDisable": false,
+              "timestamp": 5.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": -2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 163.0,
+                "z": 0.0
+              },
+              "routeId": 260,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "3": {
+              "actionId": 264,
+              "defaultDisable": false,
+              "timestamp": 8.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": -2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 163.0,
+                "z": 0.0
+              },
+              "routeId": 264,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "4": {
+              "actionId": 300,
+              "defaultDisable": false,
+              "timestamp": 11.0,
+              "faceMainCharacter": true,
+              "libraryKey": "F5898FE1",
+              "position": {
+                "x": -2.5,
+                "y": 0.05000000074505806,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 300,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 1,
+          "groupId": 254,
+          "groupKey": "102",
+          "groupMaxCount": 1,
+          "groupMode": 0,
+          "groupModeKillCount": 0,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": true,
+          "timestamp": 0.0
+        },
+        "3": {
+          "actionMap": {
+            "1": {
+              "actionId": 270,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": 2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 201.0,
+                "z": 0.0
+              },
+              "routeId": 270,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "2": {
+              "actionId": 274,
+              "defaultDisable": false,
+              "timestamp": 5.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": 2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 201.0,
+                "z": 0.0
+              },
+              "routeId": 274,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "3": {
+              "actionId": 278,
+              "defaultDisable": false,
+              "timestamp": 8.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": 2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 201.0,
+                "z": 0.0
+              },
+              "routeId": 278,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "4": {
+              "actionId": 302,
+              "defaultDisable": false,
+              "timestamp": 11.0,
+              "faceMainCharacter": true,
+              "libraryKey": "F5898FE1",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": 2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 302,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 1,
+          "groupId": 267,
+          "groupKey": "103",
+          "groupMaxCount": 1,
+          "groupMode": 0,
+          "groupModeKillCount": 0,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": true,
+          "timestamp": 0.0
+        },
+        "4": {
+          "actionMap": {
+            "1": {
+              "actionId": 284,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": -2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 224.0,
+                "z": 0.0
+              },
+              "routeId": 284,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "2": {
+              "actionId": 288,
+              "defaultDisable": false,
+              "timestamp": 5.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": -2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 224.0,
+                "z": 0.0
+              },
+              "routeId": 288,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "3": {
+              "actionId": 292,
+              "defaultDisable": false,
+              "timestamp": 8.0,
+              "faceMainCharacter": true,
+              "libraryKey": "63D2AF12",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": -2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 224.0,
+                "z": 0.0
+              },
+              "routeId": 292,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "4": {
+              "actionId": 304,
+              "defaultDisable": false,
+              "timestamp": 11.0,
+              "faceMainCharacter": true,
+              "libraryKey": "F5898FE1",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": -2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 144.4623260498047,
+                "z": 0.0
+              },
+              "routeId": 304,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 1,
+          "groupId": 280,
+          "groupKey": "104",
+          "groupMaxCount": 1,
+          "groupMode": 0,
+          "groupModeKillCount": 0,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": true,
+          "timestamp": 0.0
+        }
+      },
+      "hasDeadlineBegin": false,
+      "isHidden": false,
+      "repeatable": false,
+      "timestamp": 0.0,
+      "waveId": 230,
+      "waveKey": "001",
+      "waveMode": 0,
+      "waveModeKillCount": 0,
+      "waveModeTargetKey": ""
+    },
+    "2": {
+      "deadlineBeginDeltaTime": 0.0,
+      "defaultDisable": false,
+      "groupMap": {
+        "1": {
+          "actionMap": {
+            "1": {
+              "actionId": 241,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "3201AA96",
+              "position": {
+                "x": 2.5,
+                "y": 0.05000000074505806,
+                "z": -2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 266.0,
+                "z": 0.0
+              },
+              "routeId": 241,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "2": {
+              "actionId": 242,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "3201AA96",
+              "position": {
+                "x": -2.5,
+                "y": 0.05000000074505806,
+                "z": -2.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 224.0,
+                "z": 0.0
+              },
+              "routeId": 242,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            },
+            "3": {
+              "actionId": 244,
+              "defaultDisable": false,
+              "timestamp": 2.0,
+              "faceMainCharacter": true,
+              "libraryKey": "3201AA96",
+              "position": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": -4.5
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 224.0,
+                "z": 0.0
+              },
+              "routeId": 244,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 0,
+          "groupId": 243,
+          "groupKey": "",
+          "groupMaxCount": -1,
+          "groupMode": 0,
+          "groupModeKillCount": 0,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": false,
+          "timestamp": 0.0
+        }
+      },
+      "hasDeadlineBegin": false,
+      "isHidden": false,
+      "repeatable": false,
+      "timestamp": 0.0,
+      "waveId": 293,
+      "waveKey": "",
+      "waveMode": 2,
+      "waveModeKillCount": 0,
+      "waveModeTargetKey": ""
+    }
+  }
+}

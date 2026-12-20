@@ -1,0 +1,4002 @@
+{
+  "decoded": 799,
+  "failed": 0,
+  "tables": [
+    {
+      "file": "AbilityEntityAttrTable.bytes",
+      "root": "AbilityEntityAttrTable",
+      "items": 14
+    },
+    {
+      "file": "AchievementConst.bytes",
+      "root": "AchievementConst",
+      "items": 3
+    },
+    {
+      "file": "AchievementStatisticTable.bytes",
+      "root": "AchievementStatisticTable",
+      "items": 3
+    },
+    {
+      "file": "AchievementTable.bytes",
+      "root": "AchievementTable",
+      "items": 190
+    },
+    {
+      "file": "AchievementTypeTable.bytes",
+      "root": "AchievementTypeTable",
+      "items": 8
+    },
+    {
+      "file": "ActivityAchievementDataTable.bytes",
+      "root": "ActivityAchievementDataTable",
+      "items": 12
+    },
+    {
+      "file": "ActivityArknightsBirthMultiStageTable.bytes",
+      "root": "ActivityArknightsBirthMultiStageTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityBannerGiftPackTable.bytes",
+      "root": "ActivityBannerGiftPackTable",
+      "items": 13
+    },
+    {
+      "file": "ActivityBannerTable.bytes",
+      "root": "ActivityBannerTable",
+      "items": 53
+    },
+    {
+      "file": "ActivityBenefitsTable.bytes",
+      "root": "ActivityBenefitsTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityCharacterGiftConfigTable.bytes",
+      "root": "ActivityCharacterGiftConfigTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityCharacterGiftTaskExtraInfoTable.bytes",
+      "root": "ActivityCharacterGiftTaskExtraInfoTable",
+      "items": 4
+    },
+    {
+      "file": "ActivityCharacterGuideLineTable.bytes",
+      "root": "ActivityCharacterGuideLineTable",
+      "items": 11
+    },
+    {
+      "file": "ActivityCharTrial.bytes",
+      "root": "ActivityCharTrial",
+      "items": 14
+    },
+    {
+      "file": "ActivityCleaningStageDataTable.bytes",
+      "root": "ActivityCleaningStageDataTable",
+      "items": 7
+    },
+    {
+      "file": "ActivityCommonCoinRewardTable.bytes",
+      "root": "ActivityCommonCoinRewardTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityCommonUIMilestoneTable.bytes",
+      "root": "ActivityCommonUIMilestoneTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityConditionalMultiStageCompleteConditionTable.bytes",
+      "root": "ActivityConditionalMultiStageCompleteConditionTable",
+      "items": 244
+    },
+    {
+      "file": "ActivityConditionalMultiStageConditionTable.bytes",
+      "root": "ActivityConditionalMultiStageConditionTable",
+      "items": 57
+    },
+    {
+      "file": "ActivityConditionalMultiStageMilestoneTable.bytes",
+      "root": "ActivityConditionalMultiStageMilestoneTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityConditionalMultiStageStageToActivityTable.bytes",
+      "root": "ActivityConditionalMultiStageStageToActivityTable",
+      "items": 273
+    },
+    {
+      "file": "ActivityConditionalMultiStageTable.bytes",
+      "root": "ActivityConditionalMultiStageTable",
+      "items": 55
+    },
+    {
+      "file": "ActivityConditionalMultiStageTaskCompleteConditionTable.bytes",
+      "root": "ActivityConditionalMultiStageTaskCompleteConditionTable",
+      "items": 172
+    },
+    {
+      "file": "ActivityConditionalMultiStageTaskConfigTable.bytes",
+      "root": "ActivityConditionalMultiStageTaskConfigTable",
+      "items": 13
+    },
+    {
+      "file": "ActivityConst.bytes",
+      "root": "ActivityConst",
+      "items": 25
+    },
+    {
+      "file": "ActivityContingencyContractTable.bytes",
+      "root": "ActivityContingencyContractTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityContingencyContractTaskGroupTable.bytes",
+      "root": "ActivityContingencyContractTaskGroupTable",
+      "items": 6
+    },
+    {
+      "file": "ActivityCultivationRefundStageTable.bytes",
+      "root": "ActivityCultivationRefundStageTable",
+      "items": 19
+    },
+    {
+      "file": "ActivityDungeonFightingStageTable.bytes",
+      "root": "ActivityDungeonFightingStageTable",
+      "items": 8
+    },
+    {
+      "file": "ActivityDungeonPresetTeamTable.bytes",
+      "root": "ActivityDungeonPresetTeamTable",
+      "items": 17
+    },
+    {
+      "file": "ActivityDungeonState.bytes",
+      "root": "ActivityDungeonState",
+      "items": 46
+    },
+    {
+      "file": "ActivityDungeonTable.bytes",
+      "root": "ActivityDungeonTable",
+      "items": 5
+    },
+    {
+      "file": "ActivityGameEntranceGameIdToSeriesIdTable.bytes",
+      "root": "ActivityGameEntranceGameIdToSeriesIdTable",
+      "items": 30
+    },
+    {
+      "file": "ActivityGameEntranceGameTable.bytes",
+      "root": "ActivityGameEntranceGameTable",
+      "items": 5
+    },
+    {
+      "file": "ActivityGameEntranceSeriesAchieveTable.bytes",
+      "root": "ActivityGameEntranceSeriesAchieveTable",
+      "items": 5
+    },
+    {
+      "file": "ActivityGameEntranceSeriesTable.bytes",
+      "root": "ActivityGameEntranceSeriesTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityGlobalEffectTable.bytes",
+      "root": "ActivityGlobalEffectTable",
+      "items": 3
+    },
+    {
+      "file": "ActivityHighDifficultySpecialStageTable.bytes",
+      "root": "ActivityHighDifficultySpecialStageTable",
+      "items": 70
+    },
+    {
+      "file": "ActivityHighDifficultyTable.bytes",
+      "root": "ActivityHighDifficultyTable",
+      "items": 8
+    },
+    {
+      "file": "ActivityId2ShopGroupId.bytes",
+      "root": "ActivityId2ShopGroupId",
+      "items": 4
+    },
+    {
+      "file": "ActivityLevelRewardsTable.bytes",
+      "root": "ActivityLevelRewardsTable",
+      "items": 3
+    },
+    {
+      "file": "ActivityLimitedFormulaSettlementTable.bytes",
+      "root": "ActivityLimitedFormulaSettlementTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityLimitedFormulaTable.bytes",
+      "root": "ActivityLimitedFormulaTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityPushBubbleTable.bytes",
+      "root": "ActivityPushBubbleTable",
+      "items": 186
+    },
+    {
+      "file": "ActivityPushConditionTable.bytes",
+      "root": "ActivityPushConditionTable",
+      "items": 6
+    },
+    {
+      "file": "ActivityPushPopupTable.bytes",
+      "root": "ActivityPushPopupTable",
+      "items": 24
+    },
+    {
+      "file": "ActivityPushTable.bytes",
+      "root": "ActivityPushTable",
+      "items": 131
+    },
+    {
+      "file": "ActivityRacingDungeonBattleEndTable.bytes",
+      "root": "ActivityRacingDungeonBattleEndTable",
+      "items": 5
+    },
+    {
+      "file": "ActivityRacingDungeonBattleEntryTable.bytes",
+      "root": "ActivityRacingDungeonBattleEntryTable",
+      "items": 16
+    },
+    {
+      "file": "ActivityRacingDungeonMilestoneTable.bytes",
+      "root": "ActivityRacingDungeonMilestoneTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityRacingDungeonRoomTable.bytes",
+      "root": "ActivityRacingDungeonRoomTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityRacingDungeonTable.bytes",
+      "root": "ActivityRacingDungeonTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityRankInfoTable.bytes",
+      "root": "ActivityRankInfoTable",
+      "items": 9
+    },
+    {
+      "file": "ActivityReceiveAllDisplayConditionTable.bytes",
+      "root": "ActivityReceiveAllDisplayConditionTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityReflowTable.bytes",
+      "root": "ActivityReflowTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityScratchOffLotteryStampTable.bytes",
+      "root": "ActivityScratchOffLotteryStampTable",
+      "items": 14
+    },
+    {
+      "file": "ActivityShopAdditionalTable.bytes",
+      "root": "ActivityShopAdditionalTable",
+      "items": 4
+    },
+    {
+      "file": "ActivitySkipChapterTable.bytes",
+      "root": "ActivitySkipChapterTable",
+      "items": 1
+    },
+    {
+      "file": "ActivitySkipLevelTable.bytes",
+      "root": "ActivitySkipLevelTable",
+      "items": 1
+    },
+    {
+      "file": "ActivitySnapshotChallengeMainTable.bytes",
+      "root": "ActivitySnapshotChallengeMainTable",
+      "items": 4
+    },
+    {
+      "file": "ActivitySnapshotChallengeTable.bytes",
+      "root": "ActivitySnapshotChallengeTable",
+      "items": 24
+    },
+    {
+      "file": "ActivitySnapShotStageTable.bytes",
+      "root": "ActivitySnapShotStageTable",
+      "items": 24
+    },
+    {
+      "file": "ActivityStaminaRefundBgStateTable.bytes",
+      "root": "ActivityStaminaRefundBgStateTable",
+      "items": 12
+    },
+    {
+      "file": "ActivitySubmitFoodTable.bytes",
+      "root": "ActivitySubmitFoodTable",
+      "items": 14
+    },
+    {
+      "file": "ActivitySubmitTextTable.bytes",
+      "root": "ActivitySubmitTextTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityTable.bytes",
+      "root": "ActivityTable",
+      "items": 131
+    },
+    {
+      "file": "ActivityTagTable.bytes",
+      "root": "ActivityTagTable",
+      "items": 31
+    },
+    {
+      "file": "ActivityTaskGroupTable.bytes",
+      "root": "ActivityTaskGroupTable",
+      "items": 2
+    },
+    {
+      "file": "ActivityVersionGuideStageTable.bytes",
+      "root": "ActivityVersionGuideStageTable",
+      "items": 10
+    },
+    {
+      "file": "ActivityVersionGuideTable.bytes",
+      "root": "ActivityVersionGuideTable",
+      "items": 10
+    },
+    {
+      "file": "ActivityWebTable.bytes",
+      "root": "ActivityWebTable",
+      "items": 7
+    },
+    {
+      "file": "ActivityWeeklyTaskMileStoneTable.bytes",
+      "root": "ActivityWeeklyTaskMileStoneTable",
+      "items": 1
+    },
+    {
+      "file": "ActivityWeeklyTaskTable.bytes",
+      "root": "ActivityWeeklyTaskTable",
+      "items": 510
+    },
+    {
+      "file": "ActorImageTable.bytes",
+      "root": "ActorImageTable",
+      "items": 34
+    },
+    {
+      "file": "AdventureActivityDataTable.bytes",
+      "root": "AdventureActivityDataTable",
+      "items": 4
+    },
+    {
+      "file": "AdventureBookStageRewardTable.bytes",
+      "root": "AdventureBookStageRewardTable",
+      "items": 12
+    },
+    {
+      "file": "AdventureLevelTable.bytes",
+      "root": "AdventureLevelTable",
+      "items": 60
+    },
+    {
+      "file": "AdventureTaskGroupTable.bytes",
+      "root": "AdventureTaskGroupTable",
+      "items": 3
+    },
+    {
+      "file": "AdventureTaskTable.bytes",
+      "root": "AdventureTaskTable",
+      "items": 95
+    },
+    {
+      "file": "AdventureWorldLevelTable.bytes",
+      "root": "AdventureWorldLevelTable",
+      "items": 7
+    },
+    {
+      "file": "AdventureWorldLevelUnlockTaskGroupTable.bytes",
+      "root": "AdventureWorldLevelUnlockTaskGroupTable",
+      "items": 6
+    },
+    {
+      "file": "AIBark.bytes",
+      "root": "AIBark",
+      "items": 27
+    },
+    {
+      "file": "AIBarkTableConst.bytes",
+      "root": "AIBarkTableConst",
+      "items": 11
+    },
+    {
+      "file": "AIBarkText.bytes",
+      "root": "AIBarkText",
+      "items": 1328
+    },
+    {
+      "file": "AtmosphereNpcTable.bytes",
+      "root": "AtmosphereNpcTable",
+      "items": 5
+    },
+    {
+      "file": "AttributeFilterTable.bytes",
+      "root": "AttributeFilterTable",
+      "items": 1
+    },
+    {
+      "file": "AttributeMetaTable.bytes",
+      "root": "AttributeMetaTable",
+      "items": 109
+    },
+    {
+      "file": "AttributeShowConfigTable.bytes",
+      "root": "AttributeShowConfigTable",
+      "items": 58
+    },
+    {
+      "file": "AudioBattleBuildings.bytes",
+      "root": "AudioBattleBuildings",
+      "items": 19
+    },
+    {
+      "file": "AudioCollection.bytes",
+      "root": "AudioCollection",
+      "items": 31
+    },
+    {
+      "file": "AudioCueTable.bytes",
+      "root": "AudioCueTable",
+      "items": 175
+    },
+    {
+      "file": "AudioCutsceneCustomEventTable.bytes",
+      "root": "AudioCutsceneCustomEventTable",
+      "items": 0
+    },
+    {
+      "file": "AudioDialog.bytes",
+      "root": "AudioDialog",
+      "items": 36064
+    },
+    {
+      "file": "AudioDialogChannel.bytes",
+      "root": "AudioDialogChannel",
+      "items": 909
+    },
+    {
+      "file": "AudioDialogChannelMappings.bytes",
+      "root": "AudioDialogChannelMappings",
+      "items": 40
+    },
+    {
+      "file": "AudioDialogConfigs.bytes",
+      "root": "AudioDialogConfigs",
+      "items": 4
+    },
+    {
+      "file": "AudioDialogCustomEventTable.bytes",
+      "root": "AudioDialogCustomEventTable",
+      "items": 291
+    },
+    {
+      "file": "AudioDrop.bytes",
+      "root": "AudioDrop",
+      "items": 72
+    },
+    {
+      "file": "AudioFactory.bytes",
+      "root": "AudioFactory",
+      "items": 123
+    },
+    {
+      "file": "AudioFactoryAnnouncement.bytes",
+      "root": "AudioFactoryAnnouncement",
+      "items": 13
+    },
+    {
+      "file": "AudioItemDragAndDrop.bytes",
+      "root": "AudioItemDragAndDrop",
+      "items": 581
+    },
+    {
+      "file": "AudioItemTypeDragAndDrop.bytes",
+      "root": "AudioItemTypeDragAndDrop",
+      "items": 12
+    },
+    {
+      "file": "AudioLevel.bytes",
+      "root": "AudioLevel",
+      "items": 102
+    },
+    {
+      "file": "AudioLevelSeqCustomEventTable.bytes",
+      "root": "AudioLevelSeqCustomEventTable",
+      "items": 2
+    },
+    {
+      "file": "AudioPlaceholderMusicTable.bytes",
+      "root": "AudioPlaceholderMusicTable",
+      "items": 0
+    },
+    {
+      "file": "AudioRadioContinueTable.bytes",
+      "root": "AudioRadioContinueTable",
+      "items": 36
+    },
+    {
+      "file": "AudioSequenceDialog.bytes",
+      "root": "AudioSequenceDialog",
+      "items": 2
+    },
+    {
+      "file": "AudioSpeakerTypeWeights.bytes",
+      "root": "AudioSpeakerTypeWeights",
+      "items": 3
+    },
+    {
+      "file": "AudioVoiceExtraData.bytes",
+      "root": "AudioVoiceExtraData",
+      "items": 36064
+    },
+    {
+      "file": "AudioVoTone.bytes",
+      "root": "AudioVoTone",
+      "items": 115
+    },
+    {
+      "file": "BattleBossOverrideIconTable.bytes",
+      "root": "BattleBossOverrideIconTable",
+      "items": 5
+    },
+    {
+      "file": "BattleConst.bytes",
+      "root": "BattleConst",
+      "items": 13
+    },
+    {
+      "file": "BattlePassBannerTable.bytes",
+      "root": "BattlePassBannerTable",
+      "items": 8
+    },
+    {
+      "file": "BattlePassConditionTable.bytes",
+      "root": "BattlePassConditionTable",
+      "items": 538
+    },
+    {
+      "file": "BattlePassConst.bytes",
+      "root": "BattlePassConst",
+      "items": 15
+    },
+    {
+      "file": "BattlePassForecastTipTable.bytes",
+      "root": "BattlePassForecastTipTable",
+      "items": 3
+    },
+    {
+      "file": "BattlePassLevelTable.bytes",
+      "root": "BattlePassLevelTable",
+      "items": 3
+    },
+    {
+      "file": "BattlePassOverrideLevelTable.bytes",
+      "root": "BattlePassOverrideLevelTable",
+      "items": 8
+    },
+    {
+      "file": "BattlePassRewardPreviewTable.bytes",
+      "root": "BattlePassRewardPreviewTable",
+      "items": 16
+    },
+    {
+      "file": "BattlePassSeasonTable.bytes",
+      "root": "BattlePassSeasonTable",
+      "items": 8
+    },
+    {
+      "file": "BattlePassTaskGroupTable.bytes",
+      "root": "BattlePassTaskGroupTable",
+      "items": 97
+    },
+    {
+      "file": "BattlePassTaskLabelMapTable.bytes",
+      "root": "BattlePassTaskLabelMapTable",
+      "items": 8
+    },
+    {
+      "file": "BattlePassTaskLabelTable.bytes",
+      "root": "BattlePassTaskLabelTable",
+      "items": 81
+    },
+    {
+      "file": "BattlePassTaskSubLabelMapTable.bytes",
+      "root": "BattlePassTaskSubLabelMapTable",
+      "items": 47
+    },
+    {
+      "file": "BattlePassTaskTable.bytes",
+      "root": "BattlePassTaskTable",
+      "items": 624
+    },
+    {
+      "file": "BattlePassTrackTable.bytes",
+      "root": "BattlePassTrackTable",
+      "items": 3
+    },
+    {
+      "file": "BattlePassTrackTypeToIDTable.bytes",
+      "root": "BattlePassTrackTypeToIDTable",
+      "items": 3
+    },
+    {
+      "file": "BirthdayConst.bytes",
+      "root": "BirthdayConst",
+      "items": 1
+    },
+    {
+      "file": "BlocConst.bytes",
+      "root": "BlocConst",
+      "items": 1
+    },
+    {
+      "file": "BlocDataTable.bytes",
+      "root": "BlocDataTable",
+      "items": 0
+    },
+    {
+      "file": "BuffTable.bytes",
+      "root": "BuffTable",
+      "items": 0
+    },
+    {
+      "file": "BusinessCardTopicTable.bytes",
+      "root": "BusinessCardTopicTable",
+      "items": 32
+    },
+    {
+      "file": "CardGameBlackjackConst.bytes",
+      "root": "CardGameBlackjackConst",
+      "items": 2
+    },
+    {
+      "file": "CardGameBlackjackEffectTable.bytes",
+      "root": "CardGameBlackjackEffectTable",
+      "items": 16
+    },
+    {
+      "file": "CardGameBlackjackRoundSettleTable.bytes",
+      "root": "CardGameBlackjackRoundSettleTable",
+      "items": 15
+    },
+    {
+      "file": "CardGameCardChangTable.bytes",
+      "root": "CardGameCardChangTable",
+      "items": 19
+    },
+    {
+      "file": "CardGameCardEnhanceTable.bytes",
+      "root": "CardGameCardEnhanceTable",
+      "items": 4
+    },
+    {
+      "file": "CardGameConst.bytes",
+      "root": "CardGameConst",
+      "items": 2
+    },
+    {
+      "file": "CardGameDoudizhuCardTypeTable.bytes",
+      "root": "CardGameDoudizhuCardTypeTable",
+      "items": 12
+    },
+    {
+      "file": "CardGameRelicInfoTable.bytes",
+      "root": "CardGameRelicInfoTable",
+      "items": 55
+    },
+    {
+      "file": "CardGameShopGoodsTable.bytes",
+      "root": "CardGameShopGoodsTable",
+      "items": 29
+    },
+    {
+      "file": "CardMaterialTable.bytes",
+      "root": "CardMaterialTable",
+      "items": 5
+    },
+    {
+      "file": "CashShopConst.bytes",
+      "root": "CashShopConst",
+      "items": 16
+    },
+    {
+      "file": "CashShopGiftPackTagTable.bytes",
+      "root": "CashShopGiftPackTagTable",
+      "items": 7
+    },
+    {
+      "file": "CashShopGoodsTable.bytes",
+      "root": "CashShopGoodsTable",
+      "items": 89
+    },
+    {
+      "file": "CashShopGroupTable.bytes",
+      "root": "CashShopGroupTable",
+      "items": 2
+    },
+    {
+      "file": "CashShopHasWeaponGoldPackTable.bytes",
+      "root": "CashShopHasWeaponGoldPackTable",
+      "items": 10
+    },
+    {
+      "file": "CashShopHideInGameTable.bytes",
+      "root": "CashShopHideInGameTable",
+      "items": 40
+    },
+    {
+      "file": "CashShopHintTextTable.bytes",
+      "root": "CashShopHintTextTable",
+      "items": 12
+    },
+    {
+      "file": "CashShopRechargeTable.bytes",
+      "root": "CashShopRechargeTable",
+      "items": 34
+    },
+    {
+      "file": "CashShopRecommendTable.bytes",
+      "root": "CashShopRecommendTable",
+      "items": 45
+    },
+    {
+      "file": "CashShopRecommendTextTable.bytes",
+      "root": "CashShopRecommendTextTable",
+      "items": 4
+    },
+    {
+      "file": "CashshopShopTabDataTable.bytes",
+      "root": "CashshopShopTabDataTable",
+      "items": 52
+    },
+    {
+      "file": "CashShopTable.bytes",
+      "root": "CashShopTable",
+      "items": 8
+    },
+    {
+      "file": "CcTagTable.bytes",
+      "root": "CcTagTable",
+      "items": 85
+    },
+    {
+      "file": "CcTagTipTable.bytes",
+      "root": "CcTagTipTable",
+      "items": 4
+    },
+    {
+      "file": "ChapterMissionChapterTable.bytes",
+      "root": "ChapterMissionChapterTable",
+      "items": 3
+    },
+    {
+      "file": "CharacterConst.bytes",
+      "root": "CharacterConst",
+      "items": 6
+    },
+    {
+      "file": "CharacterPotentialTable.bytes",
+      "root": "CharacterPotentialTable",
+      "items": 37
+    },
+    {
+      "file": "CharacterTable.bytes",
+      "root": "CharacterTable",
+      "items": 37
+    },
+    {
+      "file": "CharacterTagDesTable.bytes",
+      "root": "CharacterTagDesTable",
+      "items": 36
+    },
+    {
+      "file": "CharacterTagTable.bytes",
+      "root": "CharacterTagTable",
+      "items": 36
+    },
+    {
+      "file": "CharBattleTagTable.bytes",
+      "root": "CharBattleTagTable",
+      "items": 28
+    },
+    {
+      "file": "CharBreakNodeTable.bytes",
+      "root": "CharBreakNodeTable",
+      "items": 7
+    },
+    {
+      "file": "CharBreakStageTable.bytes",
+      "root": "CharBreakStageTable",
+      "items": 5
+    },
+    {
+      "file": "CharBreakTable.bytes",
+      "root": "CharBreakTable",
+      "items": 5
+    },
+    {
+      "file": "CharGachaConst.bytes",
+      "root": "CharGachaConst",
+      "items": 13
+    },
+    {
+      "file": "CharGatherBehaviourTable.bytes",
+      "root": "CharGatherBehaviourTable",
+      "items": 36
+    },
+    {
+      "file": "CharGrowthTable.bytes",
+      "root": "CharGrowthTable",
+      "items": 37
+    },
+    {
+      "file": "CharId2DungeonIdTable.bytes",
+      "root": "CharId2DungeonIdTable",
+      "items": 30
+    },
+    {
+      "file": "CharInfoWeaponPanelConfigTable.bytes",
+      "root": "CharInfoWeaponPanelConfigTable",
+      "items": 1
+    },
+    {
+      "file": "CharLevelUpTable.bytes",
+      "root": "CharLevelUpTable",
+      "items": 90
+    },
+    {
+      "file": "CharPotentialDecoTable.bytes",
+      "root": "CharPotentialDecoTable",
+      "items": 1
+    },
+    {
+      "file": "CharPresetTable.bytes",
+      "root": "CharPresetTable",
+      "items": 711
+    },
+    {
+      "file": "CharProfessionTable.bytes",
+      "root": "CharProfessionTable",
+      "items": 6
+    },
+    {
+      "file": "CharTeamTable.bytes",
+      "root": "CharTeamTable",
+      "items": 285
+    },
+    {
+      "file": "CharTypeTable.bytes",
+      "root": "CharTypeTable",
+      "items": 5
+    },
+    {
+      "file": "CharWpnRecommendTable.bytes",
+      "root": "CharWpnRecommendTable",
+      "items": 37
+    },
+    {
+      "file": "CharWpnSkillRecommendTable.bytes",
+      "root": "CharWpnSkillRecommendTable",
+      "items": 37
+    },
+    {
+      "file": "CheckInInfoTable.bytes",
+      "root": "CheckInInfoTable",
+      "items": 29
+    },
+    {
+      "file": "CheckInRewardTable.bytes",
+      "root": "CheckInRewardTable",
+      "items": 29
+    },
+    {
+      "file": "CinematicConst.bytes",
+      "root": "CinematicConst",
+      "items": 23
+    },
+    {
+      "file": "CollectionLabelTable.bytes",
+      "root": "CollectionLabelTable",
+      "items": 9
+    },
+    {
+      "file": "CollectionTable.bytes",
+      "root": "CollectionTable",
+      "items": 35
+    },
+    {
+      "file": "CommonDeathTips.bytes",
+      "root": "CommonDeathTips",
+      "items": 23
+    },
+    {
+      "file": "CommonNPCRankInfoTable.bytes",
+      "root": "CommonNPCRankInfoTable",
+      "items": 5
+    },
+    {
+      "file": "CommonRankInfoTable.bytes",
+      "root": "CommonRankInfoTable",
+      "items": 5
+    },
+    {
+      "file": "CompositeAttributeShowConfigTable.bytes",
+      "root": "CompositeAttributeShowConfigTable",
+      "items": 10
+    },
+    {
+      "file": "CompositeAttributeTable.bytes",
+      "root": "CompositeAttributeTable",
+      "items": 7
+    },
+    {
+      "file": "ConditionTable.bytes",
+      "root": "ConditionTable",
+      "items": 19
+    },
+    {
+      "file": "ContingencyContractKeyLockTable.bytes",
+      "root": "ContingencyContractKeyLockTable",
+      "items": 5
+    },
+    {
+      "file": "ContingencyContractLevelTable.bytes",
+      "root": "ContingencyContractLevelTable",
+      "items": 2
+    },
+    {
+      "file": "ContingencyContractTable.bytes",
+      "root": "ContingencyContractTable",
+      "items": 2
+    },
+    {
+      "file": "CropObtainWayTable.bytes",
+      "root": "CropObtainWayTable",
+      "items": 16
+    },
+    {
+      "file": "DailyActivationRewardTable.bytes",
+      "root": "DailyActivationRewardTable",
+      "items": 5
+    },
+    {
+      "file": "DecoBuildingObtainConditionTable.bytes",
+      "root": "DecoBuildingObtainConditionTable",
+      "items": 8
+    },
+    {
+      "file": "DecoBuildingObtainWaysTable.bytes",
+      "root": "DecoBuildingObtainWaysTable",
+      "items": 3
+    },
+    {
+      "file": "Dialog2DTextTable.bytes",
+      "root": "Dialog2DTextTable",
+      "items": 54
+    },
+    {
+      "file": "DialogOptionTable.bytes",
+      "root": "DialogOptionTable",
+      "items": 5882
+    },
+    {
+      "file": "DialogSummaryMapTable.bytes",
+      "root": "DialogSummaryMapTable",
+      "items": 1326
+    },
+    {
+      "file": "DialogSummaryTable.bytes",
+      "root": "DialogSummaryTable",
+      "items": 1388
+    },
+    {
+      "file": "DialogTextTable.bytes",
+      "root": "DialogTextTable",
+      "items": 25773
+    },
+    {
+      "file": "DisplayEnemyTypeTable.bytes",
+      "root": "DisplayEnemyTypeTable",
+      "items": 5
+    },
+    {
+      "file": "DistributionInfoTable.bytes",
+      "root": "DistributionInfoTable",
+      "items": 34
+    },
+    {
+      "file": "DomainDataTable.bytes",
+      "root": "DomainDataTable",
+      "items": 2
+    },
+    {
+      "file": "DomainDegreeSourceTable.bytes",
+      "root": "DomainDegreeSourceTable",
+      "items": 14
+    },
+    {
+      "file": "DomainDepotBuyerTable.bytes",
+      "root": "DomainDepotBuyerTable",
+      "items": 55
+    },
+    {
+      "file": "DomainDepotConst.bytes",
+      "root": "DomainDepotConst",
+      "items": 8
+    },
+    {
+      "file": "DomainDepotDeliverItemTypeTable.bytes",
+      "root": "DomainDepotDeliverItemTypeTable",
+      "items": 3
+    },
+    {
+      "file": "DomainDepotDeliverPackTypeTable.bytes",
+      "root": "DomainDepotDeliverPackTypeTable",
+      "items": 3
+    },
+    {
+      "file": "DomainDepotDeliverTargetDialogTable.bytes",
+      "root": "DomainDepotDeliverTargetDialogTable",
+      "items": 15
+    },
+    {
+      "file": "DomainDepotDeliverTargetTable.bytes",
+      "root": "DomainDepotDeliverTargetTable",
+      "items": 22
+    },
+    {
+      "file": "DomainDepotLevelTable.bytes",
+      "root": "DomainDepotLevelTable",
+      "items": 5
+    },
+    {
+      "file": "DomainDepotPackageIntegrityReduceTypeTable.bytes",
+      "root": "DomainDepotPackageIntegrityReduceTypeTable",
+      "items": 3
+    },
+    {
+      "file": "DomainDepotPackValueTable.bytes",
+      "root": "DomainDepotPackValueTable",
+      "items": 5
+    },
+    {
+      "file": "DomainDepotSystemAgentTable.bytes",
+      "root": "DomainDepotSystemAgentTable",
+      "items": 55
+    },
+    {
+      "file": "DomainDepotTable.bytes",
+      "root": "DomainDepotTable",
+      "items": 5
+    },
+    {
+      "file": "DomainPoiTable.bytes",
+      "root": "DomainPoiTable",
+      "items": 11
+    },
+    {
+      "file": "DoodadGeneralTable.bytes",
+      "root": "DoodadGeneralTable",
+      "items": 108
+    },
+    {
+      "file": "DoodadTreeTable.bytes",
+      "root": "DoodadTreeTable",
+      "items": 25
+    },
+    {
+      "file": "DropGemTable.bytes",
+      "root": "DropGemTable",
+      "items": 1
+    },
+    {
+      "file": "DungeonCategory2ndTable.bytes",
+      "root": "DungeonCategory2ndTable",
+      "items": 6
+    },
+    {
+      "file": "DungeonCharTrialTable.bytes",
+      "root": "DungeonCharTrialTable",
+      "items": 14
+    },
+    {
+      "file": "DungeonCharTutorialStepTable.bytes",
+      "root": "DungeonCharTutorialStepTable",
+      "items": 517
+    },
+    {
+      "file": "DungeonCharTutorialTable.bytes",
+      "root": "DungeonCharTutorialTable",
+      "items": 30
+    },
+    {
+      "file": "DungeonConst.bytes",
+      "root": "DungeonConst",
+      "items": 20
+    },
+    {
+      "file": "DungeonDeathTips.bytes",
+      "root": "DungeonDeathTips",
+      "items": 151
+    },
+    {
+      "file": "DungeonFactoryTable.bytes",
+      "root": "DungeonFactoryTable",
+      "items": 54
+    },
+    {
+      "file": "DungeonNormal2RaidTable.bytes",
+      "root": "DungeonNormal2RaidTable",
+      "items": 17
+    },
+    {
+      "file": "DungeonRaid2NormalTable.bytes",
+      "root": "DungeonRaid2NormalTable",
+      "items": 17
+    },
+    {
+      "file": "DungeonRaidTable.bytes",
+      "root": "DungeonRaidTable",
+      "items": 66
+    },
+    {
+      "file": "DungeonSeriesTable.bytes",
+      "root": "DungeonSeriesTable",
+      "items": 177
+    },
+    {
+      "file": "DungeonTable.bytes",
+      "root": "DungeonTable",
+      "items": 480
+    },
+    {
+      "file": "DungeonTypeTable.bytes",
+      "root": "DungeonTypeTable",
+      "items": 25
+    },
+    {
+      "file": "EmotionVoiceConfig.bytes",
+      "root": "EmotionVoiceConfig",
+      "items": 41
+    },
+    {
+      "file": "EmptyBottleTable.bytes",
+      "root": "EmptyBottleTable",
+      "items": 7
+    },
+    {
+      "file": "EmptyGasJarTable.bytes",
+      "root": "EmptyGasJarTable",
+      "items": 1
+    },
+    {
+      "file": "EnemyAbilityDescTable.bytes",
+      "root": "EnemyAbilityDescTable",
+      "items": 199
+    },
+    {
+      "file": "EnemyAttributeTemplateTable.bytes",
+      "root": "EnemyAttributeTemplateTable",
+      "items": 154
+    },
+    {
+      "file": "EnemyDamageTakenLevelTable.bytes",
+      "root": "EnemyDamageTakenLevelTable",
+      "items": 6
+    },
+    {
+      "file": "EnemyDisplayInfoTable.bytes",
+      "root": "EnemyDisplayInfoTable",
+      "items": 253
+    },
+    {
+      "file": "EnemyRelatedDeathTips.bytes",
+      "root": "EnemyRelatedDeathTips",
+      "items": 101
+    },
+    {
+      "file": "EnemyTable.bytes",
+      "root": "EnemyTable",
+      "items": 440
+    },
+    {
+      "file": "EnemyTagTable.bytes",
+      "root": "EnemyTagTable",
+      "items": 5
+    },
+    {
+      "file": "EnemyTemplateDisplayInfoTable.bytes",
+      "root": "EnemyTemplateDisplayInfoTable",
+      "items": 101
+    },
+    {
+      "file": "EnemyTemplateTable.bytes",
+      "root": "EnemyTemplateTable",
+      "items": 108
+    },
+    {
+      "file": "EnvTalkTable.bytes",
+      "root": "EnvTalkTable",
+      "items": 2355
+    },
+    {
+      "file": "EquipAppendRewardTable.bytes",
+      "root": "EquipAppendRewardTable",
+      "items": 4
+    },
+    {
+      "file": "EquipConst.bytes",
+      "root": "EquipConst",
+      "items": 3
+    },
+    {
+      "file": "EquipCostMaterialTable.bytes",
+      "root": "EquipCostMaterialTable",
+      "items": 4
+    },
+    {
+      "file": "EquipEnhanceCostTable.bytes",
+      "root": "EquipEnhanceCostTable",
+      "items": 1
+    },
+    {
+      "file": "EquipEnhanceGuaranteeTimesRuleTable.bytes",
+      "root": "EquipEnhanceGuaranteeTimesRuleTable",
+      "items": 3
+    },
+    {
+      "file": "EquipFormulaChainTable.bytes",
+      "root": "EquipFormulaChainTable",
+      "items": 11
+    },
+    {
+      "file": "EquipFormulaReverseTable.bytes",
+      "root": "EquipFormulaReverseTable",
+      "items": 291
+    },
+    {
+      "file": "EquipFormulaTable.bytes",
+      "root": "EquipFormulaTable",
+      "items": 291
+    },
+    {
+      "file": "EquipItemTable.bytes",
+      "root": "EquipItemTable",
+      "items": 52
+    },
+    {
+      "file": "EquipPackFormulaTable.bytes",
+      "root": "EquipPackFormulaTable",
+      "items": 30
+    },
+    {
+      "file": "EquipPackTable.bytes",
+      "root": "EquipPackTable",
+      "items": 30
+    },
+    {
+      "file": "EquipSuitTable.bytes",
+      "root": "EquipSuitTable",
+      "items": 24
+    },
+    {
+      "file": "EquipTable.bytes",
+      "root": "EquipTable",
+      "items": 291
+    },
+    {
+      "file": "EquipTechConst.bytes",
+      "root": "EquipTechConst",
+      "items": 6
+    },
+    {
+      "file": "ErrorCodeTable.bytes",
+      "root": "ErrorCodeTable",
+      "items": 688
+    },
+    {
+      "file": "EtherSubmitBuffShowTable.bytes",
+      "root": "EtherSubmitBuffShowTable",
+      "items": 14
+    },
+    {
+      "file": "EtherSubmitDomainShowTable.bytes",
+      "root": "EtherSubmitDomainShowTable",
+      "items": 2
+    },
+    {
+      "file": "EtherSubmitGlobalEffectTable.bytes",
+      "root": "EtherSubmitGlobalEffectTable",
+      "items": 34
+    },
+    {
+      "file": "EtherSubmitInfoTable.bytes",
+      "root": "EtherSubmitInfoTable",
+      "items": 42
+    },
+    {
+      "file": "ExpItemDataMap.bytes",
+      "root": "ExpItemDataMap",
+      "items": 5
+    },
+    {
+      "file": "ExpItemMap.bytes",
+      "root": "ExpItemMap",
+      "items": 5
+    },
+    {
+      "file": "FacBlueprintConst.bytes",
+      "root": "FacBlueprintConst",
+      "items": 18
+    },
+    {
+      "file": "FacPanelStoreActionDescTable.bytes",
+      "root": "FacPanelStoreActionDescTable",
+      "items": 3
+    },
+    {
+      "file": "FacPanelStoreConditionDescTable.bytes",
+      "root": "FacPanelStoreConditionDescTable",
+      "items": 2
+    },
+    {
+      "file": "FacSTTBuildingDomainLimitTechTable.bytes",
+      "root": "FacSTTBuildingDomainLimitTechTable",
+      "items": 1
+    },
+    {
+      "file": "FacSTTCategoryTable.bytes",
+      "root": "FacSTTCategoryTable",
+      "items": 11
+    },
+    {
+      "file": "FacSTTConditionTable.bytes",
+      "root": "FacSTTConditionTable",
+      "items": 14
+    },
+    {
+      "file": "FacSTTGroupTable.bytes",
+      "root": "FacSTTGroupTable",
+      "items": 2
+    },
+    {
+      "file": "FacSTTLayerTable.bytes",
+      "root": "FacSTTLayerTable",
+      "items": 6
+    },
+    {
+      "file": "FacSTTNodeTable.bytes",
+      "root": "FacSTTNodeTable",
+      "items": 91
+    },
+    {
+      "file": "FacSTTPackConditionTable.bytes",
+      "root": "FacSTTPackConditionTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryBatteryItemTable.bytes",
+      "root": "FactoryBatteryItemTable",
+      "items": 6
+    },
+    {
+      "file": "FactoryBattleTable.bytes",
+      "root": "FactoryBattleTable",
+      "items": 20
+    },
+    {
+      "file": "FactoryBlueprintIconBGColorTable.bytes",
+      "root": "FactoryBlueprintIconBGColorTable",
+      "items": 7
+    },
+    {
+      "file": "FactoryBlueprintMachineIconTable.bytes",
+      "root": "FactoryBlueprintMachineIconTable",
+      "items": 69
+    },
+    {
+      "file": "FactoryBlueprintTagTable.bytes",
+      "root": "FactoryBlueprintTagTable",
+      "items": 24
+    },
+    {
+      "file": "FactoryBlueprintTagTypeTable.bytes",
+      "root": "FactoryBlueprintTagTypeTable",
+      "items": 3
+    },
+    {
+      "file": "FactoryBoxValveTable.bytes",
+      "root": "FactoryBoxValveTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryBuildingItemReverseTable.bytes",
+      "root": "FactoryBuildingItemReverseTable",
+      "items": 130
+    },
+    {
+      "file": "FactoryBuildingItemTable.bytes",
+      "root": "FactoryBuildingItemTable",
+      "items": 130
+    },
+    {
+      "file": "FactoryBuildingPanelLock.bytes",
+      "root": "FactoryBuildingPanelLock",
+      "items": 11
+    },
+    {
+      "file": "FactoryBuildingRendererTemplateTable.bytes",
+      "root": "FactoryBuildingRendererTemplateTable",
+      "items": 162
+    },
+    {
+      "file": "FactoryBuildingTable.bytes",
+      "root": "FactoryBuildingTable",
+      "items": 136
+    },
+    {
+      "file": "FactoryBuildingTypeTable.bytes",
+      "root": "FactoryBuildingTypeTable",
+      "items": 6
+    },
+    {
+      "file": "FactoryBuildingTypeToNodeType.bytes",
+      "root": "FactoryBuildingTypeToNodeType",
+      "items": 38
+    },
+    {
+      "file": "FactoryBusStructureTable.bytes",
+      "root": "FactoryBusStructureTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryConst.bytes",
+      "root": "FactoryConst",
+      "items": 78
+    },
+    {
+      "file": "FactoryCraftShowingTypeTable.bytes",
+      "root": "FactoryCraftShowingTypeTable",
+      "items": 24
+    },
+    {
+      "file": "FactoryDecoBuildingTable.bytes",
+      "root": "FactoryDecoBuildingTable",
+      "items": 22
+    },
+    {
+      "file": "FactoryDomainItemTransmissionTable.bytes",
+      "root": "FactoryDomainItemTransmissionTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryEnvDisplayTable.bytes",
+      "root": "FactoryEnvDisplayTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryFluidConsumeItemTable.bytes",
+      "root": "FactoryFluidConsumeItemTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryFluidConsumeTable.bytes",
+      "root": "FactoryFluidConsumeTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryFluidContainerTable.bytes",
+      "root": "FactoryFluidContainerTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFluidPumpInTable.bytes",
+      "root": "FactoryFluidPumpInTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFluidPumpOutTable.bytes",
+      "root": "FactoryFluidPumpOutTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFluidReactionTable.bytes",
+      "root": "FactoryFluidReactionTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFluidSprayTable.bytes",
+      "root": "FactoryFluidSprayTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFluidValveTable.bytes",
+      "root": "FactoryFluidValveTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryFormationCombinationTable.bytes",
+      "root": "FactoryFormationCombinationTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryFormationLevelTable.bytes",
+      "root": "FactoryFormationLevelTable",
+      "items": 3
+    },
+    {
+      "file": "FactoryFormationStakeTable.bytes",
+      "root": "FactoryFormationStakeTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFormationTable.bytes",
+      "root": "FactoryFormationTable",
+      "items": 3
+    },
+    {
+      "file": "FactoryFormationTransferTable.bytes",
+      "root": "FactoryFormationTransferTable",
+      "items": 6
+    },
+    {
+      "file": "FactoryFormationTransTable.bytes",
+      "root": "FactoryFormationTransTable",
+      "items": 6
+    },
+    {
+      "file": "FactoryFreeBusTable.bytes",
+      "root": "FactoryFreeBusTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryFuelItemTable.bytes",
+      "root": "FactoryFuelItemTable",
+      "items": 7
+    },
+    {
+      "file": "FactoryGasContainerTable.bytes",
+      "root": "FactoryGasContainerTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryGasMinerTable.bytes",
+      "root": "FactoryGasMinerTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryGridBeltTable.bytes",
+      "root": "FactoryGridBeltTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryGridConnecterTable.bytes",
+      "root": "FactoryGridConnecterTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryGridRouterTable.bytes",
+      "root": "FactoryGridRouterTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryHubCraftTable.bytes",
+      "root": "FactoryHubCraftTable",
+      "items": 71
+    },
+    {
+      "file": "FactoryHubCraftTypeListTable.bytes",
+      "root": "FactoryHubCraftTypeListTable",
+      "items": 6
+    },
+    {
+      "file": "FactoryHubTable.bytes",
+      "root": "FactoryHubTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryIngredientTagTable.bytes",
+      "root": "FactoryIngredientTagTable",
+      "items": 14
+    },
+    {
+      "file": "FactoryItem2LogisticIdTable.bytes",
+      "root": "FactoryItem2LogisticIdTable",
+      "items": 10
+    },
+    {
+      "file": "FactoryItemAsHubCraftIncomeTable.bytes",
+      "root": "FactoryItemAsHubCraftIncomeTable",
+      "items": 12
+    },
+    {
+      "file": "FactoryItemAsHubCraftOutcomeTable.bytes",
+      "root": "FactoryItemAsHubCraftOutcomeTable",
+      "items": 71
+    },
+    {
+      "file": "FactoryItemAsMachineCrafterIncomeTable.bytes",
+      "root": "FactoryItemAsMachineCrafterIncomeTable",
+      "items": 210
+    },
+    {
+      "file": "FactoryItemAsMachineCrafterOutcomeTable.bytes",
+      "root": "FactoryItemAsMachineCrafterOutcomeTable",
+      "items": 244
+    },
+    {
+      "file": "FactoryItemAsManualCraftOutcomeTable.bytes",
+      "root": "FactoryItemAsManualCraftOutcomeTable",
+      "items": 109
+    },
+    {
+      "file": "FactoryItemShowingHubTable.bytes",
+      "root": "FactoryItemShowingHubTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryItemTable.bytes",
+      "root": "FactoryItemTable",
+      "items": 683
+    },
+    {
+      "file": "FactoryLevelRegionTable.bytes",
+      "root": "FactoryLevelRegionTable",
+      "items": 76
+    },
+    {
+      "file": "FactoryLiquidConnectorTable.bytes",
+      "root": "FactoryLiquidConnectorTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryLiquidPipeTable.bytes",
+      "root": "FactoryLiquidPipeTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryLiquidRouterTable.bytes",
+      "root": "FactoryLiquidRouterTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryMachineCrafterTable.bytes",
+      "root": "FactoryMachineCrafterTable",
+      "items": 48
+    },
+    {
+      "file": "FactoryMachineCraftGroupTable.bytes",
+      "root": "FactoryMachineCraftGroupTable",
+      "items": 29
+    },
+    {
+      "file": "FactoryMachineCraftModeCoverTable.bytes",
+      "root": "FactoryMachineCraftModeCoverTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryMachineCraftModeTable.bytes",
+      "root": "FactoryMachineCraftModeTable",
+      "items": 7
+    },
+    {
+      "file": "FactoryMachineCraftTable.bytes",
+      "root": "FactoryMachineCraftTable",
+      "items": 388
+    },
+    {
+      "file": "FactoryMachineId2tagIdsTable.bytes",
+      "root": "FactoryMachineId2tagIdsTable",
+      "items": 14
+    },
+    {
+      "file": "FactoryMainRegionTable.bytes",
+      "root": "FactoryMainRegionTable",
+      "items": 74
+    },
+    {
+      "file": "FactoryManualCraftFormulaUnlockTable.bytes",
+      "root": "FactoryManualCraftFormulaUnlockTable",
+      "items": 201
+    },
+    {
+      "file": "FactoryManualCraftOutcomeToIdTable.bytes",
+      "root": "FactoryManualCraftOutcomeToIdTable",
+      "items": 109
+    },
+    {
+      "file": "FactoryManualCraftReverseTable.bytes",
+      "root": "FactoryManualCraftReverseTable",
+      "items": 143
+    },
+    {
+      "file": "FactoryManualCraftTable.bytes",
+      "root": "FactoryManualCraftTable",
+      "items": 115
+    },
+    {
+      "file": "FactoryManualCraftUpgradeTable.bytes",
+      "root": "FactoryManualCraftUpgradeTable",
+      "items": 45
+    },
+    {
+      "file": "FactoryMinerTable.bytes",
+      "root": "FactoryMinerTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryModeDataTable.bytes",
+      "root": "FactoryModeDataTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryNodeTypeToBuildingType.bytes",
+      "root": "FactoryNodeTypeToBuildingType",
+      "items": 40
+    },
+    {
+      "file": "FactoryPanelStoreTable.bytes",
+      "root": "FactoryPanelStoreTable",
+      "items": 54
+    },
+    {
+      "file": "FactoryPowerDataTypeTable.bytes",
+      "root": "FactoryPowerDataTypeTable",
+      "items": 5
+    },
+    {
+      "file": "FactoryPowerPoleTable.bytes",
+      "root": "FactoryPowerPoleTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryPowerStationTable.bytes",
+      "root": "FactoryPowerStationTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryProductivityDataTypeTable.bytes",
+      "root": "FactoryProductivityDataTypeTable",
+      "items": 5
+    },
+    {
+      "file": "FactoryQuickBarTypeTable.bytes",
+      "root": "FactoryQuickBarTypeTable",
+      "items": 10
+    },
+    {
+      "file": "FactoryRegionTable.bytes",
+      "root": "FactoryRegionTable",
+      "items": 76
+    },
+    {
+      "file": "FactoryRegionTypeTable.bytes",
+      "root": "FactoryRegionTypeTable",
+      "items": 3
+    },
+    {
+      "file": "FactoryRendererTemplateTable.bytes",
+      "root": "FactoryRendererTemplateTable",
+      "items": 1
+    },
+    {
+      "file": "FactoryResourceItemId2MachineIdTable.bytes",
+      "root": "FactoryResourceItemId2MachineIdTable",
+      "items": 210
+    },
+    {
+      "file": "FactoryResourceItemId2TagIdTable.bytes",
+      "root": "FactoryResourceItemId2TagIdTable",
+      "items": 204
+    },
+    {
+      "file": "FactorySeedItemTable.bytes",
+      "root": "FactorySeedItemTable",
+      "items": 13
+    },
+    {
+      "file": "FactorySewageTreatExportTable.bytes",
+      "root": "FactorySewageTreatExportTable",
+      "items": 1
+    },
+    {
+      "file": "FactorySewageTreatImportTable.bytes",
+      "root": "FactorySewageTreatImportTable",
+      "items": 1
+    },
+    {
+      "file": "FactorySewageTreatPlantStoreTable.bytes",
+      "root": "FactorySewageTreatPlantStoreTable",
+      "items": 1
+    },
+    {
+      "file": "FactorySmartAlertTable.bytes",
+      "root": "FactorySmartAlertTable",
+      "items": 33
+    },
+    {
+      "file": "FactorySocialBuildingConst.bytes",
+      "root": "FactorySocialBuildingConst",
+      "items": 3
+    },
+    {
+      "file": "FactorySocialBuildingNpcTable.bytes",
+      "root": "FactorySocialBuildingNpcTable",
+      "items": 1
+    },
+    {
+      "file": "FactorySocialBuildingTable.bytes",
+      "root": "FactorySocialBuildingTable",
+      "items": 4
+    },
+    {
+      "file": "FactorySoilConst.bytes",
+      "root": "FactorySoilConst",
+      "items": 8
+    },
+    {
+      "file": "FactorySpecialCraftTable.bytes",
+      "root": "FactorySpecialCraftTable",
+      "items": 2
+    },
+    {
+      "file": "FactorySpecialPowerPoleTable.bytes",
+      "root": "FactorySpecialPowerPoleTable",
+      "items": 16
+    },
+    {
+      "file": "FactoryStoragerTable.bytes",
+      "root": "FactoryStoragerTable",
+      "items": 2
+    },
+    {
+      "file": "FactorySystemBlueprintMetaTable.bytes",
+      "root": "FactorySystemBlueprintMetaTable",
+      "items": 62
+    },
+    {
+      "file": "FactoryTransmuterTable.bytes",
+      "root": "FactoryTransmuterTable",
+      "items": 2
+    },
+    {
+      "file": "FactoryUndergroundPipeTable.bytes",
+      "root": "FactoryUndergroundPipeTable",
+      "items": 4
+    },
+    {
+      "file": "FactoryVaporizerTable.bytes",
+      "root": "FactoryVaporizerTable",
+      "items": 1
+    },
+    {
+      "file": "FertilizeDataTable.bytes",
+      "root": "FertilizeDataTable",
+      "items": 6
+    },
+    {
+      "file": "FertilizeIncreaseTable.bytes",
+      "root": "FertilizeIncreaseTable",
+      "items": 4
+    },
+    {
+      "file": "FoodSubmitStageIdTable.bytes",
+      "root": "FoodSubmitStageIdTable",
+      "items": 16
+    },
+    {
+      "file": "ForesightCharGrowthTable.bytes",
+      "root": "ForesightCharGrowthTable",
+      "items": 2
+    },
+    {
+      "file": "ForesightCharWpnRecommendTable.bytes",
+      "root": "ForesightCharWpnRecommendTable",
+      "items": 37
+    },
+    {
+      "file": "ForesightGrowthConfigTable.bytes",
+      "root": "ForesightGrowthConfigTable",
+      "items": 11
+    },
+    {
+      "file": "ForesightGrowthStageTable.bytes",
+      "root": "ForesightGrowthStageTable",
+      "items": 4
+    },
+    {
+      "file": "ForesightWeaponGemwishlistTable.bytes",
+      "root": "ForesightWeaponGemwishlistTable",
+      "items": 1
+    },
+    {
+      "file": "ForesightWeaponTable.bytes",
+      "root": "ForesightWeaponTable",
+      "items": 4
+    },
+    {
+      "file": "FriendChatEmotionTable.bytes",
+      "root": "FriendChatEmotionTable",
+      "items": 182
+    },
+    {
+      "file": "FriendChatTabEmotionTable.bytes",
+      "root": "FriendChatTabEmotionTable",
+      "items": 11
+    },
+    {
+      "file": "FriendChatTabTextTable.bytes",
+      "root": "FriendChatTabTextTable",
+      "items": 5
+    },
+    {
+      "file": "FriendChatTextTable.bytes",
+      "root": "FriendChatTextTable",
+      "items": 48
+    },
+    {
+      "file": "FullBottleTable.bytes",
+      "root": "FullBottleTable",
+      "items": 67
+    },
+    {
+      "file": "FullGasJarTable.bytes",
+      "root": "FullGasJarTable",
+      "items": 12
+    },
+    {
+      "file": "GachaCharInfoTable.bytes",
+      "root": "GachaCharInfoTable",
+      "items": 35
+    },
+    {
+      "file": "GachaCharPoolContentTable.bytes",
+      "root": "GachaCharPoolContentTable",
+      "items": 21
+    },
+    {
+      "file": "GachaCharPoolTable.bytes",
+      "root": "GachaCharPoolTable",
+      "items": 21
+    },
+    {
+      "file": "GachaCharPoolTypeTable.bytes",
+      "root": "GachaCharPoolTypeTable",
+      "items": 5
+    },
+    {
+      "file": "GachaEntryRecommendRuleTable.bytes",
+      "root": "GachaEntryRecommendRuleTable",
+      "items": 1
+    },
+    {
+      "file": "GachaEntryRecommendTable.bytes",
+      "root": "GachaEntryRecommendTable",
+      "items": 1
+    },
+    {
+      "file": "GachaLtTicket2PoolTable.bytes",
+      "root": "GachaLtTicket2PoolTable",
+      "items": 20
+    },
+    {
+      "file": "GachaPoolCharPresetTable.bytes",
+      "root": "GachaPoolCharPresetTable",
+      "items": 34
+    },
+    {
+      "file": "GachaPoolWeaponPresetTable.bytes",
+      "root": "GachaPoolWeaponPresetTable",
+      "items": 81
+    },
+    {
+      "file": "GachaRefreshBaseTimeTable.bytes",
+      "root": "GachaRefreshBaseTimeTable",
+      "items": 1
+    },
+    {
+      "file": "GachaWeaponLtTicket2PoolTable.bytes",
+      "root": "GachaWeaponLtTicket2PoolTable",
+      "items": 1
+    },
+    {
+      "file": "GachaWeaponPoolContentTable.bytes",
+      "root": "GachaWeaponPoolContentTable",
+      "items": 25
+    },
+    {
+      "file": "GachaWeaponPoolTable.bytes",
+      "root": "GachaWeaponPoolTable",
+      "items": 25
+    },
+    {
+      "file": "GachaWeaponPoolTypeTable.bytes",
+      "root": "GachaWeaponPoolTypeTable",
+      "items": 2
+    },
+    {
+      "file": "GachaWeaponRefreshRuleTable.bytes",
+      "root": "GachaWeaponRefreshRuleTable",
+      "items": 1
+    },
+    {
+      "file": "GambleBattleCardPoolTable.bytes",
+      "root": "GambleBattleCardPoolTable",
+      "items": 2
+    },
+    {
+      "file": "GambleBattleCardTable.bytes",
+      "root": "GambleBattleCardTable",
+      "items": 33
+    },
+    {
+      "file": "GambleBattleConst.bytes",
+      "root": "GambleBattleConst",
+      "items": 17
+    },
+    {
+      "file": "GambleBattleEnemyBuffTable.bytes",
+      "root": "GambleBattleEnemyBuffTable",
+      "items": 15
+    },
+    {
+      "file": "GambleBattleHandTypePoolTable.bytes",
+      "root": "GambleBattleHandTypePoolTable",
+      "items": 1
+    },
+    {
+      "file": "GambleBattleHandTypeTable.bytes",
+      "root": "GambleBattleHandTypeTable",
+      "items": 8
+    },
+    {
+      "file": "GameMechanicCategorySpecialTeamTable.bytes",
+      "root": "GameMechanicCategorySpecialTeamTable",
+      "items": 2
+    },
+    {
+      "file": "GameMechanicCategoryTable.bytes",
+      "root": "GameMechanicCategoryTable",
+      "items": 37
+    },
+    {
+      "file": "GameMechanicCategoryVoiceTable.bytes",
+      "root": "GameMechanicCategoryVoiceTable",
+      "items": 1
+    },
+    {
+      "file": "GameMechanicConditionTable.bytes",
+      "root": "GameMechanicConditionTable",
+      "items": 395
+    },
+    {
+      "file": "GameMechanicGroupByConditionTable.bytes",
+      "root": "GameMechanicGroupByConditionTable",
+      "items": 3
+    },
+    {
+      "file": "GameMechanicGroupTable.bytes",
+      "root": "GameMechanicGroupTable",
+      "items": 40
+    },
+    {
+      "file": "GameMechanicTable.bytes",
+      "root": "GameMechanicTable",
+      "items": 805
+    },
+    {
+      "file": "GamepadImplicitSettingItemTable.bytes",
+      "root": "GamepadImplicitSettingItemTable",
+      "items": 6
+    },
+    {
+      "file": "GamepadSettingItemTable.bytes",
+      "root": "GamepadSettingItemTable",
+      "items": 7
+    },
+    {
+      "file": "GamepadSettingOptionTable.bytes",
+      "root": "GamepadSettingOptionTable",
+      "items": 0
+    },
+    {
+      "file": "GameplayAndEnvironmentalNpc.bytes",
+      "root": "GameplayAndEnvironmentalNpc",
+      "items": 48
+    },
+    {
+      "file": "GameplayGuideTable.bytes",
+      "root": "GameplayGuideTable",
+      "items": 2
+    },
+    {
+      "file": "GameSystemConfigTable.bytes",
+      "root": "GameSystemConfigTable",
+      "items": 18
+    },
+    {
+      "file": "GasTable.bytes",
+      "root": "GasTable",
+      "items": 12
+    },
+    {
+      "file": "GemConst.bytes",
+      "root": "GemConst",
+      "items": 3
+    },
+    {
+      "file": "GemCustomizationBox.bytes",
+      "root": "GemCustomizationBox",
+      "items": 12
+    },
+    {
+      "file": "GemDismantleTable.bytes",
+      "root": "GemDismantleTable",
+      "items": 4
+    },
+    {
+      "file": "GemEnhanceTable.bytes",
+      "root": "GemEnhanceTable",
+      "items": 3
+    },
+    {
+      "file": "GemItemDomainTable.bytes",
+      "root": "GemItemDomainTable",
+      "items": 66
+    },
+    {
+      "file": "GemItemId2TermPoolIdDataTable.bytes",
+      "root": "GemItemId2TermPoolIdDataTable",
+      "items": 7
+    },
+    {
+      "file": "GemPresetTable.bytes",
+      "root": "GemPresetTable",
+      "items": 190
+    },
+    {
+      "file": "GemRecastTable.bytes",
+      "root": "GemRecastTable",
+      "items": 0
+    },
+    {
+      "file": "GemTable.bytes",
+      "root": "GemTable",
+      "items": 31
+    },
+    {
+      "file": "GemTagIdTable.bytes",
+      "root": "GemTagIdTable",
+      "items": 31
+    },
+    {
+      "file": "GemTagKeyToWeaponTable.bytes",
+      "root": "GemTagKeyToWeaponTable",
+      "items": 70
+    },
+    {
+      "file": "GeneralAbilityTable.bytes",
+      "root": "GeneralAbilityTable",
+      "items": 12
+    },
+    {
+      "file": "GiftItemTable.bytes",
+      "root": "GiftItemTable",
+      "items": 22
+    },
+    {
+      "file": "GiftpackCashShopClientShowDataTable.bytes",
+      "root": "GiftpackCashShopClientShowDataTable",
+      "items": 7
+    },
+    {
+      "file": "GiftpackCashShopGoodsDataTable.bytes",
+      "root": "GiftpackCashShopGoodsDataTable",
+      "items": 54
+    },
+    {
+      "file": "GiftpackCashShopIdTable.bytes",
+      "root": "GiftpackCashShopIdTable",
+      "items": 7
+    },
+    {
+      "file": "GiftPreferTagConfigTable.bytes",
+      "root": "GiftPreferTagConfigTable",
+      "items": 10
+    },
+    {
+      "file": "GlobalConst.bytes",
+      "root": "GlobalConst",
+      "items": 91
+    },
+    {
+      "file": "GlobalEffectTable.bytes",
+      "root": "GlobalEffectTable",
+      "items": 34
+    },
+    {
+      "file": "GlobalVarTable.bytes",
+      "root": "GlobalVarTable",
+      "items": 243
+    },
+    {
+      "file": "GooglePlatformAchieveTable.bytes",
+      "root": "GooglePlatformAchieveTable",
+      "items": 15
+    },
+    {
+      "file": "HighDifficultyBossGameIdToBossGroupIdTable.bytes",
+      "root": "HighDifficultyBossGameIdToBossGroupIdTable",
+      "items": 16
+    },
+    {
+      "file": "HighDifficultyBossGameTable.bytes",
+      "root": "HighDifficultyBossGameTable",
+      "items": 2
+    },
+    {
+      "file": "HighDifficultyBossGroupTable.bytes",
+      "root": "HighDifficultyBossGroupTable",
+      "items": 2
+    },
+    {
+      "file": "HighDifficultyGameIdToSeriesIdTable.bytes",
+      "root": "HighDifficultyGameIdToSeriesIdTable",
+      "items": 66
+    },
+    {
+      "file": "HighDifficultyGameTable.bytes",
+      "root": "HighDifficultyGameTable",
+      "items": 8
+    },
+    {
+      "file": "HighDifficultySeriesTable.bytes",
+      "root": "HighDifficultySeriesTable",
+      "items": 10
+    },
+    {
+      "file": "HyperlinkTextTable.bytes",
+      "root": "HyperlinkTextTable",
+      "items": 109
+    },
+    {
+      "file": "I18nHotFix.bytes",
+      "root": "I18nHotFix",
+      "items": 0
+    },
+    {
+      "file": "I18nTextServerTimeIdTable.bytes",
+      "root": "I18nTextServerTimeIdTable",
+      "items": 78
+    },
+    {
+      "file": "I18nTextTable_BR.bytes",
+      "root": "I18nTextTable_BR",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_CN.bytes",
+      "root": "I18nTextTable_CN",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_DE.bytes",
+      "root": "I18nTextTable_DE",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_EN.bytes",
+      "root": "I18nTextTable_EN",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_FR.bytes",
+      "root": "I18nTextTable_FR",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_ID.bytes",
+      "root": "I18nTextTable_ID",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_IT.bytes",
+      "root": "I18nTextTable_IT",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_JP.bytes",
+      "root": "I18nTextTable_JP",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_KR.bytes",
+      "root": "I18nTextTable_KR",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_MX.bytes",
+      "root": "I18nTextTable_MX",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_RU.bytes",
+      "root": "I18nTextTable_RU",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_TC.bytes",
+      "root": "I18nTextTable_TC",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_TH.bytes",
+      "root": "I18nTextTable_TH",
+      "items": 175554
+    },
+    {
+      "file": "I18nTextTable_VN.bytes",
+      "root": "I18nTextTable_VN",
+      "items": 175554
+    },
+    {
+      "file": "IdentifyGroupId2ActivitySnapshotStageTable.bytes",
+      "root": "IdentifyGroupId2ActivitySnapshotStageTable",
+      "items": 24
+    },
+    {
+      "file": "ImportantItemShowTable.bytes",
+      "root": "ImportantItemShowTable",
+      "items": 1
+    },
+    {
+      "file": "ImportantRewardItemTable.bytes",
+      "root": "ImportantRewardItemTable",
+      "items": 21
+    },
+    {
+      "file": "InnAffixTable.bytes",
+      "root": "InnAffixTable",
+      "items": 16
+    },
+    {
+      "file": "InnCharSkillTable.bytes",
+      "root": "InnCharSkillTable",
+      "items": 37
+    },
+    {
+      "file": "InnCharTable.bytes",
+      "root": "InnCharTable",
+      "items": 34
+    },
+    {
+      "file": "InnDescribeTable.bytes",
+      "root": "InnDescribeTable",
+      "items": 253
+    },
+    {
+      "file": "InnDishCategoryTable.bytes",
+      "root": "InnDishCategoryTable",
+      "items": 5
+    },
+    {
+      "file": "InnDishTable.bytes",
+      "root": "InnDishTable",
+      "items": 44
+    },
+    {
+      "file": "InnDrinkTable.bytes",
+      "root": "InnDrinkTable",
+      "items": 11
+    },
+    {
+      "file": "InnExpansionFuncTable.bytes",
+      "root": "InnExpansionFuncTable",
+      "items": 5
+    },
+    {
+      "file": "InnExpansionTable.bytes",
+      "root": "InnExpansionTable",
+      "items": 7
+    },
+    {
+      "file": "InnGoodsRandomTable.bytes",
+      "root": "InnGoodsRandomTable",
+      "items": 147
+    },
+    {
+      "file": "InnGuestTable.bytes",
+      "root": "InnGuestTable",
+      "items": 45
+    },
+    {
+      "file": "InnLevelTable.bytes",
+      "root": "InnLevelTable",
+      "items": 4
+    },
+    {
+      "file": "InnManagementConst.bytes",
+      "root": "InnManagementConst",
+      "items": 80
+    },
+    {
+      "file": "InnMilestoneLevelTable.bytes",
+      "root": "InnMilestoneLevelTable",
+      "items": 6
+    },
+    {
+      "file": "InnMilestoneTable.bytes",
+      "root": "InnMilestoneTable",
+      "items": 45
+    },
+    {
+      "file": "InnRadioTable.bytes",
+      "root": "InnRadioTable",
+      "items": 9
+    },
+    {
+      "file": "InnRanchAnimalTable.bytes",
+      "root": "InnRanchAnimalTable",
+      "items": 4
+    },
+    {
+      "file": "InnRanchFeedTable.bytes",
+      "root": "InnRanchFeedTable",
+      "items": 2
+    },
+    {
+      "file": "InnRanchStableGroupTable.bytes",
+      "root": "InnRanchStableGroupTable",
+      "items": 2
+    },
+    {
+      "file": "InnRanchStableId2GroupId.bytes",
+      "root": "InnRanchStableId2GroupId",
+      "items": 8
+    },
+    {
+      "file": "InnRanchStateTable.bytes",
+      "root": "InnRanchStateTable",
+      "items": 2
+    },
+    {
+      "file": "InnRandomRuleTable.bytes",
+      "root": "InnRandomRuleTable",
+      "items": 4
+    },
+    {
+      "file": "InnRequirementTable.bytes",
+      "root": "InnRequirementTable",
+      "items": 176
+    },
+    {
+      "file": "InnSkillTable.bytes",
+      "root": "InnSkillTable",
+      "items": 15
+    },
+    {
+      "file": "InnStarsRewardTable.bytes",
+      "root": "InnStarsRewardTable",
+      "items": 1
+    },
+    {
+      "file": "InnTopicTable.bytes",
+      "root": "InnTopicTable",
+      "items": 15
+    },
+    {
+      "file": "InstructionBook.bytes",
+      "root": "InstructionBook",
+      "items": 143
+    },
+    {
+      "file": "InteractiveAttributeDataTable.bytes",
+      "root": "InteractiveAttributeDataTable",
+      "items": 55
+    },
+    {
+      "file": "InteractiveFacWrapperTable.bytes",
+      "root": "InteractiveFacWrapperTable",
+      "items": 62
+    },
+    {
+      "file": "InteractiveMarkDataTable.bytes",
+      "root": "InteractiveMarkDataTable",
+      "items": 10
+    },
+    {
+      "file": "InteractiveMissionDataTable.bytes",
+      "root": "InteractiveMissionDataTable",
+      "items": 7
+    },
+    {
+      "file": "IntroTable.bytes",
+      "root": "IntroTable",
+      "items": 22
+    },
+    {
+      "file": "ItemGatherTextTable.bytes",
+      "root": "ItemGatherTextTable",
+      "items": 53
+    },
+    {
+      "file": "ItemIconCompositeTable.bytes",
+      "root": "ItemIconCompositeTable",
+      "items": 64
+    },
+    {
+      "file": "ItemListByShowingTypeTable.bytes",
+      "root": "ItemListByShowingTypeTable",
+      "items": 12
+    },
+    {
+      "file": "ItemListByTypeTable.bytes",
+      "root": "ItemListByTypeTable",
+      "items": 94
+    },
+    {
+      "file": "ItemPortableDeviceTable.bytes",
+      "root": "ItemPortableDeviceTable",
+      "items": 21
+    },
+    {
+      "file": "ItemPortableDeviceTypeTable.bytes",
+      "root": "ItemPortableDeviceTypeTable",
+      "items": 10
+    },
+    {
+      "file": "ItemShowingTypeTable.bytes",
+      "root": "ItemShowingTypeTable",
+      "items": 11
+    },
+    {
+      "file": "ItemStorage.bytes",
+      "root": "ItemStorage",
+      "items": 4
+    },
+    {
+      "file": "ItemTable.bytes",
+      "root": "ItemTable",
+      "items": 3325
+    },
+    {
+      "file": "ItemTypeTable.bytes",
+      "root": "ItemTypeTable",
+      "items": 106
+    },
+    {
+      "file": "JsonConst.bytes",
+      "root": "JsonConst",
+      "items": 23
+    },
+    {
+      "file": "KiteStationConst.bytes",
+      "root": "KiteStationConst",
+      "items": 1
+    },
+    {
+      "file": "KiteStationEntrustTasksTable.bytes",
+      "root": "KiteStationEntrustTasksTable",
+      "items": 2
+    },
+    {
+      "file": "KiteStationLevelTable.bytes",
+      "root": "KiteStationLevelTable",
+      "items": 2
+    },
+    {
+      "file": "KiteStationRewardTable.bytes",
+      "root": "KiteStationRewardTable",
+      "items": 2
+    },
+    {
+      "file": "LandLoardConst.bytes",
+      "root": "LandLoardConst",
+      "items": 15
+    },
+    {
+      "file": "LevelDescTable.bytes",
+      "root": "LevelDescTable",
+      "items": 209
+    },
+    {
+      "file": "LevelGradeTable.bytes",
+      "root": "LevelGradeTable",
+      "items": 30
+    },
+    {
+      "file": "LevelId2RecycleBinsTable.bytes",
+      "root": "LevelId2RecycleBinsTable",
+      "items": 9
+    },
+    {
+      "file": "LevelLoadingTable.bytes",
+      "root": "LevelLoadingTable",
+      "items": 261
+    },
+    {
+      "file": "LimitedFormulaCraftIdReverseTable.bytes",
+      "root": "LimitedFormulaCraftIdReverseTable",
+      "items": 21
+    },
+    {
+      "file": "LimitedFormulaItemIdReverseTable.bytes",
+      "root": "LimitedFormulaItemIdReverseTable",
+      "items": 19
+    },
+    {
+      "file": "LiquidTable.bytes",
+      "root": "LiquidTable",
+      "items": 11
+    },
+    {
+      "file": "LoadingConst.bytes",
+      "root": "LoadingConst",
+      "items": 1
+    },
+    {
+      "file": "LoadingTipsTable.bytes",
+      "root": "LoadingTipsTable",
+      "items": 206
+    },
+    {
+      "file": "LoadingTypeTagTable.bytes",
+      "root": "LoadingTypeTagTable",
+      "items": 8
+    },
+    {
+      "file": "LTItemTable.bytes",
+      "root": "LTItemTable",
+      "items": 39
+    },
+    {
+      "file": "LTItemTyp2ItemTypeTable.bytes",
+      "root": "LTItemTyp2ItemTypeTable",
+      "items": 6
+    },
+    {
+      "file": "LTItemTypeTable.bytes",
+      "root": "LTItemTypeTable",
+      "items": 6
+    },
+    {
+      "file": "MachineBlueprint2MachineItemTable.bytes",
+      "root": "MachineBlueprint2MachineItemTable",
+      "items": 71
+    },
+    {
+      "file": "MachineId2MachineTechIdTable.bytes",
+      "root": "MachineId2MachineTechIdTable",
+      "items": 102
+    },
+    {
+      "file": "MailSenderTable.bytes",
+      "root": "MailSenderTable",
+      "items": 57
+    },
+    {
+      "file": "MailTemplateTable.bytes",
+      "root": "MailTemplateTable",
+      "items": 58
+    },
+    {
+      "file": "MapIdTable.bytes",
+      "root": "MapIdTable",
+      "items": 3
+    },
+    {
+      "file": "MapMarkCategoryTable.bytes",
+      "root": "MapMarkCategoryTable",
+      "items": 5
+    },
+    {
+      "file": "MapMarkPreferredJumpListTable.bytes",
+      "root": "MapMarkPreferredJumpListTable",
+      "items": 6
+    },
+    {
+      "file": "MapMarkTempTable.bytes",
+      "root": "MapMarkTempTable",
+      "items": 321
+    },
+    {
+      "file": "MapMarkTypeTable.bytes",
+      "root": "MapMarkTypeTable",
+      "items": 31
+    },
+    {
+      "file": "MapMarkTypeTempTable.bytes",
+      "root": "MapMarkTypeTempTable",
+      "items": 69
+    },
+    {
+      "file": "MapRemindTable.bytes",
+      "root": "MapRemindTable",
+      "items": 16
+    },
+    {
+      "file": "MiasmaDeathTips.bytes",
+      "root": "MiasmaDeathTips",
+      "items": 3
+    },
+    {
+      "file": "MissionChapterSelectTable.bytes",
+      "root": "MissionChapterSelectTable",
+      "items": 3
+    },
+    {
+      "file": "MissionExtraInfoTable.bytes",
+      "root": "MissionExtraInfoTable",
+      "items": 51
+    },
+    {
+      "file": "MissionSelectChapterTable.bytes",
+      "root": "MissionSelectChapterTable",
+      "items": 3
+    },
+    {
+      "file": "MissionTypeInfoTable.bytes",
+      "root": "MissionTypeInfoTable",
+      "items": 12
+    },
+    {
+      "file": "MoneyConfigTable.bytes",
+      "root": "MoneyConfigTable",
+      "items": 5
+    },
+    {
+      "file": "MoneyConsumeTable.bytes",
+      "root": "MoneyConsumeTable",
+      "items": 13
+    },
+    {
+      "file": "MoneyExchangeTable.bytes",
+      "root": "MoneyExchangeTable",
+      "items": 2
+    },
+    {
+      "file": "MoneyGainTable.bytes",
+      "root": "MoneyGainTable",
+      "items": 15
+    },
+    {
+      "file": "MoneyRecordTable.bytes",
+      "root": "MoneyRecordTable",
+      "items": 2
+    },
+    {
+      "file": "MultiplayerEmojiInfoTable.bytes",
+      "root": "MultiplayerEmojiInfoTable",
+      "items": 18
+    },
+    {
+      "file": "MultiplayerEmojiTabTable.bytes",
+      "root": "MultiplayerEmojiTabTable",
+      "items": 1
+    },
+    {
+      "file": "MultiplayerGameCenterTable.bytes",
+      "root": "MultiplayerGameCenterTable",
+      "items": 0
+    },
+    {
+      "file": "MultiplayerGameConst.bytes",
+      "root": "MultiplayerGameConst",
+      "items": 3
+    },
+    {
+      "file": "MultiplayerNpcPoolInfoTable.bytes",
+      "root": "MultiplayerNpcPoolInfoTable",
+      "items": 35
+    },
+    {
+      "file": "NarrativeNoteEntryTable.bytes",
+      "root": "NarrativeNoteEntryTable",
+      "items": 40
+    },
+    {
+      "file": "NoObtainWayCondTable.bytes",
+      "root": "NoObtainWayCondTable",
+      "items": 142
+    },
+    {
+      "file": "NotifyPushConst.bytes",
+      "root": "NotifyPushConst",
+      "items": 2
+    },
+    {
+      "file": "NpcGroupTable.bytes",
+      "root": "NpcGroupTable",
+      "items": 940
+    },
+    {
+      "file": "NpcInfoTable.bytes",
+      "root": "NpcInfoTable",
+      "items": 1905
+    },
+    {
+      "file": "NpcPrefabCorrespondingCharReverseTable.bytes",
+      "root": "NpcPrefabCorrespondingCharReverseTable",
+      "items": 36
+    },
+    {
+      "file": "NpcPrefabCorrespondingCharTable.bytes",
+      "root": "NpcPrefabCorrespondingCharTable",
+      "items": 36
+    },
+    {
+      "file": "NpcTable.bytes",
+      "root": "NpcTable",
+      "items": 359
+    },
+    {
+      "file": "NpcTemplateGroupTable.bytes",
+      "root": "NpcTemplateGroupTable",
+      "items": 1033
+    },
+    {
+      "file": "NumIdStrTable.bytes",
+      "root": "NumIdStrTable",
+      "items": 74
+    },
+    {
+      "file": "ObtainWayShowCondTable.bytes",
+      "root": "ObtainWayShowCondTable",
+      "items": 104
+    },
+    {
+      "file": "OriginiumStaminaCost.bytes",
+      "root": "OriginiumStaminaCost",
+      "items": 10
+    },
+    {
+      "file": "OverseaShareTable.bytes",
+      "root": "OverseaShareTable",
+      "items": 14
+    },
+    {
+      "file": "ParkourConst.bytes",
+      "root": "ParkourConst",
+      "items": 2
+    },
+    {
+      "file": "ParkourGameplayTable.bytes",
+      "root": "ParkourGameplayTable",
+      "items": 4
+    },
+    {
+      "file": "ParkourUiTable.bytes",
+      "root": "ParkourUiTable",
+      "items": 4
+    },
+    {
+      "file": "PictureGenderTable.bytes",
+      "root": "PictureGenderTable",
+      "items": 6
+    },
+    {
+      "file": "PictureItemTable.bytes",
+      "root": "PictureItemTable",
+      "items": 112
+    },
+    {
+      "file": "PictureTable.bytes",
+      "root": "PictureTable",
+      "items": 112
+    },
+    {
+      "file": "PictureTypeTable.bytes",
+      "root": "PictureTypeTable",
+      "items": 1
+    },
+    {
+      "file": "PlantingDataTable.bytes",
+      "root": "PlantingDataTable",
+      "items": 28
+    },
+    {
+      "file": "PlantingStepConstTable.bytes",
+      "root": "PlantingStepConstTable",
+      "items": 4
+    },
+    {
+      "file": "PotentialTalentEffectTable.bytes",
+      "root": "PotentialTalentEffectTable",
+      "items": 325
+    },
+    {
+      "file": "PrtsAllItem.bytes",
+      "root": "PrtsAllItem",
+      "items": 576
+    },
+    {
+      "file": "PrtsCategory.bytes",
+      "root": "PrtsCategory",
+      "items": 6
+    },
+    {
+      "file": "PrtsDocument.bytes",
+      "root": "PrtsDocument",
+      "items": 82
+    },
+    {
+      "file": "PrtsFirstLv.bytes",
+      "root": "PrtsFirstLv",
+      "items": 526
+    },
+    {
+      "file": "PrtsInvestigate.bytes",
+      "root": "PrtsInvestigate",
+      "items": 20
+    },
+    {
+      "file": "PrtsInvestigateCategory.bytes",
+      "root": "PrtsInvestigateCategory",
+      "items": 20
+    },
+    {
+      "file": "PrtsMultimedia.bytes",
+      "root": "PrtsMultimedia",
+      "items": 27
+    },
+    {
+      "file": "PrtsNote.bytes",
+      "root": "PrtsNote",
+      "items": 49
+    },
+    {
+      "file": "PrtsPage.bytes",
+      "root": "PrtsPage",
+      "items": 3
+    },
+    {
+      "file": "PrtsReading.bytes",
+      "root": "PrtsReading",
+      "items": 21
+    },
+    {
+      "file": "PrtsRecord.bytes",
+      "root": "PrtsRecord",
+      "items": 467
+    },
+    {
+      "file": "PsActivityTable.bytes",
+      "root": "PsActivityTable",
+      "items": 3
+    },
+    {
+      "file": "PsActivityTaskTable.bytes",
+      "root": "PsActivityTaskTable",
+      "items": 13
+    },
+    {
+      "file": "PsTrophyTable.bytes",
+      "root": "PsTrophyTable",
+      "items": 48
+    },
+    {
+      "file": "QualitySubSettingOptionTable.bytes",
+      "root": "QualitySubSettingOptionTable",
+      "items": 58
+    },
+    {
+      "file": "QualitySubSettingTable.bytes",
+      "root": "QualitySubSettingTable",
+      "items": 29
+    },
+    {
+      "file": "RadioTable.bytes",
+      "root": "RadioTable",
+      "items": 3596
+    },
+    {
+      "file": "RanchConst.bytes",
+      "root": "RanchConst",
+      "items": 4
+    },
+    {
+      "file": "RarityColorTable.bytes",
+      "root": "RarityColorTable",
+      "items": 6
+    },
+    {
+      "file": "ReadingPopUpIconTable.bytes",
+      "root": "ReadingPopUpIconTable",
+      "items": 3
+    },
+    {
+      "file": "ReadingPopUpTable.bytes",
+      "root": "ReadingPopUpTable",
+      "items": 846
+    },
+    {
+      "file": "RechargeTable.bytes",
+      "root": "RechargeTable",
+      "items": 6
+    },
+    {
+      "file": "RecommendTraining.bytes",
+      "root": "RecommendTraining",
+      "items": 100
+    },
+    {
+      "file": "RecoverApItemTable.bytes",
+      "root": "RecoverApItemTable",
+      "items": 27
+    },
+    {
+      "file": "RecycleBinTable.bytes",
+      "root": "RecycleBinTable",
+      "items": 16
+    },
+    {
+      "file": "RemoteCommonTable.bytes",
+      "root": "RemoteCommonTable",
+      "items": 38
+    },
+    {
+      "file": "ReportTable.bytes",
+      "root": "ReportTable",
+      "items": 4
+    },
+    {
+      "file": "ResponsiveDialog.bytes",
+      "root": "ResponsiveDialog",
+      "items": 6
+    },
+    {
+      "file": "ResponsiveTriggers.bytes",
+      "root": "ResponsiveTriggers",
+      "items": 3
+    },
+    {
+      "file": "RewardDropTable.bytes",
+      "root": "RewardDropTable",
+      "items": 1608
+    },
+    {
+      "file": "RewardSoilTable.bytes",
+      "root": "RewardSoilTable",
+      "items": 32
+    },
+    {
+      "file": "RewardTable.bytes",
+      "root": "RewardTable",
+      "items": 8646
+    },
+    {
+      "file": "RichContentTable.bytes",
+      "root": "RichContentTable",
+      "items": 850
+    },
+    {
+      "file": "RichTextStyleTable.bytes",
+      "root": "RichTextStyleTable",
+      "items": 98
+    },
+    {
+      "file": "SceneAreaTable.bytes",
+      "root": "SceneAreaTable",
+      "items": 79
+    },
+    {
+      "file": "SceneCollectableItemTable.bytes",
+      "root": "SceneCollectableItemTable",
+      "items": 19
+    },
+    {
+      "file": "SceneConst.bytes",
+      "root": "SceneConst",
+      "items": 1
+    },
+    {
+      "file": "SeasonTowerConst.bytes",
+      "root": "SeasonTowerConst",
+      "items": 2
+    },
+    {
+      "file": "SeasonTowerDungeonTable.bytes",
+      "root": "SeasonTowerDungeonTable",
+      "items": 78
+    },
+    {
+      "file": "SeasonTowerGameGroupTable.bytes",
+      "root": "SeasonTowerGameGroupTable",
+      "items": 26
+    },
+    {
+      "file": "SeasonTowerRankTable.bytes",
+      "root": "SeasonTowerRankTable",
+      "items": 7
+    },
+    {
+      "file": "SeasonTowerTable.bytes",
+      "root": "SeasonTowerTable",
+      "items": 8
+    },
+    {
+      "file": "SettingIdTable.bytes",
+      "root": "SettingIdTable",
+      "items": 106
+    },
+    {
+      "file": "SettingIdToNum.bytes",
+      "root": "SettingIdToNum",
+      "items": 58
+    },
+    {
+      "file": "SettingIdToStr.bytes",
+      "root": "SettingIdToStr",
+      "items": 58
+    },
+    {
+      "file": "SettingTabTable.bytes",
+      "root": "SettingTabTable",
+      "items": 8
+    },
+    {
+      "file": "SettlementBasicDataTable.bytes",
+      "root": "SettlementBasicDataTable",
+      "items": 6
+    },
+    {
+      "file": "SettlementConst.bytes",
+      "root": "SettlementConst",
+      "items": 7
+    },
+    {
+      "file": "SettlementLevelPOIMapTable.bytes",
+      "root": "SettlementLevelPOIMapTable",
+      "items": 6
+    },
+    {
+      "file": "SettlementTagTable.bytes",
+      "root": "SettlementTagTable",
+      "items": 18
+    },
+    {
+      "file": "ShareChannelTable.bytes",
+      "root": "ShareChannelTable",
+      "items": 21
+    },
+    {
+      "file": "ShareTable.bytes",
+      "root": "ShareTable",
+      "items": 3
+    },
+    {
+      "file": "ShopChannelDevelopmentTable.bytes",
+      "root": "ShopChannelDevelopmentTable",
+      "items": 6
+    },
+    {
+      "file": "ShopChannelLevelPOIMapTable.bytes",
+      "root": "ShopChannelLevelPOIMapTable",
+      "items": 6
+    },
+    {
+      "file": "ShopDomainConst.bytes",
+      "root": "ShopDomainConst",
+      "items": 7
+    },
+    {
+      "file": "ShopGoodsTable.bytes",
+      "root": "ShopGoodsTable",
+      "items": 1120
+    },
+    {
+      "file": "ShopGoodsTagCommonTable.bytes",
+      "root": "ShopGoodsTagCommonTable",
+      "items": 7
+    },
+    {
+      "file": "ShopGoodsTagTable.bytes",
+      "root": "ShopGoodsTagTable",
+      "items": 6
+    },
+    {
+      "file": "ShopGroupDomainTable.bytes",
+      "root": "ShopGroupDomainTable",
+      "items": 2
+    },
+    {
+      "file": "ShopGroupTable.bytes",
+      "root": "ShopGroupTable",
+      "items": 24
+    },
+    {
+      "file": "ShopManualRefreshTable.bytes",
+      "root": "ShopManualRefreshTable",
+      "items": 2
+    },
+    {
+      "file": "ShopMonthlyPassRewardTable.bytes",
+      "root": "ShopMonthlyPassRewardTable",
+      "items": 1
+    },
+    {
+      "file": "ShopTable.bytes",
+      "root": "ShopTable",
+      "items": 36
+    },
+    {
+      "file": "ShopWeaponConst.bytes",
+      "root": "ShopWeaponConst",
+      "items": 1
+    },
+    {
+      "file": "SimulationTrainingCardPoolTable.bytes",
+      "root": "SimulationTrainingCardPoolTable",
+      "items": 7
+    },
+    {
+      "file": "SimulationTrainingCardTable.bytes",
+      "root": "SimulationTrainingCardTable",
+      "items": 28
+    },
+    {
+      "file": "SimulationTrainingConst.bytes",
+      "root": "SimulationTrainingConst",
+      "items": 20
+    },
+    {
+      "file": "SimulationTrainingLevelTable.bytes",
+      "root": "SimulationTrainingLevelTable",
+      "items": 4
+    },
+    {
+      "file": "SkillConditionTable.bytes",
+      "root": "SkillConditionTable",
+      "items": 2
+    },
+    {
+      "file": "SkillPatchTable.bytes",
+      "root": "SkillPatchTable",
+      "items": 572
+    },
+    {
+      "file": "SkipChapterFactoryBuildingTable.bytes",
+      "root": "SkipChapterFactoryBuildingTable",
+      "items": 15
+    },
+    {
+      "file": "SkipChapterFactoryTable.bytes",
+      "root": "SkipChapterFactoryTable",
+      "items": 1
+    },
+    {
+      "file": "SkipChapterTable.bytes",
+      "root": "SkipChapterTable",
+      "items": 1
+    },
+    {
+      "file": "SKLandShareTable.bytes",
+      "root": "SKLandShareTable",
+      "items": 22
+    },
+    {
+      "file": "SnapshotActionTable.bytes",
+      "root": "SnapshotActionTable",
+      "items": 31
+    },
+    {
+      "file": "SnapshotConst.bytes",
+      "root": "SnapshotConst",
+      "items": 7
+    },
+    {
+      "file": "SnapshotFilterTable.bytes",
+      "root": "SnapshotFilterTable",
+      "items": 16
+    },
+    {
+      "file": "SnapshotIdentifyActionTable.bytes",
+      "root": "SnapshotIdentifyActionTable",
+      "items": 14
+    },
+    {
+      "file": "SnapshotIdentifyBaseTable.bytes",
+      "root": "SnapshotIdentifyBaseTable",
+      "items": 172
+    },
+    {
+      "file": "SnapshotIdentifyEmptyObbTable.bytes",
+      "root": "SnapshotIdentifyEmptyObbTable",
+      "items": 23
+    },
+    {
+      "file": "SnapshotIdentifyEmptySphereTable.bytes",
+      "root": "SnapshotIdentifyEmptySphereTable",
+      "items": 60
+    },
+    {
+      "file": "SnapshotIdentifyFacTable.bytes",
+      "root": "SnapshotIdentifyFacTable",
+      "items": 2
+    },
+    {
+      "file": "SnapshotIdentifyFormationTable.bytes",
+      "root": "SnapshotIdentifyFormationTable",
+      "items": 5
+    },
+    {
+      "file": "SnapshotIdentifyGroupTable.bytes",
+      "root": "SnapshotIdentifyGroupTable",
+      "items": 99
+    },
+    {
+      "file": "SnapshotIdentifyInteractiveTable.bytes",
+      "root": "SnapshotIdentifyInteractiveTable",
+      "items": 4
+    },
+    {
+      "file": "SnapshotIdentifyMonsterTable.bytes",
+      "root": "SnapshotIdentifyMonsterTable",
+      "items": 11
+    },
+    {
+      "file": "SnapshotIdentifyNpcTable.bytes",
+      "root": "SnapshotIdentifyNpcTable",
+      "items": 29
+    },
+    {
+      "file": "SnapshotIdentifyTeamTable.bytes",
+      "root": "SnapshotIdentifyTeamTable",
+      "items": 24
+    },
+    {
+      "file": "SnapshotIdPrefixTable.bytes",
+      "root": "SnapshotIdPrefixTable",
+      "items": 9
+    },
+    {
+      "file": "SnapshotRewardTaskConditionTable.bytes",
+      "root": "SnapshotRewardTaskConditionTable",
+      "items": 5
+    },
+    {
+      "file": "SnapshotRewardTaskTable.bytes",
+      "root": "SnapshotRewardTaskTable",
+      "items": 1
+    },
+    {
+      "file": "SnapshotStickerTable.bytes",
+      "root": "SnapshotStickerTable",
+      "items": 41
+    },
+    {
+      "file": "SNSChatTable.bytes",
+      "root": "SNSChatTable",
+      "items": 158
+    },
+    {
+      "file": "SNSConst.bytes",
+      "root": "SNSConst",
+      "items": 4
+    },
+    {
+      "file": "SNSDialogOptionTable.bytes",
+      "root": "SNSDialogOptionTable",
+      "items": 1692
+    },
+    {
+      "file": "SNSDialogTable.bytes",
+      "root": "SNSDialogTable",
+      "items": 396
+    },
+    {
+      "file": "SNSDialogTopicTable.bytes",
+      "root": "SNSDialogTopicTable",
+      "items": 137
+    },
+    {
+      "file": "SNSDialogValidMapTable.bytes",
+      "root": "SNSDialogValidMapTable",
+      "items": 2
+    },
+    {
+      "file": "SocialBuildingSignTable.bytes",
+      "root": "SocialBuildingSignTable",
+      "items": 25
+    },
+    {
+      "file": "SocialBuildingSignTabTable.bytes",
+      "root": "SocialBuildingSignTabTable",
+      "items": 4
+    },
+    {
+      "file": "SoilMgrFeatureTable.bytes",
+      "root": "SoilMgrFeatureTable",
+      "items": 4
+    },
+    {
+      "file": "SoilMgrTable.bytes",
+      "root": "SoilMgrTable",
+      "items": 2
+    },
+    {
+      "file": "SpaceshipAlbumMusicTable.bytes",
+      "root": "SpaceshipAlbumMusicTable",
+      "items": 2
+    },
+    {
+      "file": "SpaceshipAlbumTable.bytes",
+      "root": "SpaceshipAlbumTable",
+      "items": 2
+    },
+    {
+      "file": "SpaceshipAreaUnlockNeedCenterLvTable.bytes",
+      "root": "SpaceshipAreaUnlockNeedCenterLvTable",
+      "items": 2
+    },
+    {
+      "file": "SpaceshipBacklogConfigDataTable.bytes",
+      "root": "SpaceshipBacklogConfigDataTable",
+      "items": 2
+    },
+    {
+      "file": "SpaceshipBuildTypeTable.bytes",
+      "root": "SpaceshipBuildTypeTable",
+      "items": 5
+    },
+    {
+      "file": "SpaceShipCharBehaviourTable.bytes",
+      "root": "SpaceShipCharBehaviourTable",
+      "items": 34
+    },
+    {
+      "file": "SpaceshipCharGiftGainRatio.bytes",
+      "root": "SpaceshipCharGiftGainRatio",
+      "items": 3
+    },
+    {
+      "file": "SpaceshipCharRelationLevelTable.bytes",
+      "root": "SpaceshipCharRelationLevelTable",
+      "items": 3
+    },
+    {
+      "file": "SpaceshipCharRelationNeedMap.bytes",
+      "root": "SpaceshipCharRelationNeedMap",
+      "items": 3
+    },
+    {
+      "file": "SpaceshipCharSkillTable.bytes",
+      "root": "SpaceshipCharSkillTable",
+      "items": 34
+    },
+    {
+      "file": "SpaceshipClueDataIndex2IdTable.bytes",
+      "root": "SpaceshipClueDataIndex2IdTable",
+      "items": 7
+    },
+    {
+      "file": "SpaceshipClueDataTable.bytes",
+      "root": "SpaceshipClueDataTable",
+      "items": 7
+    },
+    {
+      "file": "SpaceshipClueGoodsPriceConvertDataTable.bytes",
+      "root": "SpaceshipClueGoodsPriceConvertDataTable",
+      "items": 4
+    },
+    {
+      "file": "SpaceshipCommandCenterLvTable.bytes",
+      "root": "SpaceshipCommandCenterLvTable",
+      "items": 0
+    },
+    {
+      "file": "SpaceshipConst.bytes",
+      "root": "SpaceshipConst",
+      "items": 72
+    },
+    {
+      "file": "SpaceshipControlCenterLvTable.bytes",
+      "root": "SpaceshipControlCenterLvTable",
+      "items": 5
+    },
+    {
+      "file": "SpaceshipCreditTable.bytes",
+      "root": "SpaceshipCreditTable",
+      "items": 4
+    },
+    {
+      "file": "SpaceshipDomainMoneyExchangeRateDataTable.bytes",
+      "root": "SpaceshipDomainMoneyExchangeRateDataTable",
+      "items": 2
+    },
+    {
+      "file": "SpaceshipEmptyRoomTable.bytes",
+      "root": "SpaceshipEmptyRoomTable",
+      "items": 6
+    },
+    {
+      "file": "SpaceShipFriendNpc2Char.bytes",
+      "root": "SpaceShipFriendNpc2Char",
+      "items": 34
+    },
+    {
+      "file": "SpaceshipGrowCabinBoxIdToUnlockLevelTable.bytes",
+      "root": "SpaceshipGrowCabinBoxIdToUnlockLevelTable",
+      "items": 9
+    },
+    {
+      "file": "SpaceshipGrowCabinFormulaShowingTypeTable.bytes",
+      "root": "SpaceshipGrowCabinFormulaShowingTypeTable",
+      "items": 4
+    },
+    {
+      "file": "SpaceshipGrowCabinFormulaTable.bytes",
+      "root": "SpaceshipGrowCabinFormulaTable",
+      "items": 18
+    },
+    {
+      "file": "SpaceshipGrowCabinLvTable.bytes",
+      "root": "SpaceshipGrowCabinLvTable",
+      "items": 3
+    },
+    {
+      "file": "SpaceshipGrowCabinMaterial2OutComeTable.bytes",
+      "root": "SpaceshipGrowCabinMaterial2OutComeTable",
+      "items": 18
+    },
+    {
+      "file": "SpaceshipGrowCabinOutCome2MaterialTable.bytes",
+      "root": "SpaceshipGrowCabinOutCome2MaterialTable",
+      "items": 18
+    },
+    {
+      "file": "SpaceshipGrowCabinSeedFormulaTable.bytes",
+      "root": "SpaceshipGrowCabinSeedFormulaTable",
+      "items": 18
+    },
+    {
+      "file": "SpaceshipGuestRoomClueLvTable.bytes",
+      "root": "SpaceshipGuestRoomClueLvTable",
+      "items": 3
+    },
+    {
+      "file": "SpaceshipGuestRoomLvTable.bytes",
+      "root": "SpaceshipGuestRoomLvTable",
+      "items": 1
+    },
+    {
+      "file": "SpaceshipManufactureFormulaTable.bytes",
+      "root": "SpaceshipManufactureFormulaTable",
+      "items": 8
+    },
+    {
+      "file": "SpaceshipManufacturingStationLvTable.bytes",
+      "root": "SpaceshipManufacturingStationLvTable",
+      "items": 3
+    },
+    {
+      "file": "SpaceshipMusicTable.bytes",
+      "root": "SpaceshipMusicTable",
+      "items": 18
+    },
+    {
+      "file": "SpaceShipNpc2Char.bytes",
+      "root": "SpaceShipNpc2Char",
+      "items": 34
+    },
+    {
+      "file": "SpaceshipRoomAttrTypeTable.bytes",
+      "root": "SpaceshipRoomAttrTypeTable",
+      "items": 18
+    },
+    {
+      "file": "SpaceshipRoomLvHelperTable.bytes",
+      "root": "SpaceshipRoomLvHelperTable",
+      "items": 14
+    },
+    {
+      "file": "SpaceshipRoomLvTable.bytes",
+      "root": "SpaceshipRoomLvTable",
+      "items": 15
+    },
+    {
+      "file": "SpaceshipRoomTypeTable.bytes",
+      "root": "SpaceshipRoomTypeTable",
+      "items": 5
+    },
+    {
+      "file": "SpaceshipShowcaseBySortIdTable.bytes",
+      "root": "SpaceshipShowcaseBySortIdTable",
+      "items": 7
+    },
+    {
+      "file": "SpaceshipShowcaseItemTable.bytes",
+      "root": "SpaceshipShowcaseItemTable",
+      "items": 11
+    },
+    {
+      "file": "SpaceshipShowcaseTable.bytes",
+      "root": "SpaceshipShowcaseTable",
+      "items": 7
+    },
+    {
+      "file": "SpaceshipSkillTable.bytes",
+      "root": "SpaceshipSkillTable",
+      "items": 136
+    },
+    {
+      "file": "SpaceshipSubCharGiftTable.bytes",
+      "root": "SpaceshipSubCharGiftTable",
+      "items": 34
+    },
+    {
+      "file": "SpecialLevelToMapTable.bytes",
+      "root": "SpecialLevelToMapTable",
+      "items": 6
+    },
+    {
+      "file": "StrIdNumTable.bytes",
+      "root": "StrIdNumTable",
+      "items": 74
+    },
+    {
+      "file": "SubmitItem.bytes",
+      "root": "SubmitItem",
+      "items": 165
+    },
+    {
+      "file": "SweetPieFlavorTable.bytes",
+      "root": "SweetPieFlavorTable",
+      "items": 3
+    },
+    {
+      "file": "SystemJumpTable.bytes",
+      "root": "SystemJumpTable",
+      "items": 903
+    },
+    {
+      "file": "TagDataTable.bytes",
+      "root": "TagDataTable",
+      "items": 82
+    },
+    {
+      "file": "TagGroupDataTable.bytes",
+      "root": "TagGroupDataTable",
+      "items": 6
+    },
+    {
+      "file": "TermPoolId2TermPoolIdDataTable.bytes",
+      "root": "TermPoolId2TermPoolIdDataTable",
+      "items": 16
+    },
+    {
+      "file": "TextTable.bytes",
+      "root": "TextTable",
+      "items": 26142
+    },
+    {
+      "file": "TextVoIdTable.bytes",
+      "root": "TextVoIdTable",
+      "items": 283
+    },
+    {
+      "file": "TimeRangeTable.bytes",
+      "root": "TimeRangeTable",
+      "items": 494
+    },
+    {
+      "file": "TowerDefenseGroupTable.bytes",
+      "root": "TowerDefenseGroupTable",
+      "items": 15
+    },
+    {
+      "file": "TowerDefenseMapTable.bytes",
+      "root": "TowerDefenseMapTable",
+      "items": 4
+    },
+    {
+      "file": "TowerDefenseTable.bytes",
+      "root": "TowerDefenseTable",
+      "items": 30
+    },
+    {
+      "file": "TrackMapConst.bytes",
+      "root": "TrackMapConst",
+      "items": 3
+    },
+    {
+      "file": "TrackMapLinkTable.bytes",
+      "root": "TrackMapLinkTable",
+      "items": 156
+    },
+    {
+      "file": "TrackMapPointTable.bytes",
+      "root": "TrackMapPointTable",
+      "items": 42
+    },
+    {
+      "file": "TrainingDeathTips.bytes",
+      "root": "TrainingDeathTips",
+      "items": 4
+    },
+    {
+      "file": "TrainingTypeInfoTable.bytes",
+      "root": "TrainingTypeInfoTable",
+      "items": 4
+    },
+    {
+      "file": "TyphoeaArcheryChipTable.bytes",
+      "root": "TyphoeaArcheryChipTable",
+      "items": 5
+    },
+    {
+      "file": "TyphoeaArcheryConst.bytes",
+      "root": "TyphoeaArcheryConst",
+      "items": 3
+    },
+    {
+      "file": "TyphoeaArcheryDailyLevelId2RankId.bytes",
+      "root": "TyphoeaArcheryDailyLevelId2RankId",
+      "items": 8
+    },
+    {
+      "file": "TyphoeaArcheryDailyTrainTable.bytes",
+      "root": "TyphoeaArcheryDailyTrainTable",
+      "items": 4
+    },
+    {
+      "file": "TyphoeaArcheryLevelTable.bytes",
+      "root": "TyphoeaArcheryLevelTable",
+      "items": 4
+    },
+    {
+      "file": "TyphoeaArcherySimulateTrainGroupTable.bytes",
+      "root": "TyphoeaArcherySimulateTrainGroupTable",
+      "items": 2
+    },
+    {
+      "file": "TyphoeaArcherySimulateTrainTable.bytes",
+      "root": "TyphoeaArcherySimulateTrainTable",
+      "items": 9
+    },
+    {
+      "file": "TyphoeaShootingRangeAffixCombinationTable.bytes",
+      "root": "TyphoeaShootingRangeAffixCombinationTable",
+      "items": 47
+    },
+    {
+      "file": "TyphoeaShootingRangeAffixTable.bytes",
+      "root": "TyphoeaShootingRangeAffixTable",
+      "items": 24
+    },
+    {
+      "file": "UsableItemChestTable.bytes",
+      "root": "UsableItemChestTable",
+      "items": 52
+    },
+    {
+      "file": "UseItemTable.bytes",
+      "root": "UseItemTable",
+      "items": 99
+    },
+    {
+      "file": "UserAvatarTable.bytes",
+      "root": "UserAvatarTable",
+      "items": 59
+    },
+    {
+      "file": "UserAvatarTableFrame.bytes",
+      "root": "UserAvatarTableFrame",
+      "items": 34
+    },
+    {
+      "file": "ValuableDepot.bytes",
+      "root": "ValuableDepot",
+      "items": 10
+    },
+    {
+      "file": "VoiceIdConflictTable.bytes",
+      "root": "VoiceIdConflictTable",
+      "items": 0
+    },
+    {
+      "file": "VoiceTriggerRuntimeRule.bytes",
+      "root": "VoiceTriggerRuntimeRule",
+      "items": 3
+    },
+    {
+      "file": "WaterDroneLiquidTable.bytes",
+      "root": "WaterDroneLiquidTable",
+      "items": 3
+    },
+    {
+      "file": "WeaponBasicTable.bytes",
+      "root": "WeaponBasicTable",
+      "items": 87
+    },
+    {
+      "file": "WeaponBreakThroughTemplateTable.bytes",
+      "root": "WeaponBreakThroughTemplateTable",
+      "items": 36
+    },
+    {
+      "file": "WeaponExpItemTable.bytes",
+      "root": "WeaponExpItemTable",
+      "items": 6
+    },
+    {
+      "file": "WeaponPotentialUpItemTable.bytes",
+      "root": "WeaponPotentialUpItemTable",
+      "items": 1
+    },
+    {
+      "file": "WeaponTalentTemplateTable.bytes",
+      "root": "WeaponTalentTemplateTable",
+      "items": 2
+    },
+    {
+      "file": "WeaponUpgradeTemplateSumTable.bytes",
+      "root": "WeaponUpgradeTemplateSumTable",
+      "items": 21
+    },
+    {
+      "file": "WeaponUpgradeTemplateTable.bytes",
+      "root": "WeaponUpgradeTemplateTable",
+      "items": 21
+    },
+    {
+      "file": "WeekRaidBattlePassTable.bytes",
+      "root": "WeekRaidBattlePassTable",
+      "items": 20
+    },
+    {
+      "file": "WeekRaidBufTechTypeTable.bytes",
+      "root": "WeekRaidBufTechTypeTable",
+      "items": 7
+    },
+    {
+      "file": "WeekRaidConst.bytes",
+      "root": "WeekRaidConst",
+      "items": 10
+    },
+    {
+      "file": "WeekRaidDelegateTable.bytes",
+      "root": "WeekRaidDelegateTable",
+      "items": 66
+    },
+    {
+      "file": "WeekraidItemDomainTable.bytes",
+      "root": "WeekraidItemDomainTable",
+      "items": 68
+    },
+    {
+      "file": "WeekRaidItemReverseTable.bytes",
+      "root": "WeekRaidItemReverseTable",
+      "items": 34
+    },
+    {
+      "file": "WeekRaidItemTable.bytes",
+      "root": "WeekRaidItemTable",
+      "items": 55
+    },
+    {
+      "file": "WeekRaidRefreshTable.bytes",
+      "root": "WeekRaidRefreshTable",
+      "items": 1
+    },
+    {
+      "file": "WeekRaidTable.bytes",
+      "root": "WeekRaidTable",
+      "items": 2
+    },
+    {
+      "file": "WeekRaidTechTable.bytes",
+      "root": "WeekRaidTechTable",
+      "items": 31
+    },
+    {
+      "file": "WeekRaidTechTypeTable.bytes",
+      "root": "WeekRaidTechTypeTable",
+      "items": 6
+    },
+    {
+      "file": "WikiCategoryTable.bytes",
+      "root": "WikiCategoryTable",
+      "items": 6
+    },
+    {
+      "file": "WikiCraftJumpTable.bytes",
+      "root": "WikiCraftJumpTable",
+      "items": 78
+    },
+    {
+      "file": "WikiDefaultCraftTable.bytes",
+      "root": "WikiDefaultCraftTable",
+      "items": 10
+    },
+    {
+      "file": "WikiEnemyDropTable.bytes",
+      "root": "WikiEnemyDropTable",
+      "items": 108
+    },
+    {
+      "file": "WikiEntryDataReverseTable.bytes",
+      "root": "WikiEntryDataReverseTable",
+      "items": 1103
+    },
+    {
+      "file": "WikiEntryDataTable.bytes",
+      "root": "WikiEntryDataTable",
+      "items": 1490
+    },
+    {
+      "file": "WikiEntryTable.bytes",
+      "root": "WikiEntryTable",
+      "items": 64
+    },
+    {
+      "file": "WikiGroupTable.bytes",
+      "root": "WikiGroupTable",
+      "items": 6
+    },
+    {
+      "file": "WikiLimitedGuideTable.bytes",
+      "root": "WikiLimitedGuideTable",
+      "items": 123
+    },
+    {
+      "file": "WikiTutorialPageByEntryTable.bytes",
+      "root": "WikiTutorialPageByEntryTable",
+      "items": 387
+    },
+    {
+      "file": "WikiTutorialPageTable.bytes",
+      "root": "WikiTutorialPageTable",
+      "items": 659
+    },
+    {
+      "file": "WonderBuildConst.bytes",
+      "root": "WonderBuildConst",
+      "items": 6
+    },
+    {
+      "file": "WonderStageTable.bytes",
+      "root": "WonderStageTable",
+      "items": 4
+    },
+    {
+      "file": "WorldEnergyPointConst.bytes",
+      "root": "WorldEnergyPointConst",
+      "items": 2
+    },
+    {
+      "file": "WorldEnergyPointGroupTable.bytes",
+      "root": "WorldEnergyPointGroupTable",
+      "items": 14
+    },
+    {
+      "file": "WorldEnergyPointTable.bytes",
+      "root": "WorldEnergyPointTable",
+      "items": 98
+    },
+    {
+      "file": "WorldGameMechanicsDisplayInfoTable.bytes",
+      "root": "WorldGameMechanicsDisplayInfoTable",
+      "items": 5
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,10 @@
+{
+  "2": {
+    "canFeedSeconds": 72000,
+    "statusId": 2
+  },
+  "1": {
+    "canFeedSeconds": 72000,
+    "statusId": 1
+  }
+}

@@ -1,0 +1,938 @@
+{
+  "82": {
+    "end": "map02_lv008",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "92": {
+    "end": "map02_lv003",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "22": {
+    "end": "map02_lv004",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "32": {
+    "end": "map02_lv002",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "104": {
+    "end": "map02_lv009",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "12": {
+    "end": "map01_lv003",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv005"
+  },
+  "105": {
+    "end": "map02_lv009",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "62": {
+    "end": "indie_dg005",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "72": {
+    "end": "map02_lv007",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "107": {
+    "end": "map02_lv009",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "42": {
+    "end": "indie_dg005",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "100": {
+    "end": "map02_lv009",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "52": {
+    "end": "map02_lv006",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "101": {
+    "end": "map02_lv009",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "102": {
+    "end": "map02_lv009",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "103": {
+    "end": "map02_lv009",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "108": {
+    "end": "map02_lv009",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "109": {
+    "end": "map02_lv001",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "129": {
+    "end": "map02_lv001",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "128": {
+    "end": "map02_lv010",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "89": {
+    "end": "map02_lv008",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "99": {
+    "end": "map02_lv009",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "123": {
+    "end": "map02_lv010",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "122": {
+    "end": "map02_lv010",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "121": {
+    "end": "map02_lv010",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "120": {
+    "end": "map02_lv010",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "29": {
+    "end": "map02_lv004",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "50": {
+    "end": "indie_dg007",
+    "mid": "indie_dg008",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "127": {
+    "end": "map02_lv010",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "39": {
+    "end": "map02_lv005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "40": {
+    "end": "map02_lv001",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "126": {
+    "end": "map02_lv010",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "70": {
+    "end": "map02_lv007",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "81": {
+    "end": "map02_lv008",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "125": {
+    "end": "map02_lv010",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "154": {
+    "end": "indie_dg005",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "19": {
+    "end": "map01_lv003",
+    "mid": "map01_lv006",
+    "quest": "",
+    "start": "map01_lv007"
+  },
+  "60": {
+    "end": "map02_lv004",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "91": {
+    "end": "map02_lv002",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "10": {
+    "end": "map01_lv007",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv003"
+  },
+  "124": {
+    "end": "map02_lv010",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "155": {
+    "end": "indie_dg007",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "69": {
+    "end": "map02_lv007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "156": {
+    "end": "map02_lv006",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "79": {
+    "end": "indie_dg008",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "157": {
+    "end": "map02_lv007",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "30": {
+    "end": "indie_dg007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "49": {
+    "end": "indie_dg007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "150": {
+    "end": "map02_lv001",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "20": {
+    "end": "map01_lv005",
+    "mid": "map01_lv006",
+    "quest": "",
+    "start": "map01_lv007"
+  },
+  "59": {
+    "end": "map02_lv002",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "151": {
+    "end": "map02_lv002",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "21": {
+    "end": "indie_dg005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "152": {
+    "end": "map02_lv003",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "31": {
+    "end": "map02_lv005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "153": {
+    "end": "map02_lv005",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "11": {
+    "end": "map01_lv002",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv005"
+  },
+  "5": {
+    "end": "map01_lv006",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv002"
+  },
+  "61": {
+    "end": "map02_lv005",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "90": {
+    "end": "map02_lv001",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "4": {
+    "end": "map01_lv005",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv002"
+  },
+  "80": {
+    "end": "map02_lv006",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "41": {
+    "end": "map02_lv002",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "7": {
+    "end": "map01_lv002",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv003"
+  },
+  "158": {
+    "end": "map02_lv008",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "51": {
+    "end": "map02_lv006",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "6": {
+    "end": "map01_lv007",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv002"
+  },
+  "1": {
+    "end": "map01_lv007",
+    "mid": "map01_lv005",
+    "quest": "",
+    "start": "map01_lv001"
+  },
+  "159": {
+    "end": "map02_lv009",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "3": {
+    "end": "map01_lv003",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv002"
+  },
+  "2": {
+    "end": "map01_lv006",
+    "mid": "map01_lv005",
+    "quest": "",
+    "start": "map01_lv001"
+  },
+  "9": {
+    "end": "map01_lv006",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv003"
+  },
+  "8": {
+    "end": "map01_lv005",
+    "mid": "map01_lv001",
+    "quest": "",
+    "start": "map01_lv003"
+  },
+  "119": {
+    "end": "map02_lv010",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "118": {
+    "end": "map02_lv008",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "55": {
+    "end": "map02_lv006",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "45": {
+    "end": "map02_lv001",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "75": {
+    "end": "map02_lv004",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "65": {
+    "end": "map02_lv007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "15": {
+    "end": "map01_lv002",
+    "mid": "map01_lv005",
+    "quest": "",
+    "start": "map01_lv006"
+  },
+  "113": {
+    "end": "map02_lv005",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "112": {
+    "end": "map02_lv004",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "35": {
+    "end": "indie_dg007",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "111": {
+    "end": "map02_lv003",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "25": {
+    "end": "map02_lv003",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "110": {
+    "end": "map02_lv002",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "117": {
+    "end": "map02_lv006",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "116": {
+    "end": "indie_dg008",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "84": {
+    "end": "map02_lv008",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "115": {
+    "end": "indie_dg007",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "94": {
+    "end": "map02_lv005",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "114": {
+    "end": "indie_dg005",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "95": {
+    "end": "indie_dg005",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "85": {
+    "end": "map02_lv008",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "160": {
+    "end": "map02_lv010",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv011"
+  },
+  "24": {
+    "end": "map02_lv005",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "34": {
+    "end": "map02_lv004",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "14": {
+    "end": "map01_lv001",
+    "mid": "map01_lv005",
+    "quest": "",
+    "start": "map01_lv006"
+  },
+  "64": {
+    "end": "indie_dg008",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "74": {
+    "end": "map02_lv003",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "44": {
+    "end": "map02_lv005",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "54": {
+    "end": "map02_lv006",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "98": {
+    "end": "map02_lv006",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "28": {
+    "end": "map02_lv003",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "38": {
+    "end": "map02_lv003",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "149": {
+    "end": "map02_lv011",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "148": {
+    "end": "map02_lv011",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv009"
+  },
+  "18": {
+    "end": "map01_lv002",
+    "mid": "map01_lv006",
+    "quest": "",
+    "start": "map01_lv007"
+  },
+  "56": {
+    "end": "map02_lv006",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "46": {
+    "end": "indie_dg005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "68": {
+    "end": "map02_lv007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "76": {
+    "end": "map02_lv005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "78": {
+    "end": "indie_dg007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "48": {
+    "end": "map02_lv004",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "66": {
+    "end": "map02_lv007",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "16": {
+    "end": "map01_lv003",
+    "mid": "map01_lv005",
+    "quest": "",
+    "start": "map01_lv006"
+  },
+  "58": {
+    "end": "map02_lv001",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "143": {
+    "end": "map02_lv011",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "142": {
+    "end": "map02_lv011",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "36": {
+    "end": "map02_lv005",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "141": {
+    "end": "map02_lv011",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "26": {
+    "end": "indie_dg007",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "140": {
+    "end": "map02_lv011",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv002"
+  },
+  "147": {
+    "end": "map02_lv011",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "146": {
+    "end": "map02_lv011",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "134": {
+    "end": "indie_dg005",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "145": {
+    "end": "map02_lv011",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "135": {
+    "end": "indie_dg007",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "144": {
+    "end": "map02_lv011",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "96": {
+    "end": "indie_dg007",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "136": {
+    "end": "map02_lv006",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "86": {
+    "end": "map02_lv008",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "137": {
+    "end": "map02_lv007",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "130": {
+    "end": "map02_lv002",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "131": {
+    "end": "map02_lv003",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "132": {
+    "end": "map02_lv004",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "133": {
+    "end": "map02_lv005",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "138": {
+    "end": "map02_lv009",
+    "mid": "map02_lv008",
+    "quest": "",
+    "start": "map02_lv010"
+  },
+  "139": {
+    "end": "map02_lv011",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "87": {
+    "end": "map02_lv008",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "53": {
+    "end": "map02_lv006",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "97": {
+    "end": "indie_dg008",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "43": {
+    "end": "map02_lv003",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "indie_dg007"
+  },
+  "73": {
+    "end": "map02_lv001",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "63": {
+    "end": "indie_dg007",
+    "mid": "map02_lv003",
+    "quest": "",
+    "start": "map02_lv006"
+  },
+  "13": {
+    "end": "map01_lv007",
+    "mid": "map01_lv006",
+    "quest": "",
+    "start": "map01_lv005"
+  },
+  "27": {
+    "end": "map02_lv001",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "indie_dg005"
+  },
+  "33": {
+    "end": "indie_dg005",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  },
+  "37": {
+    "end": "indie_dg005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "23": {
+    "end": "indie_dg007",
+    "mid": "map02_lv004",
+    "quest": "",
+    "start": "map02_lv001"
+  },
+  "17": {
+    "end": "map01_lv001",
+    "mid": "map01_lv006",
+    "quest": "",
+    "start": "map01_lv007"
+  },
+  "67": {
+    "end": "map02_lv007",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv004"
+  },
+  "77": {
+    "end": "indie_dg005",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv007"
+  },
+  "47": {
+    "end": "map02_lv003",
+    "mid": "map02_lv002",
+    "quest": "",
+    "start": "map02_lv005"
+  },
+  "93": {
+    "end": "map02_lv004",
+    "mid": "map02_lv007",
+    "quest": "",
+    "start": "map02_lv008"
+  },
+  "83": {
+    "end": "map02_lv008",
+    "mid": "map02_lv001",
+    "quest": "",
+    "start": "map02_lv003"
+  }
+}

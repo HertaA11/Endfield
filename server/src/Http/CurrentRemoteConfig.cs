@@ -1,0 +1,118 @@
+using HttpServerLite;
+using Newtonsoft.Json;
+using System.Security.Cryptography;
+using System.Text;
+
+namespace Campofinale.Http;
+
+/// <summary>Query-based remote configuration used by the 1.7.2 client.</summary>
+public static class CurrentRemoteConfig
+{
+    [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/remote_config/v2/canary")]
+    public static async Task GetConfig(HttpContext ctx)
+    {
+        string appId = ctx.Request.RetrieveQueryValue("appId");
+        string name = ctx.Request.RetrieveQueryValue("configName");
+        if (appId is not ("3" or "1003") || string.IsNullOrEmpty(name))
+        {
+            await Error(ctx, 400, "appId must be 3 or 1003 and configName is required.");
+            return;
+        }
+
+        var config = Server.config
+            ?? throw new InvalidOperationException("Server configuration is required.");
+        var settings = config.dispatchServer;
+        string root = new UriBuilder("http", settings.accessAddress,
+            settings.accessPort).Uri.AbsoluteUri.TrimEnd('/');
+        object? data = name switch
+        {
+            "network_config" => new
+            {
+                hgage = "https://web.hycdn.cn/endfield/protocol/cadpa-age.txt",
+                hggov = "https://beian.miit.gov.cn/",
+                u8root = root + "/u8",
+                launcherurl = root,
+                netlogurl = ""
+            },
+            "game_config" => new
+            {
+                mockLogin = config.serverOptions.clientMockLogin,
+                selectSrv = false,
+                enableHotUpdate = false,
+                enableIFixHotKeyReload = false,
+                disableAllNetLog = true
+            },
+            _ => null
+        };
+        if (data is null)
+        {
+            await Error(ctx, 404, "Unsupported remote configuration.");
+            return;
+        }
+
+        string key = settings.aesKey;
+        using var aes = Aes.Create();
+        aes.Key = Convert.FromBase64String(key);
+        aes.GenerateIV();
+        byte[] plain = Encoding.UTF8.GetBytes(JsonConvert.SerializeObject(data));
+        byte[] cipher = aes.EncryptCbc(plain, aes.IV, PaddingMode.PKCS7);
+        byte[] envelope = new byte[aes.IV.Length + cipher.Length];
+        aes.IV.CopyTo(envelope, 0);
+        cipher.CopyTo(envelope, aes.IV.Length);
+        ctx.Response.StatusCode = 200;
+        ctx.Response.ContentType = "text/plain; charset=utf-8";
+        await ctx.Response.SendAsync(Convert.ToBase64String(envelope));
+    }
+
+    [StaticRoute(HttpServerLite.HttpMethod.GET, "/get_server_list")]
+    public static async Task GetLocalServerList(HttpContext ctx)
+    {
+        var game = Server.config?.gameServer
+            ?? throw new InvalidOperationException("Game server configuration is required.");
+        ctx.Response.StatusCode = 200;
+        ctx.Response.ContentType = "application/json";
+        await ctx.Response.SendAsync(JsonConvert.SerializeObject(new
+        {
+            servers = new[] { new { name = "Campofinale", addr = game.accessAddress, port = game.accessPort } }
+        }));
+    }
+
+    [StaticRoute(HttpServerLite.HttpMethod.POST, "/get_server_list")]
+    public static Task PostLocalServerList(HttpContext ctx)
+    {
+        // Consume the request before sending a response so closing the connection
+        // cannot reset a client that included a JSON body.
+        _ = ctx.Request.DataAsBytes;
+        return GetLocalServerList(ctx);
+    }
+
+    [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/game/get_latest_resources")]
+    public static async Task GetLocalResourceVersion(HttpContext ctx)
+    {
+        // All 18 validated VFS indexes in the fixed client profile use this build.
+        // Hot updates are disabled: the client consumes its installed resources.
+        const string version = "28793826";
+        ctx.Response.StatusCode = 200;
+        ctx.Response.ContentType = "application/json";
+        await ctx.Response.SendAsync(JsonConvert.SerializeObject(new
+        {
+            resources = new[]
+            {
+                new { name = "main", version, path = "" },
+                new { name = "initial", version, path = "" }
+            },
+            res_version = $"initial_{version}_main_{version}",
+            configs = "{}",
+            patch_index_path = "",
+            domain = "",
+            resource_keys = Array.Empty<object>()
+        }));
+    }
+
+    private static async Task Error(HttpContext ctx, int status, string message)
+    {
+        ctx.Response.StatusCode = status;
+        ctx.Response.ContentType = "application/json";
+        await ctx.Response.SendAsync(JsonConvert.SerializeObject(new { error = message }));
+    }
+}

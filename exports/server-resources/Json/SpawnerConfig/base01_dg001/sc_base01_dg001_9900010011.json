@@ -1,0 +1,319 @@
+{
+  "configId": "sc_base01_dg001_9900010011",
+  "enemyLibrary": [
+    {
+      "bornBehaviorData": null,
+      "bornBuffList": [
+        {
+          "blackboard": [],
+          "buffId": "buff_common_undeadable"
+        },
+        {
+          "blackboard": [
+            {
+              "key": "ratio",
+              "useString": false,
+              "valueFloat": 5.0,
+              "valueString": ""
+            }
+          ],
+          "buffId": "buff_dung_maxhp"
+        },
+        {
+          "blackboard": [],
+          "buffId": "buff_common_born"
+        }
+      ],
+      "bornTemplateId": "",
+      "enemyId": "eny_0018_lbtough_train",
+      "enemyLevel": 20,
+      "forceToBattle": false,
+      "key": "2C065AAE",
+      "overrideAIConfig": "EnemyPermanentInfight",
+      "patrolGait": 0,
+      "preWarnAudioEventKey": "au_interactive_monsterspawn_white_2s",
+      "preWarnEffectFixedRotation": {
+        "enabled": false,
+        "value": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "preWarnEffectKey": "P_monsterspawn_summon_02_2s",
+      "preWarnTime": 2.0
+    },
+    {
+      "bornBehaviorData": null,
+      "bornBuffList": [
+        {
+          "blackboard": [
+            {
+              "key": "ratio",
+              "useString": false,
+              "valueFloat": 5.0,
+              "valueString": ""
+            }
+          ],
+          "buffId": "buff_dung_maxhp"
+        },
+        {
+          "blackboard": [],
+          "buffId": "buff_common_undeadable"
+        },
+        {
+          "blackboard": [
+            {
+              "key": "superarmor",
+              "useString": false,
+              "valueFloat": 30.0,
+              "valueString": ""
+            }
+          ],
+          "buffId": "buff_common_superarmor_infinity"
+        },
+        {
+          "blackboard": [],
+          "buffId": "buff_common_born"
+        }
+      ],
+      "bornTemplateId": "",
+      "enemyId": "eny_0023_aghornb_train",
+      "enemyLevel": 20,
+      "forceToBattle": true,
+      "key": "6662F54A",
+      "overrideAIConfig": "EnemyPermanentInfight",
+      "patrolGait": 0,
+      "preWarnAudioEventKey": "au_interactive_monsterspawn_white_2s",
+      "preWarnEffectFixedRotation": {
+        "enabled": false,
+        "value": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "preWarnEffectKey": "P_monsterspawn_summon_02_2s",
+      "preWarnTime": 2.0
+    }
+  ],
+  "preprocessList": null,
+  "routeMap": {
+    "7": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": true,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 7
+    },
+    "10": {
+      "patrolData": {
+        "actions": [],
+        "addBornPositionAsCheckpoint": true,
+        "bornMoveStyle": 0,
+        "bornOverrideSpeed": 4.0,
+        "bornPositionWaitDuration": 0.0,
+        "changePlayerMoveStyle": false,
+        "coolDownBetweenWalkAndStop": 1.0,
+        "enableBornAction": false,
+        "enableBornSpeedOverride": false,
+        "forbidNpcInteract": true,
+        "forcePlayerMoveStyle": 0,
+        "id": 0,
+        "inLocalSpace": false,
+        "isLimitPlayerActionWhenGaitLimit": false,
+        "isStopDistance": false,
+        "isUseCatmull": false,
+        "limitPlayerActionType": -1,
+        "loop": 0,
+        "motionEnterDis": 10.0,
+        "motionType": 3,
+        "moveStyleWithoutLead": 0,
+        "pauseActionWhenPatrolDisabled": false,
+        "playerChangeLimitDelayTime": 0.0,
+        "runAheadRadius": 0.0,
+        "runBehindRadius": 0.0,
+        "snap": 1,
+        "sprintAheadRadius": 0.0,
+        "sprintBehindRadius": 0.0,
+        "stop2WalkBufferTime": 0.0,
+        "stopWalkInplace": false,
+        "turnCheck": false,
+        "turnCheckAngle": 45.0,
+        "turnCheckDis": 30.0,
+        "turnCheckTime": 5.0,
+        "turnRadio": 0.800000011920929,
+        "usePatrolPointEnterGaitAsLimitGait": false,
+        "useWorldOffset": false,
+        "waitDistance": 0.0,
+        "worldOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "routeId": 10
+    }
+  },
+  "settings": {
+    "autoComplete": true,
+    "enemyLevelUseLevelGrade": false,
+    "forbidDrop": true,
+    "noNavmeshMove": false,
+    "preloadEffectKeyList": [
+      "P_fxbat_monsterspawn_common_01_asset"
+    ],
+    "stopExploreMusic": true
+  },
+  "waveMap": {
+    "1": {
+      "deadlineBeginDeltaTime": 0.0,
+      "defaultDisable": false,
+      "groupMap": {
+        "1": {
+          "actionMap": {
+            "1": {
+              "actionId": 7,
+              "defaultDisable": false,
+              "timestamp": 1.0,
+              "faceMainCharacter": false,
+              "libraryKey": "2C065AAE",
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "routeId": 7,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 0,
+          "groupId": 2,
+          "groupKey": "",
+          "groupMaxCount": 0,
+          "groupMode": 1,
+          "groupModeKillCount": 0,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": false,
+          "timestamp": 0.0
+        }
+      },
+      "hasDeadlineBegin": false,
+      "isHidden": false,
+      "repeatable": false,
+      "timestamp": 0.0,
+      "waveId": 1,
+      "waveKey": "w1",
+      "waveMode": 0,
+      "waveModeKillCount": 0,
+      "waveModeTargetKey": ""
+    },
+    "2": {
+      "deadlineBeginDeltaTime": 0.0,
+      "defaultDisable": false,
+      "groupMap": {
+        "1": {
+          "actionMap": {
+            "1": {
+              "actionId": 10,
+              "defaultDisable": false,
+              "timestamp": 3.0,
+              "faceMainCharacter": false,
+              "libraryKey": "6662F54A",
+              "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "randomizeEndPointRadius": 0.0,
+              "randomizeRadius": 0.0,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "routeId": 10,
+              "spawnCount": 1,
+              "spawnInterval": 0.0,
+              "startPointInvalid": false
+            }
+          },
+          "deadlineBeginDeltaTime": 0.0,
+          "defaultDisable": false,
+          "groupBackUpCount": 0,
+          "groupId": 9,
+          "groupKey": "",
+          "groupMaxCount": -1,
+          "groupMode": 1,
+          "groupModeKillCount": 1,
+          "groupModeTargetKey": "",
+          "hasDeadlineBegin": false,
+          "limitGroupMaxCount": false,
+          "timestamp": 0.0
+        }
+      },
+      "hasDeadlineBegin": false,
+      "isHidden": false,
+      "repeatable": false,
+      "timestamp": 1.5,
+      "waveId": 8,
+      "waveKey": "w2",
+      "waveMode": 2,
+      "waveModeKillCount": 0,
+      "waveModeTargetKey": ""
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "id": "int_seesaw",
+  "factionIndex": 4,
+  "name": "int_seesaw",
+  "bornTag": [
+    {
+      "tagId": 1564416663
+    },
+    {
+      "tagId": 1924293076
+    }
+  ],
+  "componentList": [
+    {},
+    {
+      "bornFadeInTime": 1.0,
+      "enableBornFadeIn": false,
+      "modelId": "int_seesaw",
+      "modelScale": 1.0
+    },
+    {},
+    {
+      "logicType": 9,
+      "propertyList": [
+        {
+          "key": "logic_type",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 9,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "propertyList": [
+        {
+          "key": "shape",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "center",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1056964608,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "size",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": 1084227584,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1073741824,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1096810496,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radius",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "guide_id",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "guide_group_seesaw"
+              }
+            ]
+          }
+        },
+        {
+          "key": "id",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "guide_text_seesaw_title"
+              }
+            ]
+          }
+        },
+        {
+          "key": "wiki_id",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "wiki_tut_adv_seesaw"
+              }
+            ]
+          }
+        },
+        {
+          "key": "duration",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1092616192,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "override_guide_timeliness",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "guide_trigger_by_state",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ],
+      "center": {
+        "x": 0.0,
+        "y": 0.5,
+        "z": 0.0
+      },
+      "radius": 0.0,
+      "shapeType": 1,
+      "size": {
+        "x": 5.0,
+        "y": 2.0,
+        "z": 14.0
+      }
+    }
+  ],
+  "delayRecyclePerformTime": 0.0,
+  "delayToRecycleTime": 0.0,
+  "enableBornFadeIn": false,
+  "fadeInTime": 1.0,
+  "sendDieEvent": false,
+  "allGlobalSaveProperties": [],
+  "allMapSaveProperties": [],
+  "aoiRadiusType": 0,
+  "configProperties": [
+    {
+      "key": "acc_platform",
+      "value": {
+        "type": 5,
+        "valueArray": [
+          {
+            "valueBit64": 1084227584,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "acc_player",
+      "value": {
+        "type": 5,
+        "valueArray": [
+          {
+            "valueBit64": 1101004800,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "bounce_acc",
+      "value": {
+        "type": 5,
+        "valueArray": [
+          {
+            "valueBit64": 1097859072,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "freeze_time",
+      "value": {
+        "type": 5,
+        "valueArray": [
+          {
+            "valueBit64": 1077936128,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "max_rotation",
+      "value": {
+        "type": 5,
+        "valueArray": [
+          {
+            "valueBit64": 1103626240,
+            "valueString": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "threshold_speed",
+      "value": {
+        "type": 5,
+        "valueArray": [
+          {
+            "valueBit64": 1097859072,
+            "valueString": ""
+          }
+        ]
+      }
+    }
+  ],
+  "dataMap": {
+    "actionList": [],
+    "getterList": [],
+    "headerList": []
+  },
+  "facOccDis": 0.5,
+  "hideInDialog": false,
+  "mountPoints": [],
+  "propertyIdToKeyMap": {
+    "1025": "max_rotation",
+    "1026": "acc_player",
+    "1027": "acc_platform",
+    "1028": "freeze_time",
+    "1029": "threshold_speed",
+    "1031": "bounce_acc"
+  },
+  "propertyKeyToIdMap": {
+    "acc_platform": 1027,
+    "acc_player": 1026,
+    "bounce_acc": 1031,
+    "freeze_time": 1028,
+    "max_rotation": 1025,
+    "threshold_speed": 1029
+  },
+  "relatedGuideTimestampGameVar": [
+    "guide_group_seesaw"
+  ],
+  "saveProperties": [],
+  "templateVariant": {},
+  "tempProperties": [],
+  "useGlobalVar": false,
+  "useMapVar": false
+}

@@ -1,0 +1,4745 @@
+{
+  "actionMap": {
+    "dataMap": {
+      "actionList": [],
+      "getterList": [],
+      "headerList": []
+    },
+    "paramBlackboard": {
+      "value": []
+    }
+  },
+  "activeShapeList": [
+    {
+      "eulerAngles": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "offset": {
+        "x": 413.22998046875,
+        "y": 93.88197326660156,
+        "z": -144.17999267578125
+      },
+      "radius": 124.59119415283203,
+      "size": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "type": 2
+    }
+  ],
+  "allowStartOnTravelPole": false,
+  "allowTick": false,
+  "enablePreload": false,
+  "endType": 1,
+  "enemies": {},
+  "exitBuffer": 0.0,
+  "exitBufferOverride": false,
+  "interactiveActiveRiskEntityIdList": null,
+  "interactiveLocks": {},
+  "interactives": {
+    "40001": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 3400090014,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_footprint_group",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": 351.75,
+        "y": 94.76100158691406,
+        "z": -169.75
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {},
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": [
+        {
+          "key": "effect_name",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_left"
+              }
+            ]
+          }
+        },
+        {
+          "key": "effect_name_2",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_right"
+              }
+            ]
+          }
+        },
+        {
+          "key": "hide_when_scan_ends",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1135591424,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119718134,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020690432,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135636964,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119665416,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020620512,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135682755,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119589340,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020553584,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135733166,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119553006,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020495496,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135779686,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119530469,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020425088,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135820139,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119505438,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020341232,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135872937,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119482422,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020299256,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135931602,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119471553,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020293776,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135990111,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119466738,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020302576,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136043021,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119472705,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020347544,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135606949,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119697343,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020667372,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135651295,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119640653,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020596728,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135699616,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119574233,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020534232,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135749368,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119543874,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020474136,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135794248,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119524394,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020399120,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135834926,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493860,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020316032,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135892574,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119480316,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020297480,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135951097,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119466352,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020294384,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136009443,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119470227,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020309644,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136053642,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119472726,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020380568,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1093989757,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123925348,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 887732426,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1100195430,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124198523,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 896638003,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1091622610,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123065299,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1259859235,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1092343465,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123146994,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 896043246,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1088226813,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124274625,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1091049090,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124711354,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 879213399,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135823221,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119463962,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1285209842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1090062407,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119180156,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1040801107,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118058054,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1310380278,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109209220,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1093469033,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123906577,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1259777153,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1100079878,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124133494,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 896617819,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1091327492,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123029829,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1259870948,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1090791772,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123815516,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1259891226,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1089508821,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124353816,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1259918429,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1084293824,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123040191,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1076045703,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119564357,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1276811010,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1087472196,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118742227,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1251561468,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135837088,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1117288712,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1105404444,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "scale",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "split_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 10,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "40002": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 3400090014,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_footprint_group",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": 378.6789855957031,
+        "y": 92.97899627685547,
+        "z": -173.48199462890625
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {},
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": [
+        {
+          "key": "effect_name",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_left"
+              }
+            ]
+          }
+        },
+        {
+          "key": "effect_name_2",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_right"
+              }
+            ]
+          }
+        },
+        {
+          "key": "hide_when_scan_ends",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1136484352,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119475645,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020411904,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136522784,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119476785,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020501382,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136559770,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119473713,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020592199,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136602603,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119465305,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020672326,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136646657,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119457096,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020750610,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136685326,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119452219,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020839451,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136697558,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119455962,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020953532,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136735353,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119476419,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021033768,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136781507,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119494859,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020963056,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136824198,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493533,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020882976,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136877847,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119479234,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020894208,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136911642,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119478073,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020990444,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136934304,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119481228,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021074948,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136963764,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119480842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020973320,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136974792,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119484714,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020858172,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136975789,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119495830,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020740248,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136981659,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119492249,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020623772,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136999414,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119494045,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020511720,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137026548,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119499653,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020411000,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137061572,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493653,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020337870,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137120496,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493655,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020332589,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137178905,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493657,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020321085,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137237782,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493659,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020313621,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137296746,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493659,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020313534,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137355720,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493659,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020313198,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137414510,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493433,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020322498,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137473197,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119490995,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020334284,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137531860,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119491060,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020346607,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137589929,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493277,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020358270,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137644882,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493645,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020317307,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137696620,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119471892,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020266806,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137747087,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020207275,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136503583,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119475749,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020456593,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136541650,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119476785,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020546516,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136579778,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119469214,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020635012,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136625310,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119461367,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020709917,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136666768,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119452565,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020793730,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136692828,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119455680,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020895700,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136711664,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119457173,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021005240,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136760087,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119486235,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021003148,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136802611,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119495375,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020922076,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136852422,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119487572,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020867724,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136896295,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477114,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020940136,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136919086,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119478574,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021047392,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136950938,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119481072,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021026432,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136971988,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119481183,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020916852,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136975492,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119491552,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020799196,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136975440,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119497877,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020681336,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1136990860,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493598,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020567748,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137008930,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119503436,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020456616,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137049778,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493644,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020378343,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137090984,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493654,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020333340,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137149648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493656,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020328454,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137208332,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493658,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020316837,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137267259,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493659,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020312706,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137326235,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493659,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020313042,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137385151,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493658,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020316886,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137443848,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119492210,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020328566,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137502546,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119489922,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020340139,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137560712,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119492364,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020358474,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137617882,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493560,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020340325,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137671482,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493646,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020292159,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137721773,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020237429,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109551037,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1064168246,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109524606,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 853882520,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1091221323,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109266764,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135833610,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1112581860,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 853883358,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1258293345,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1110715024,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1469763871,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1246013806,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1106902817,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 699130665,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1032408372,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1103185053,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135684966,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1120820110,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135697076,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124495191,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 879110266,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 891643003,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1122495460,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1452986655,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 859958889,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1110674774,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 880125580,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1103582520,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 669331167,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 855285509,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124553334,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 883182850,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126012276,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 677719777,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1127314167,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1273444033,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1127649513,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1520095519,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065559424,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126391299,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1301989310,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135576152,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126401230,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1093929287,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123444839,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 862379340,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1120334308,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1486541089,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119127260,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 864716302,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119726714,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1486541087,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 884183343,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119434638,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 677719777,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1259516062,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119024144,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 888421166,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118849276,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118323837,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135866673,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118364061,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1051548864,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118196253,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135752029,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1120725394,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1268407602,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135697949,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1122302806,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 887498230,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1101657113,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123060852,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 896918672,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1074351115,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123138643,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135843335,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109574132,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1088477483,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109007894,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 879160026,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1074210691,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1111411759,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1245363356,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1111349807,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 891933091,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109807631,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1456741591,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 881923340,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1079133566,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1059609099,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1108175763,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1293602113,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135664886,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124234452,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135850965,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124804648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1288968856,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118954809,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1107926910,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1093607933,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1125579242,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 871645821,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126861569,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1263734207,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1127414429,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1127117022,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135789981,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126265903,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135659849,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1125933987,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 870752303,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1085951445,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126032024,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1285827037,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119313893,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1273590621,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1121208265,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119561753,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1276781529,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119030913,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1478152479,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 872962125,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119218618,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 866572708,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118458517,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 883279955,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118338253,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1469763871,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135868722,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118319321,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1327157531,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1068674542,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1117575922,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 870662221,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135676586,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1121880933,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135838708,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1122474814,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1081647767,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1123110135,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1276791295,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "scale",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "split_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 32,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "40003": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 3400090014,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_footprint_group",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": 422.29998779296875,
+        "y": 93.05799865722656,
+        "z": -180.0500030517578
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 72.50399780273438,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {},
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": [
+        {
+          "key": "effect_name",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_left"
+              }
+            ]
+          }
+        },
+        {
+          "key": "effect_name_2",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_right"
+              }
+            ]
+          }
+        },
+        {
+          "key": "hide_when_scan_ends",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1137794748,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020101260,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137837304,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020019586,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137874581,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019928694,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137899236,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019822292,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137938999,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019749422,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137997292,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119470806,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019765444,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138055179,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019787859,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138109300,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019833387,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138151667,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019914893,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138187493,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020008581,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137808998,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020074243,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137850993,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019991322,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137883788,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019893974,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137906915,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019786549,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137958600,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019751632,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138016663,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119470806,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019772116,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138073998,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019799206,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138124725,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019857594,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138164029,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1019945460,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138198790,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020040834,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124550107,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869275,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124532881,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1335546141,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1041040397,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1125532436,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1318768880,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1090392810,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1126184035,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1255305966,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135843317,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119406878,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 866903957,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135849018,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1117737012,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1293602170,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1050167662,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1117191430,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 858514368,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1038190870,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1113776761,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1305746626,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1006047191,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109398690,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 795160291,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869453,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1108204058,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135864894,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124421299,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1301991655,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1041236693,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1124667451,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1299235480,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1075360007,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1125681817,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 885568910,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1090128743,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1125575927,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 892174223,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135805787,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118133174,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135868215,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1117819762,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1305746643,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1050914927,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1116563557,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 865025503,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1027337383,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1111420838,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1155656914,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1108876473,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1369100575,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869315,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1107982958,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1322523862,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "scale",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "split_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 10,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "40004": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 3400090014,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_footprint_group",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": 441.90301513671875,
+        "y": 92.9729995727539,
+        "z": -125.12999725341797
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {},
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": [
+        {
+          "key": "effect_name",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_left"
+              }
+            ]
+          }
+        },
+        {
+          "key": "effect_name_2",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_right"
+              }
+            ]
+          }
+        },
+        {
+          "key": "hide_when_scan_ends",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1138565120,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119466628,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023344645,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138535316,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119466805,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023481599,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138511072,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119488336,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023695701,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138499691,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119507394,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023926500,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138504164,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119524657,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024158511,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138540331,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119525965,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024339892,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138566267,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119556524,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024537435,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138578226,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119589627,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024751132,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138555084,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119466014,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023378217,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138526060,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119475141,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023550758,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138505703,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119494819,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1023771322,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138499112,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119513336,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024004715,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138512538,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119524419,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024228998,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138554468,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119520849,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024394455,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138562889,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119569851,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024614907,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1135720431,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1134932445,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 870705519,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135715864,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1134915817,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 883718086,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1025919718,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135284967,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 803548901,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135769856,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135760116,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135662556,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1099654902,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1276733777,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1063095123,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1111545327,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 853882257,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 888867019,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135594259,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 660942561,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 864883089,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1111432089,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1486541087,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135698102,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1134850654,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 870720901,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135734942,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1134984961,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1069119549,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135419544,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135625695,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1040494277,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135805665,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1108270084,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 862277960,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1065462990,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109993389,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1285212148,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135649793,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "scale",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "split_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 8,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "40005": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 3400090014,
+      "createState": 1,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_footprint_group",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": 455.5,
+        "y": 93.06400299072266,
+        "z": -120.5
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {},
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": [
+        {
+          "key": "effect_name",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_left"
+              }
+            ]
+          }
+        },
+        {
+          "key": "effect_name_2",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_right"
+              }
+            ]
+          }
+        },
+        {
+          "key": "hide_when_scan_ends",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1138995118,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119470371,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024418506,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139053657,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119466692,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024447358,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139111633,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119462431,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024420018,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139165257,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024497926,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139218720,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024588189,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139277398,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024570414,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139336039,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024548186,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139014583,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119469034,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024429080,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139073298,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119465085,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024451484,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139131084,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119460855,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024422819,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139181808,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024539626,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139238363,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024588821,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139296857,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024559131,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1139355708,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1024547353,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118344237,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118448026,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1049616028,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1120464472,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1086364262,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1113708975,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 879129623,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1070471589,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118468400,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 862275085,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135845465,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1120212617,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 866903784,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1300844503,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119231286,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1503318303,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 867075817,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1118069922,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 660942559,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119072837,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -2147483648,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1081286607,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1116998279,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1268404207,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1085219282,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1114674854,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1049919693,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119497306,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1301991518,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135847202,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1120082900,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1293602002,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 887477999,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119123891,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "scale",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "split_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 7,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "40007": {
+      "aoiRadiusType": 2,
+      "belongLevelScriptId": 3400090014,
+      "createState": 0,
+      "dependencyGroupId": 0,
+      "entityDataIdKey": "int_footprint_group",
+      "entityType": 32,
+      "forceLoad": false,
+      "keepCrossMap": false,
+      "levelLogicId": 0,
+      "overrideSendDieEvent": false,
+      "position": {
+        "x": 432.5199890136719,
+        "y": 92.86900329589844,
+        "z": -155.47999572753906
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "sendDieEvent": false,
+      "componentProperties": {},
+      "globalIntKeyList": null,
+      "globalProperties": null,
+      "hideInDialog": false,
+      "isClientOnly": false,
+      "isLocked": false,
+      "mapIntKeyList": null,
+      "mapProperties": null,
+      "modelScale": 0.0,
+      "progressLockCondition": null,
+      "properties": [
+        {
+          "key": "effect_name",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_left"
+              }
+            ]
+          }
+        },
+        {
+          "key": "effect_name_2",
+          "value": {
+            "type": 7,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": "P_common_footprint_right"
+              }
+            ]
+          }
+        },
+        {
+          "key": "hide_when_scan_ends",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 1,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "position_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1138307236,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020868690,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138300099,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020985668,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138294352,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021103102,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138290747,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021220826,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138292535,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021338591,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138302319,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493715,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021454803,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138322964,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493715,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021565032,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138354411,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119469898,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021664671,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138392812,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021754115,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138438742,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021827350,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138495133,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021861200,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138542551,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021927051,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138571532,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022029510,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138591087,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022140549,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138600322,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022256994,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138607638,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022374080,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138304716,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1020907519,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138298009,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021024813,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138292842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021142296,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138290396,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021260196,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138294906,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119477155,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021377620,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138307823,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119493715,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021492541,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138332481,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119470805,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021599416,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138366519,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021695656,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138407054,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021781198,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138457080,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021841409,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138513489,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021875141,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138553579,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1021959589,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138579164,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022065757,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138594451,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022179276,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138602955,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022295970,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1138609820,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1119468842,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1022413176,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "rotation_list",
+          "value": {
+            "type": 12,
+            "valueArray": [
+              {
+                "valueBit64": 1068884685,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135619431,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1069773084,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135662896,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1069028751,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135714175,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1067542368,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135808758,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 820329749,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1059616979,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1086289911,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 828715713,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1028129804,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1097077473,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1335546138,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1037440005,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1104641142,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1151572871,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1108530956,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135868864,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1110653432,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869664,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1115676042,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 803548897,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869582,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1116951033,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 803548897,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1006942274,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1108714806,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 803548895,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1010225087,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1103073372,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1352323361,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 974036741,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1094532464,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1394266399,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1149334047,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1090721857,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1145506428,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1087347543,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1369100575,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1070047647,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135635380,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1301986144,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1069568283,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135677800,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 845497101,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1068662225,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135737957,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1066578042,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135868454,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1369097571,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1053944650,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1090494901,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869348,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1100134761,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1352323359,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1030859547,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1106687447,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869290,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1109210040,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 811937507,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869018,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1111543619,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1335546143,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869559,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1116879708,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 803548895,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869736,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1115502633,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 803548897,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1010292908,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1106902489,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 0,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1006419345,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1101989524,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 786771679,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1159720065,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1091091169,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 761605857,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1147310371,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1089055654,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1377489183,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1135869759,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1086865300,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1369100575,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "scale",
+          "value": {
+            "type": 5,
+            "valueArray": [
+              {
+                "valueBit64": 1065353216,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "split_index",
+          "value": {
+            "type": 3,
+            "valueArray": [
+              {
+                "valueBit64": 16,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "levelScriptType": 0,
+  "lstTemplatePath": "",
+  "maxStage": 0,
+  "modules": {},
+  "npcs": {},
+  "parentLevelScriptId": 0,
+  "properties": null,
+  "propertyIdToKeyMap": null,
+  "refWorldEntityIdList": null,
+  "resetModeWhenActive": 0,
+  "resetModeWhenEnd": 0,
+  "scriptId": 3400090014,
+  "startShapeList": null,
+  "startType": 1,
+  "taskMap": null,
+  "triggerVolumes": {
+    "80001": {
+      "enterCheckOnGround": false,
+      "exitShapeStartIndex": 1,
+      "isImportant": false,
+      "shapeList": [
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": 420.5,
+            "y": 92.95915222167969,
+            "z": -142.5
+          },
+          "radius": 10.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 1,
+          "size": {
+            "x": 160.0,
+            "y": 20.0,
+            "z": 80.0
+          }
+        },
+        {
+          "polyLinePoints": [],
+          "position": {
+            "x": 420.5,
+            "y": 92.95915222167969,
+            "z": -142.5
+          },
+          "radius": 3.0,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "shapeType": 1,
+          "size": {
+            "x": 166.0,
+            "y": 26.0,
+            "z": 86.0
+          }
+        }
+      ],
+      "slotId": 80001,
+      "triggerCountLimit": 0,
+      "triggerOnPole": false,
+      "waitSrvRes": false,
+      "usePointCheck": false
+    }
+  }
+}

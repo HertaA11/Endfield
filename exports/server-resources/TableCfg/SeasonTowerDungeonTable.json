@@ -1,0 +1,548 @@
+{
+  "indie_battletower003_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower024_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower002_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower020": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower017": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower019": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower007": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower009": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower010": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower016_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower013_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower013_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower024_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower007_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower026": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower021_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower006": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower008": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower011": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower015_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower001": {
+    "specialBuffDesc": {
+      "id": -5134629185063198789,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower016": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower018": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower022_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower021": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower001_ex": {
+    "specialBuffDesc": {
+      "id": -8416414613203122842,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower016_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower005_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower018_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower011_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower005_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower011_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower025_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower025": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower005": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower012": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower002": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower015": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower022": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower009_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower025_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower007_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower020_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower020_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower003_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower009_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower014_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower019_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower023": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower017_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower003": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower014": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower004": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower013": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower012_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower006_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower024": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower023_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower001_s": {
+    "specialBuffDesc": {
+      "id": -5458102712860973314,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower010_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower012_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower017_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower002_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower008_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower026_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower014_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower021_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower008_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower022_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower026_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower015_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower018_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower023_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower004_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower019_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower010_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower004_s": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  },
+  "indie_battletower006_ex": {
+    "specialBuffDesc": {
+      "id": 0,
+      "text": null
+    },
+    "specialBuffIcon": ""
+  }
+}

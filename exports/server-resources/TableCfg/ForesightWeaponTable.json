@@ -1,0 +1,444 @@
+{
+  "wpn_sword_0017": {
+    "gemTagIds": [
+      "attr_agi",
+      "attr_crirate",
+      "ult"
+    ],
+    "iconId": "wpn_sword_0017",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "rarity": 6,
+    "skIds": [
+      "wpn_attr_agi_high",
+      "wpn_sp_attr_crirate_high",
+      "sk_wpn_sword_0017"
+    ],
+    "skNames": [
+      {
+        "id": 0,
+        "text": null
+      },
+      {
+        "id": 0,
+        "text": null
+      },
+      {
+        "id": 0,
+        "text": null
+      }
+    ],
+    "stageMaterials": {},
+    "tgtLv": 90,
+    "weaponId": "wpn_sword_0017",
+    "wpnType": 1
+  },
+  "wpn_sword_0022": {
+    "gemTagIds": [
+      "attr_agi",
+      "attr_crirate",
+      "crit"
+    ],
+    "iconId": "wpn_sword_0022",
+    "name": {
+      "id": 0,
+      "text": null
+    },
+    "rarity": 6,
+    "skIds": [
+      "wpn_attr_agi_high",
+      "wpn_sp_attr_crirate_high",
+      "sk_wpn_sword_0022"
+    ],
+    "skNames": [
+      {
+        "id": 0,
+        "text": null
+      },
+      {
+        "id": 0,
+        "text": null
+      },
+      {
+        "id": 0,
+        "text": null
+      }
+    ],
+    "stageMaterials": {},
+    "tgtLv": 90,
+    "weaponId": "wpn_sword_0022",
+    "wpnType": 1
+  },
+  "wpn_pistol_0012": {
+    "gemTagIds": [
+      "attr_agi",
+      "attr_usp",
+      "burst"
+    ],
+    "iconId": "wpn_pistol_0012",
+    "name": {
+      "id": -912383501145966986,
+      "text": null
+    },
+    "rarity": 5,
+    "skIds": [
+      "wpn_attr_agi_mid",
+      "wpn_sp_attr_usgs_mid",
+      "sk_wpn_pistol_0012"
+    ],
+    "skNames": [
+      {
+        "id": 4164869397465114156,
+        "text": null
+      },
+      {
+        "id": -7888389605159492079,
+        "text": null
+      },
+      {
+        "id": -2215846940975758288,
+        "text": null
+      }
+    ],
+    "stageMaterials": {
+      "4": {
+        "stageId": 4,
+        "upBrkCnt": [
+          50,
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_high",
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5,
+          5,
+          8
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2",
+          "item_plant_spcstone_1_3",
+          "item_plant_spcstone_2_2"
+        ],
+        "upExpCnt": [
+          12621
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          467090
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [
+          16
+        ],
+        "upPreIds": [
+          "item_char_skill_specialize_5"
+        ]
+      },
+      "1": {
+        "stageId": 1,
+        "upBrkCnt": [
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2"
+        ],
+        "upExpCnt": [
+          1453
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          39710
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [],
+        "upPreIds": []
+      },
+      "2": {
+        "stageId": 2,
+        "upBrkCnt": [
+          20,
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_high",
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5,
+          5
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2",
+          "item_plant_spcstone_1_3"
+        ],
+        "upExpCnt": [
+          6019
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          159550
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [],
+        "upPreIds": []
+      },
+      "3": {
+        "stageId": 3,
+        "upBrkCnt": [
+          50,
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_high",
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5,
+          5,
+          8
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2",
+          "item_plant_spcstone_1_3",
+          "item_plant_spcstone_2_2"
+        ],
+        "upExpCnt": [
+          12621
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          467090
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [
+          16
+        ],
+        "upPreIds": [
+          "item_char_skill_specialize_5"
+        ]
+      }
+    },
+    "tgtLv": 90,
+    "weaponId": "wpn_pistol_0012",
+    "wpnType": 6
+  },
+  "wpn_pistol_0013": {
+    "gemTagIds": [
+      "attr_str",
+      "attr_usp",
+      "force"
+    ],
+    "iconId": "wpn_pistol_0013",
+    "name": {
+      "id": -6738742766463732112,
+      "text": null
+    },
+    "rarity": 5,
+    "skIds": [
+      "wpn_attr_str_mid",
+      "wpn_sp_attr_usgs_mid",
+      "sk_wpn_pistol_0013"
+    ],
+    "skNames": [
+      {
+        "id": -5542552564805882070,
+        "text": null
+      },
+      {
+        "id": -7564876824037120843,
+        "text": null
+      },
+      {
+        "id": 4307404143629543442,
+        "text": null
+      }
+    ],
+    "stageMaterials": {
+      "4": {
+        "stageId": 4,
+        "upBrkCnt": [
+          50,
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_high",
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5,
+          5,
+          8
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2",
+          "item_plant_spcstone_1_3",
+          "item_plant_spcstone_2_3"
+        ],
+        "upExpCnt": [
+          12621
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          467090
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [
+          16
+        ],
+        "upPreIds": [
+          "item_char_skill_specialize_6"
+        ]
+      },
+      "1": {
+        "stageId": 1,
+        "upBrkCnt": [
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2"
+        ],
+        "upExpCnt": [
+          1453
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          39710
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [],
+        "upPreIds": []
+      },
+      "2": {
+        "stageId": 2,
+        "upBrkCnt": [
+          20,
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_high",
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5,
+          5
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2",
+          "item_plant_spcstone_1_3"
+        ],
+        "upExpCnt": [
+          6019
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          159550
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [],
+        "upPreIds": []
+      },
+      "3": {
+        "stageId": 3,
+        "upBrkCnt": [
+          50,
+          23
+        ],
+        "upBrkIds": [
+          "item_weapon_break_high",
+          "item_weapon_break_low"
+        ],
+        "upColCnt": [
+          3,
+          5,
+          5,
+          8
+        ],
+        "upColIds": [
+          "item_plant_spcstone_1_1",
+          "item_plant_spcstone_1_2",
+          "item_plant_spcstone_1_3",
+          "item_plant_spcstone_2_3"
+        ],
+        "upExpCnt": [
+          12621
+        ],
+        "upExpIds": [
+          "item_weapon_expcard_low"
+        ],
+        "upGoldCnt": [
+          467090
+        ],
+        "upGoldIds": [
+          "item_gold"
+        ],
+        "upPreCnt": [
+          16
+        ],
+        "upPreIds": [
+          "item_char_skill_specialize_6"
+        ]
+      }
+    },
+    "tgtLv": 90,
+    "weaponId": "wpn_pistol_0013",
+    "wpnType": 6
+  }
+}

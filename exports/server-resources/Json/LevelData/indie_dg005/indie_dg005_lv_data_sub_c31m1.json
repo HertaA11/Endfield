@@ -1,0 +1,269 @@
+{
+  "airWalls": [],
+  "aiTransData": [],
+  "autoSpawnedInteractives": [],
+  "blackbox": null,
+  "buildableCondition": null,
+  "cameraPoses": [],
+  "charPatrol": [],
+  "doodadGroup": [],
+  "dynamicOccludeAreas": [],
+  "enemies": [],
+  "enemyGroup": [],
+  "enemyPatrol": [],
+  "environmentVolumes": [],
+  "factoryMines": [],
+  "factoryPredefineData": {
+    "powerGates": []
+  },
+  "factoryRegions": [],
+  "functionArea": {
+    "baseData": [
+      {
+        "bufferDistance": 2.0,
+        "defaultOff": false,
+        "enableFactoryHide": false,
+        "euler": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "factoryHideDesc": null,
+        "functionType": 8,
+        "hasCondition": false,
+        "index": 0,
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "playerCenterChannelMask": 1,
+        "posList": null,
+        "postion": {
+          "x": -1591.669921875,
+          "y": 409.39031982421875,
+          "z": -338.1499938964844
+        },
+        "radius": 50.0,
+        "shapeType": 2,
+        "size": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "uniqueId": 25600140001
+      }
+    ],
+    "functionAreaConditions": [
+      {
+        "conditionRuntimeBase": {
+          "conditionOperator": 0,
+          "reverse": false,
+          "subConditions": [
+            {
+              "conditionOperator": 0,
+              "reverse": false,
+              "subConditions": [
+                {
+                  "compareOperator": 0,
+                  "compareTarget": 3,
+                  "questId": "c31m1_q#1"
+                },
+                {
+                  "conditionOperator": 0,
+                  "reverse": false,
+                  "subConditions": [
+                    {
+                      "missionId": "c31m1"
+                    },
+                    {
+                      "compareOperator": 0,
+                      "compareTarget": 2,
+                      "missionId": "c31m1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "conditionOperator": 0,
+              "reverse": true,
+              "subConditions": [
+                {
+                  "compareOperator": 0,
+                  "compareTarget": 3,
+                  "questId": "c31m1_q#Talk2Mifu"
+                }
+              ]
+            }
+          ]
+        },
+        "uniqueId": 25600140001
+      }
+    ],
+    "ranges": [
+      {
+        "m_center": {
+          "x": -1591.669921875,
+          "y": 409.39031982421875,
+          "z": -338.1499938964844
+        },
+        "m_size": {
+          "x": 100.0,
+          "y": 100.0,
+          "z": 100.0
+        }
+      }
+    ],
+    "specificDatas": [
+      {
+        "defaultOn": false,
+        "npcProxyIds": [],
+        "showEnterToast": false,
+        "showLeaveToast": false
+      }
+    ]
+  },
+  "guideHints": [],
+  "interactiveLockData": [],
+  "interactives": [],
+  "levelIdNum": 256,
+  "levelScriptBriefDataDict": {
+    "25600140001": {
+      "dataPath": {
+        "hash": -7911599010350043390
+      },
+      "interactiveActiveRiskEntityIdList": null,
+      "levelScriptType": 1,
+      "maxStage": 1,
+      "parentLevelScriptId": 0,
+      "properties": [
+        {
+          "key": "LookAtPoint",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -993453015,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137383844,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1012317487,
+                "valueString": ""
+              }
+            ]
+          }
+        },
+        {
+          "key": "radioAPlayed",
+          "value": {
+            "type": 1,
+            "valueArray": [
+              {
+                "valueBit64": 0,
+                "valueString": null
+              }
+            ]
+          }
+        }
+      ],
+      "propertyIdToKeyMap": {
+        "1": "radioAPlayed",
+        "1028": "LookAtPoint"
+      },
+      "refWorldEntityIdList": null,
+      "scriptId": 25600140001
+    },
+    "25600140002": {
+      "dataPath": {
+        "hash": 4368570257839321852
+      },
+      "interactiveActiveRiskEntityIdList": null,
+      "levelScriptType": 1,
+      "maxStage": 1,
+      "parentLevelScriptId": 0,
+      "properties": [
+        {
+          "key": "int_narrative",
+          "value": {
+            "type": 60,
+            "valueArray": [
+              {
+                "valueBit64": 40001,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ],
+      "propertyIdToKeyMap": {
+        "1025": "int_narrative"
+      },
+      "refWorldEntityIdList": null,
+      "scriptId": 25600140002
+    },
+    "25600140003": {
+      "dataPath": {
+        "hash": 678503335468672787
+      },
+      "interactiveActiveRiskEntityIdList": null,
+      "levelScriptType": 1,
+      "maxStage": 2,
+      "parentLevelScriptId": 0,
+      "properties": [
+        {
+          "key": "WalkPoint",
+          "value": {
+            "type": 11,
+            "valueArray": [
+              {
+                "valueBit64": -993225278,
+                "valueString": ""
+              },
+              {
+                "valueBit64": 1137453738,
+                "valueString": ""
+              },
+              {
+                "valueBit64": -1012316996,
+                "valueString": ""
+              }
+            ]
+          }
+        }
+      ],
+      "propertyIdToKeyMap": {
+        "1025": "WalkPoint"
+      },
+      "refWorldEntityIdList": null,
+      "scriptId": 25600140003
+    }
+  },
+  "levelScriptDataPathDict": {},
+  "levelUIs": [],
+  "levelWideConfigs": {},
+  "mapVolumeDatas": [],
+  "missionAreas": [],
+  "npcAttractPointData": [],
+  "npcClusters": [],
+  "npcGroup": [],
+  "npcPatrol": [],
+  "npcs": [],
+  "patrols": [],
+  "predefinedParams": [],
+  "riftVolumes": [],
+  "safeZone": {
+    "boxes": []
+  },
+  "sceneId": "indie_dg005",
+  "sludgeDatas": [],
+  "spawners": [],
+  "specificData": null,
+  "splines": [],
+  "waterVolumes": [],
+  "worldWayPointData": []
+}
