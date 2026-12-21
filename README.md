@@ -1,4 +1,4 @@
-# Endfield 1.7.2 · Campofinale r18
+# Endfield(终末地国服) 1.7.2 · Campofinale 
 
 **English** · [简体中文](README.zh-CN.md)
 
