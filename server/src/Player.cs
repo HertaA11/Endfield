@@ -57,7 +57,7 @@ namespace Campofinale
                     continue;
 
                 Scene scene = player.sceneManager.GetCurScene();
-                if (scene != null && scene.entities.Find(e => e.guid == val) != null)
+                if (scene?.ContainsEntityId(val) == true)
                     continue;
 
                 if (usedGuids.Contains(val))
@@ -132,6 +132,9 @@ namespace Campofinale
         private const int MaxPacketChunkSize = 0xC000;
         /// <summary>网络包头固定长度：1 字节 head 长度 + 2 字节 body 长度。</summary>
         private const int PacketHeaderSize = 3;
+        private const int ReceiveBodyTimeoutMs = 30_000;
+        private const long AutoSaveIntervalMs = 30_000;
+        private long nextAutoSaveAt = Environment.TickCount64 + AutoSaveIntervalMs;
         //Data
         public string accountId = "";
         public bool IsStoryMode => Server.config?.serverOptions?.storyModeUids?.Contains(accountId) == true;
@@ -189,6 +192,8 @@ namespace Campofinale
             }
         }
         public bool Initialized = false;
+        // Serialize commands from the local friend bar with this player's incoming packets.
+        internal readonly object PlayerInputLock = new();
 
         public Player(Socket socket)
         {
@@ -380,12 +385,13 @@ namespace Campofinale
             {
                 Initialize(); //only if no account found
             }
-            if (MissionsEnabled) missionSystem.Load();
+            missionSystem.Load();
             adventureBookManager.Load();
             sceneManager.Load();
             factoryManager.Load();
             battlePassManager.Load();
             mapMarkManager.Load();
+            ValidateEquipmentReferences();
             return (data != null);
         }
         public void LoadCharacters()
@@ -591,6 +597,12 @@ namespace Campofinale
                     content = "Campofinale PS",
                     senderName = "Team Stardust",
                     title = "Campofinale PS"
+                },
+                rewards = MissionsEnabled ? new() : new()
+                {
+                    new MailReward("item_gold", 100000),
+                    new MailReward("item_diamond", 10000),
+                    new MailReward("item_originium_recharge", 10000)
                 }
             });
             spaceshipManager.Load();
@@ -907,7 +919,7 @@ namespace Campofinale
                     byte headLength = header[0];
                     ushort bodyLength = Packet.GetUInt16(header, 1);
                     byte[] moreData = new byte[bodyLength + headLength];
-                    if (!ReceiveExactly(socket, moreData, moreData.Length))
+                    if (!ReceiveExactly(socket, moreData, moreData.Length, ReceiveBodyTimeoutMs))
                         break;
 
                     transport.DecryptPayload(moreData);
@@ -929,7 +941,16 @@ namespace Campofinale
 
                     try
                     {
-                        NotifyManager.Notify(this, (CsMsgId)packet.cmdId, packet);
+                        lock (PlayerInputLock)
+                        {
+                            NotifyManager.Notify(this, (CsMsgId)packet.cmdId, packet);
+                            long now = Environment.TickCount64;
+                            if (Initialized && now >= nextAutoSaveAt)
+                            {
+                                Save();
+                                nextAutoSaveAt = now + AutoSaveIntervalMs;
+                            }
+                        }
                     }
                     catch (Exception e)
                     {
@@ -952,17 +973,31 @@ namespace Campofinale
         /// 从 socket 中循环读取，直到读满 count 个字节（避免 TCP 粘包/半包时读不满）。
         /// 返回 false 表示连接已关闭或对端重置。
         /// </summary>
-        private static bool ReceiveExactly(Socket s, byte[] buffer, int count)
+        private static bool ReceiveExactly(Socket s, byte[] buffer, int count, int timeoutMs = 0)
         {
+            long deadline = Environment.TickCount64 + timeoutMs;
             int total = 0;
-            while (total < count)
+            int previousTimeout = timeoutMs > 0 ? s.ReceiveTimeout : 0;
+            try
             {
-                int read = s.Receive(buffer, total, count - total, SocketFlags.None);
-                if (read <= 0)
-                    return false;
-                total += read;
+                while (total < count)
+                {
+                    if (timeoutMs > 0)
+                    {
+                        long remaining = deadline - Environment.TickCount64;
+                        if (remaining <= 0) return false;
+                        s.ReceiveTimeout = (int)remaining;
+                    }
+                    int read = s.Receive(buffer, total, count - total, SocketFlags.None);
+                    if (read <= 0) return false;
+                    total += read;
+                }
+                return true;
             }
-            return true;
+            finally
+            {
+                if (timeoutMs > 0) s.ReceiveTimeout = previousTimeout;
+            }
         }
         public void Kick(CODE code, string optionalMsg = "")
         {
@@ -974,6 +1009,14 @@ namespace Campofinale
             Disconnect();
         }
         public void Disconnect()
+        {
+            lock (PlayerInputLock)
+            {
+                Commands.FriendChatInput.Close(this);
+                FinishDisconnect();
+            }
+        }
+        private void FinishDisconnect()
         {
             Server.clients.TryRemove(this.connectionId, out _);
             if (Initialized)
@@ -999,33 +1042,35 @@ namespace Campofinale
             // 关键奖励可等待基础数据写入，确保成功应答后重连能读到领取记录。
             PlayerData playerData = BuildPlayerData();
             List<Character> charSnapshot = chars.ToList();
-            List<Mail> mailSnapshot = mails.ToList();
             var playerDataSaved = waitForPlayerData
                 ? new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
                 : null;
 
-            _dbQueue.Enqueue(async () =>
+            lock (mails)
             {
-                try
+                var mailSnapshot = mails.ToArray();
+                _dbQueue.Enqueue(async () =>
                 {
-                    await DatabaseManager.db.UpsertPlayerDataAsync(playerData).ConfigureAwait(false);
-                    playerDataSaved?.TrySetResult();
-                }
-                catch (Exception error)
-                {
-                    playerDataSaved?.TrySetException(error);
-                    throw;
-                }
-                await inventoryManager.SaveAsync().ConfigureAwait(false);
-                await spaceshipManager.SaveAsync().ConfigureAwait(false);
-                await adventureBookManager.SaveAsync().ConfigureAwait(false);
-                await factoryManager.SaveAsync().ConfigureAwait(false);
-                if (MissionsEnabled)
+                    try
+                    {
+                        await DatabaseManager.db.UpsertPlayerDataAsync(playerData).ConfigureAwait(false);
+                        playerDataSaved?.TrySetResult();
+                    }
+                    catch (Exception error)
+                    {
+                        playerDataSaved?.TrySetException(error);
+                        throw;
+                    }
+                    await inventoryManager.SaveAsync().ConfigureAwait(false);
+                    await spaceshipManager.SaveAsync().ConfigureAwait(false);
+                    await adventureBookManager.SaveAsync().ConfigureAwait(false);
+                    await factoryManager.SaveAsync().ConfigureAwait(false);
                     await missionSystem.SaveAsync().ConfigureAwait(false);
-                await mapMarkManager.SaveAsync().ConfigureAwait(false);
-                await DatabaseManager.db.UpsertCharactersAsync(charSnapshot).ConfigureAwait(false);
-                await DatabaseManager.db.UpsertMailsAsync(mailSnapshot).ConfigureAwait(false);
-            });
+                    await mapMarkManager.SaveAsync().ConfigureAwait(false);
+                    await DatabaseManager.db.UpsertCharactersAsync(charSnapshot).ConfigureAwait(false);
+                    await DatabaseManager.db.UpsertMailsAsync(mailSnapshot).ConfigureAwait(false);
+                });
+            }
             // Critical reward responses must not precede their saved claim state.
             playerDataSaved?.Task.GetAwaiter().GetResult();
         }
@@ -1113,6 +1158,80 @@ namespace Campofinale
         public void SaveCharacters()
         {
             DatabaseManager.db.UpsertCharacters(chars);
+        }
+
+        public void QueueSaveCharacter(Character character) => QueueSaveCharacters(new[] { character });
+
+        public void QueueSaveCharacters(IReadOnlyList<Character> characters)
+        {
+            var snapshot = characters.ToArray();
+            _dbQueue.Enqueue(() => DatabaseManager.db.UpsertCharactersAsync(snapshot));
+        }
+
+        public void QueueSaveEquipmentItems(IReadOnlyList<Item> items)
+        {
+            var snapshot = items.ToArray();
+            _dbQueue.Enqueue(() => DatabaseManager.db.UpsertItemsAsync(snapshot));
+        }
+
+        public ulong[] DeleteMails(ulong? mailId = null)
+        {
+            lock (mails)
+            {
+                var ids = mails.Where(mail => !mailId.HasValue || mail.guid == mailId.Value)
+                    .Select(mail => mail.guid).ToArray();
+                if (ids.Length == 0) return ids;
+                mails.RemoveAll(mail => !mailId.HasValue || mail.guid == mailId.Value);
+                ulong owner = roleId;
+                _dbQueue.Enqueue(() => DatabaseManager.db.DeleteMailsAsync(owner, ids));
+                return ids;
+            }
+        }
+
+        private void ValidateEquipmentReferences()
+        {
+            var items = inventoryManager.items;
+            var changedCharacters = new List<Character>();
+            var changedWeapons = new List<Item>();
+            var attachedGems = new HashSet<ulong>();
+            foreach (var character in chars)
+            {
+                character.equipCol ??= new();
+                bool changed = false;
+                if (character.weaponGuid != 0 &&
+                    FindItemType(character.weaponGuid) != ItemValuableDepotType.Weapon)
+                {
+                    character.weaponGuid = 0;
+                    changed = true;
+                }
+                for (int slot = 0; slot < 4; slot++)
+                {
+                    if (!character.equipCol.TryGetValue(slot, out ulong guid) ||
+                        (guid != 0 && items.FindByGuid(guid) == null))
+                    {
+                        character.equipCol[slot] = 0;
+                        changed = true;
+                    }
+                }
+                if (changed) changedCharacters.Add(character);
+            }
+            foreach (var item in items.items)
+            {
+                if (item.attachGemId == 0) continue;
+                if (FindItemType(item.guid) == ItemValuableDepotType.Weapon &&
+                    FindItemType(item.attachGemId) == ItemValuableDepotType.WeaponGem &&
+                    attachedGems.Add(item.attachGemId)) continue;
+                item.attachGemId = 0;
+                changedWeapons.Add(item);
+            }
+            if (changedCharacters.Count > 0) QueueSaveCharacters(changedCharacters);
+            if (changedWeapons.Count > 0) QueueSaveEquipmentItems(changedWeapons);
+
+            ItemValuableDepotType? FindItemType(ulong guid)
+            {
+                var item = items.FindByGuid(guid);
+                return item != null && itemTable.ContainsKey(item.id) ? item.ItemType : null;
+            }
         }
 
         public void EnterDungeon(string dungeonId, CsEnterDungeon req)

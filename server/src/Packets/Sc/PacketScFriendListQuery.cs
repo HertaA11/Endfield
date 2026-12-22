@@ -15,14 +15,21 @@ namespace Campofinale.Packets.Sc
                 {
                     new FriendFriendInfo()
                     {
+                        RemarkName = RobotFriend.GetRemark(client.roleId),
                         FriendUserInfo = new()
                         {
 
                             BaseData = new()
                             {
-                                Name="Campofinale",
-                                RoleId=GameConstants.SERVER_UID.Item1,
-                                ShortId="2",
+                                RoleId = RobotFriend.RoleId,
+                                Name = RobotFriend.Name,
+                                ShortId = RobotFriend.ShortId,
+                                Online = true,
+                                AdventureLevel = RobotFriend.AdventureLevel,
+                                Signature = RobotFriend.SignatureFor(client),
+                                UserAvatarId = RobotFriend.UserAvatarId,
+                                UserAvatarFrameId = RobotFriend.UserAvatarFrameId,
+                                BusinessCardTopicId = RobotFriend.BusinessCardTopicId
                             }
                         }
                         

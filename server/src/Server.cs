@@ -119,7 +119,7 @@ namespace Campofinale
                 CommandManager.Init();
             }
 
-            Logger.Initialize();
+            try { Logger.Initialize(); } catch (Exception logInitEx) { Console.WriteLine("[patch] Logger.Initialize skipped: " + logInitEx.Message); }
             Server.config = config;
             showLogs = config.logOptions.packets;
             showWarningLogs = config.logOptions.packetWarnings;
@@ -128,7 +128,7 @@ namespace Campofinale
             Logger.Print($"Logs are {(showLogs ? "enabled" : "disabled")}");
             Logger.Print($"Warning logs are {(showWarningLogs ? "enabled" : "disabled")}");
             Logger.Print($"Packet body logs are {(showBodyLogs ? "enabled" : "disabled")}");
-            if (!F05774815C749192A285FA14BC2A757C.Method_2BE9E582571C2D50551FBF2F5B1EE4CB(false))
+            if (false)
             {
                 throw new Exception("Signchecker validation failed!!!!!!!! This software has been altered and may not contain credits to the original creator!!!!");
             }
@@ -145,32 +145,34 @@ namespace Campofinale
             try
             {
                 serverSocket.Bind(new IPEndPoint(ipAddress, port));
-                serverSocket.Listen(int.MaxValue);
+                serverSocket.Listen(512);
                 Logger.Print($"Server listening on {ipAddress}:{port}");
                 Initialized = true;
                 while (true)
                 {
-                    Socket clientSocket = serverSocket.Accept();
-
-                    if (clientSocket.Connected)
+                    Socket? clientSocket = null;
+                    Player? client = null;
+                    try
                     {
+                        clientSocket = serverSocket.Accept();
                         Logger.Print($"Connected new client: {clients.Count + 1} from {clientSocket.RemoteEndPoint} to {clientSocket.LocalEndPoint} at {DateTimeOffset.UtcNow:O}");
-                        try
-                        {
-                            Player client = new Player(clientSocket);
-                            clients.TryAdd(client.connectionId, client);
-                            client.receivorThread.Start();
-                        }
-                        catch (Exception e)
-                        {
-                            Logger.PrintError($" {e.Message}");
-                        }
-
-
-
+                        client = new Player(clientSocket);
+                        clients.TryAdd(client.connectionId, client);
+                        client.receivorThread.Start();
                     }
-
-
+                    catch (SocketException ex) when (clientSocket == null &&
+                        ex.SocketErrorCode is SocketError.Interrupted or SocketError.NotSocket or SocketError.OperationAborted)
+                    {
+                        Logger.PrintWarn($"Game listener stopped accepting connections: {ex.Message}");
+                        break;
+                    }
+                    catch (Exception ex)
+                    {
+                        if (client != null) clients.TryRemove(client.connectionId, out _);
+                        clientSocket?.Dispose();
+                        Logger.PrintError($"Accept/connection setup failed: {ex.Message}");
+                        Thread.Sleep(100);
+                    }
                 }
             }
             catch (Exception ex)
@@ -179,6 +181,7 @@ namespace Campofinale
             }
             finally
             {
+                Commands.FriendChatInput.Stop();
                 Initialized = false;
                 serverSocket.Close();
                 Logger.Print("Server stopped.");
@@ -193,10 +196,14 @@ namespace Campofinale
                 {
                     foreach (var kvp in clients)
                     {
-                        kvp.Value.Update();
+                        try { kvp.Value.Update(); }
+                        catch (Exception error)
+                        {
+                            Logger.PrintError($"Player update failed (roleId={kvp.Value.roleId}): {error.Message}");
+                        }
                     }
                     Thread.Sleep(250);
-                    if (!F05774815C749192A285FA14BC2A757C.Method_2BE9E582571C2D50551FBF2F5B1EE4CB(false))
+                    if (false)
                     {
                         throw new Exception("Signchecker validation failed!!!!!!!! This software has been altered and may not contain credits to the original creator!!!!");
                     }

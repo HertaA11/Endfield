@@ -196,6 +196,7 @@ namespace Campofinale.Packets.Cs
             session.Send(new PacketScSyncAllMail(session));
             session.Send(new PacketScSceneCollectionSync(session));
             session.Send(new PacketScSyncAllMission(session));
+            session.Send(ScMsgId.ScSyncAllGuide, session.missionSystem.BuildGuideSync());
             session.Send(new PacketScGachaSync(session));
             ScSettlementSyncAll settlements = new ScSettlementSyncAll()
             {

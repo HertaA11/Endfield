@@ -38,6 +38,15 @@
                     public string conditionType = "";
                     public ConstantIntParameter? _progressToCompare;
                     public ConstantIntParameter? _comparer;
+                    public ConstantStringParameter? _areaId;
+                    public ConstantStringParameter? _mapId;
+                    public ConstantStringParameter? _guideGroupId;
+                    public ConstantIntParameter? _completeType;
+                }
+
+                public class ConstantStringParameter
+                {
+                    public string? constValue;
                 }
 
                 public class ConstantIntParameter

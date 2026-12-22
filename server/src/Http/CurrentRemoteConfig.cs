@@ -50,7 +50,11 @@ public static class CurrentRemoteConfig
             return;
         }
 
-        string key = settings.aesKey;
+        // _ConfigAppID/_ConfigKey select different keys for CN and overseas.
+        string configuredKey = settings.aesKey;
+        string key = string.IsNullOrEmpty(configuredKey)
+            ? appId == "3" ? DispatchCN.AES_KEY : Dispatch.AES_KEY
+            : configuredKey;
         using var aes = Aes.Create();
         aes.Key = Convert.FromBase64String(key);
         aes.GenerateIV();

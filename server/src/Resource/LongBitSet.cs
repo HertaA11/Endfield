@@ -28,24 +28,10 @@ namespace Campofinale.Resource
 
         public LongBitSet(ICollection<int> values)
         {
-            int max = 0;
-            if (values.Count > 0)
-            {
-                max = values.Max();
-            }
-            InitializeWithBitCount(max);
-            try
-            {
-                foreach (var i in values)
-                {
-                    SetBit(i, true);
-                }
-            }
-            catch (Exception ex)
-            {
-                Logger.PrintWarn($"LongBitSet: failed to set bit: {ex.Message}");
-            }
-           
+            int max = values.Where(value => value >= 0).DefaultIfEmpty(-1).Max();
+            InitializeWithBitCount(checked(max + 1));
+            foreach (int value in values)
+                if (value >= 0) SetBit(value, true);
         }
 
         public LongBitSet(ulong[] bits)
@@ -68,7 +54,7 @@ namespace Campofinale.Resource
 
         public void SetBit(int bit, bool val)
         {
-            if (bit > bitCount)
+            if (bit < 0 || bit >= bitCount)
                 throw new IndexOutOfRangeException();
             int remaining = bit % 64;
             int idx = bit / 64;
@@ -85,7 +71,7 @@ namespace Campofinale.Resource
 
         public bool IsBitSet(int bit)
         {
-            if (bit > bitCount)
+            if (bit < 0 || bit >= bitCount)
                 throw new IndexOutOfRangeException();
             int remaining = bit % 64;
             int idx = bit / 64;

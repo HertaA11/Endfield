@@ -263,6 +263,7 @@ namespace Campofinale.Resource
             return itemTable[id];
         }
 
+        public static bool HasSceneNumber(int sceneNumId) => levelDataByIdNum.ContainsKey(sceneNumId);
         public static LevelScene GetLevelData(int sceneNumId)
         {
             if (levelDataByIdNum.TryGetValue(sceneNumId, out var lv))

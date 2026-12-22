@@ -2,6 +2,8 @@ using Campofinale.Database;
 using Campofinale.Protocol;
 using Campofinale.Resource;
 using Campofinale.Resource.Json;
+using Newtonsoft.Json.Linq;
+using System.Globalization;
 
 namespace Campofinale.Game.MissionSys;
 
@@ -11,6 +13,8 @@ public class MissionSystem
     public List<GameMission> missions = new();
     public List<GameQuest> quests = new();
     public string curMission = "e0m0";
+    public List<string> completedGuideGroups = new();
+    public List<string> completedKeySteps = new();
 
     public MissionSystem(Player owner) { this.owner = owner; }
 
@@ -107,6 +111,8 @@ public class MissionSystem
     // Dynamic expressions are deliberately left to the real server event logic.
     private static bool IsComplete(MissionRuntimeAsset.QuestInfo.QuestObjective.ObjectiveCond condition, int value)
     {
+        if (IsConditionType(condition, "ReachDestination") || IsConditionType(condition, "CheckGuideGroupComplete"))
+            return value >= 1;
         if (condition._progressToCompare?.constValue is not int target
             || condition._comparer?.constValue is not int comparison)
             return false;
@@ -133,14 +139,17 @@ public class MissionSystem
         quests = quests.Select(quest => new GameQuest(quest.questId, quest.state)
         {
             objectiveValues = new Dictionary<string, int>(quest.objectiveValues, StringComparer.Ordinal)
-        }).ToList()
+        }).ToList(),
+        completedGuideGroups = completedGuideGroups.ToList(),
+        completedKeySteps = completedKeySteps.ToList()
     };
 
     public void Save()
     {
-        if (owner.MissionsEnabled) DatabaseManager.db.UpsertMissionData(Snapshot());
+        if (owner.MissionsEnabled || completedGuideGroups.Count > 0 || completedKeySteps.Count > 0)
+            DatabaseManager.db.UpsertMissionData(Snapshot());
     }
-    public Task SaveAsync() => owner.MissionsEnabled
+    public Task SaveAsync() => owner.MissionsEnabled || completedGuideGroups.Count > 0 || completedKeySteps.Count > 0
         ? DatabaseManager.db.UpsertMissionDataAsync(Snapshot()) : Task.CompletedTask;
 
     public void Load()
@@ -155,6 +164,8 @@ public class MissionSystem
             foreach (var mission in missions)
                 mission.variables ??= new(StringComparer.Ordinal);
             curMission = data.curMission ?? "";
+            completedGuideGroups = NormalizeGuideIds(data.completedGuideGroups);
+            completedKeySteps = NormalizeGuideIds(data.completedKeySteps);
             if (!string.IsNullOrEmpty(curMission) && !CanTrack(curMission)) curMission = "";
         }
         EnsureInitialized();
@@ -167,6 +178,146 @@ public class MissionSystem
         AddMission(initialMissionId, MissionState.Processing);
         curMission = initialMissionId;
         Save();
+    }
+
+    // Keep the package's real e0m0 opening and dependency graph when importing
+    // the reference bootstrap API. A lexical first-quest fallback skips branches.
+    public void EnsureBootstrap() => EnsureInitialized();
+
+    public bool AcceptMission(string id, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled) return false;
+        var mission = missions.Find(entry => entry.missionId == id);
+        var data = GetMissionData(id);
+        if (mission == null || data == null || mission.state != MissionState.Available) return false;
+        mission.state = MissionState.Processing;
+        curMission = id;
+        var activated = ActivateReadyQuests(data);
+        Save();
+        owner.Send(ScMsgId.ScMissionStateUpdate, new ScMissionStateUpdate
+        {
+            MissionId = id, MissionState = (int)mission.state, SucceedId = -1
+        }, sequence);
+        foreach (var quest in activated) NotifyQuest(quest, data.questDic[quest.questId]);
+        owner.Send(ScMsgId.ScTrackMissionChange, new ScTrackMissionChange { MissionId = id });
+        return true;
+    }
+
+    public bool FailMission(string id, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled) return false;
+        var mission = missions.Find(entry => entry.missionId == id);
+        var data = GetMissionData(id);
+        if (mission == null || data == null || mission.state != MissionState.Processing) return false;
+        mission.state = MissionState.Failed;
+        if (curMission == id) curMission = "";
+        foreach (var quest in quests.Where(quest => data.questDic.ContainsKey(quest.questId)
+            && quest.state == QuestState.Processing))
+            quest.state = QuestState.Failed;
+        Save();
+        owner.Send(ScMsgId.ScMissionStateUpdate, new ScMissionStateUpdate
+        {
+            MissionId = id, MissionState = (int)mission.state, SucceedId = data.onMissionFailedId
+        }, sequence);
+        owner.Send(ScMsgId.ScTrackMissionChange, new ScTrackMissionChange { MissionId = curMission });
+        return true;
+    }
+
+    private static bool IsConditionType(MissionRuntimeAsset.QuestInfo.QuestObjective.ObjectiveCond condition, string name) =>
+        condition.conditionType?.StartsWith("Beyond.Gameplay." + name + ",", StringComparison.Ordinal) == true;
+
+    // The reference increments an arbitrary tracked objective for every trigger.
+    // Only a matching configured destination, backed by the server position, is
+    // enough evidence to advance here; server placeholders stay server-owned.
+    public bool AdvanceTrackedQuestStep(string missionId, string sceneName, string areaId, ulong sequence = 0)
+    {
+        if (!owner.MissionsEnabled || missionId != curMission || string.IsNullOrWhiteSpace(areaId)) return false;
+        var mission = missions.Find(entry => entry.missionId == missionId && entry.state == MissionState.Processing);
+        var data = GetMissionData(missionId);
+        var scene = ResourceManager.GetLevelData(owner.curSceneNumId);
+        if (mission == null || data == null || scene == null || scene.id != sceneName
+            || !IsInsideMissionArea(areaId)) return false;
+        foreach (var quest in quests.Where(quest => quest.state == QuestState.Processing
+            && data.questDic.ContainsKey(quest.questId)).OrderBy(quest => data.questDic[quest.questId].flowIndex))
+        {
+            var objective = data.questDic[quest.questId].objectiveList.FirstOrDefault(objective =>
+                objective.condition != null && IsConditionType(objective.condition, "ReachDestination")
+                && objective.condition._mapId?.constValue == sceneName
+                && objective.condition._areaId?.constValue == areaId);
+            if (objective != null)
+                return SetServerObjectiveValue(quest.questId, objective.condition.uniqueId, 1, sequence);
+        }
+        return false;
+    }
+
+    private bool IsInsideMissionArea(string areaId)
+    {
+        if (owner.position == null || !float.IsFinite(owner.position.x) || !float.IsFinite(owner.position.y)
+            || !float.IsFinite(owner.position.z) || ResourceManager.missionAreaTable?.m_areas == null
+            || !ResourceManager.missionAreaTable.m_areas.TryGetValue(owner.curSceneNumId.ToString(CultureInfo.InvariantCulture), out var areas)
+            || !areas.TryGetValue(areaId, out var raw) || raw == null) return false;
+        var shape = (raw as JToken ?? JToken.FromObject(raw))["shape"];
+        var center = shape?["position"];
+        if (center == null) return false;
+        float dx = owner.position.x - ((float?)center["x"] ?? 0);
+        float dy = owner.position.y - ((float?)center["y"] ?? 0);
+        float dz = owner.position.z - ((float?)center["z"] ?? 0);
+        const float tolerance = 2f;
+        if ((int?)shape?["type"] == 2)
+        {
+            float radius = (float?)shape?["radius"] ?? 0;
+            return float.IsFinite(radius) && radius > 0 && dx * dx + dy * dy + dz * dz <= (radius + tolerance) * (radius + tolerance);
+        }
+        if ((int?)shape?["type"] != 1 || shape?["size"] is not JToken size) return false;
+        var angles = shape["eulerAngles"];
+        // Only yaw-rotated boxes have a supported authoritative geometry here.
+        if (Math.Abs((float?)angles?["x"] ?? 0) > .01f || Math.Abs((float?)angles?["z"] ?? 0) > .01f) return false;
+        float yaw = ((float?)angles?["y"] ?? 0) * MathF.PI / 180f;
+        float localX = dx * MathF.Cos(yaw) - dz * MathF.Sin(yaw);
+        float localZ = dx * MathF.Sin(yaw) + dz * MathF.Cos(yaw);
+        return Math.Abs(localX) <= ((float?)size["x"] ?? 0) / 2 + tolerance
+            && Math.Abs(dy) <= ((float?)size["y"] ?? 0) / 2 + tolerance
+            && Math.Abs(localZ) <= ((float?)size["z"] ?? 0) / 2 + tolerance;
+    }
+
+    private static bool IsGuideId(string? id) => !string.IsNullOrWhiteSpace(id) && id.Length <= 256
+        && !id.Any(character => char.IsControl(character) || char.IsWhiteSpace(character));
+
+    private static List<string> NormalizeGuideIds(IEnumerable<string>? ids) => (ids ?? Enumerable.Empty<string>())
+        .Where(IsGuideId).Distinct(StringComparer.Ordinal).OrderBy(id => id, StringComparer.Ordinal).Take(4096).ToList();
+
+    public bool MarkGuideGroupCompleted(string id, bool keyStep = false, ulong sequence = 0)
+    {
+        if (!IsGuideId(id)) return false;
+        var list = keyStep ? completedKeySteps : completedGuideGroups;
+        if (!list.Contains(id, StringComparer.Ordinal))
+        {
+            if (list.Count >= 4096) return false;
+            list.Add(id);
+            list.Sort(StringComparer.Ordinal);
+            Save();
+        }
+        if (!owner.MissionsEnabled) return true;
+        foreach (var quest in quests.Where(quest => quest.state == QuestState.Processing).ToList())
+        {
+            var data = GetQuestData(quest.questId);
+            if (data == null) continue;
+            foreach (var objective in data.objectiveList.Where(objective => objective.condition != null
+                && IsConditionType(objective.condition, "CheckGuideGroupComplete")
+                && objective.condition._guideGroupId?.constValue == id
+                && objective.condition._completeType?.constValue == (keyStep ? 1 : 0)).ToList())
+                SetServerObjectiveValue(quest.questId, objective.condition.uniqueId, 1, sequence);
+        }
+        return true;
+    }
+
+    public ScSyncAllGuide BuildGuideSync()
+    {
+        var sync = new ScSyncAllGuide();
+        foreach (var id in NormalizeGuideIds(completedGuideGroups))
+            sync.GuideGroupList.Add(new GuideGroupInfo { GuideGroupId = id, GuideState = (int)GuideState.Completed });
+        sync.CompletedRepeatAcceptGuideGroupList.AddRange(NormalizeGuideIds(completedKeySteps));
+        return sync;
     }
 
     public void AddMission(string id, MissionState state = MissionState.Available, bool notify = false)
@@ -316,7 +467,9 @@ public class MissionSystem
             // These placeholders are advanced by real server script events,
             // never by accepting an arbitrary client-supplied completion value.
             if (string.IsNullOrEmpty(condition.conditionType)
-                || condition.conditionType.Contains("GameConditionServerPlaceHolder", StringComparison.Ordinal))
+                || condition.conditionType.Contains("GameConditionServerPlaceHolder", StringComparison.Ordinal)
+                || IsConditionType(condition, "ReachDestination")
+                || IsConditionType(condition, "CheckGuideGroupComplete"))
                 return false;
             long value = operation.IsAdd
                 ? (long)next.GetValueOrDefault(operation.ConditionId) + operation.Value

@@ -6,18 +6,12 @@ namespace Campofinale.Packets.Sc
 {
     public class PacketCharSkillLevelUp : Packet
     {
-        public PacketCharSkillLevelUp(Character character, CsCharSkillLevelUp req)
+        public PacketCharSkillLevelUp(Character character, SkillLevelInfo levelInfo)
         {
             ScCharSkillLevelUp skillLevelUp = new()
             {
                 CharObjId = character.guid,
-                LevelInfo = new SkillLevelInfo()
-                {
-                    SkillId = req.SkillId,
-                    SkillLevel = character.GetSkillMaxLevel(),
-                    SkillMaxLevel = character.GetSkillMaxLevel(),
-                    SkillEnhancedLevel = 3,
-                },
+                LevelInfo = levelInfo,
             };
             SetData(ScMsgId.ScCharSkillLevelUp, skillLevelUp);
         }

@@ -29,6 +29,7 @@ namespace Campofinale.Game
                     AddValue(BitsetType.LevelHaveBeen, player.curSceneNumId);
                 return;
             }
+            RepairLegacyInteractiveActivations();
             UnlockLevelBitset();
             UnlockCharBitset();
             UnlockUserProfileBitset();
@@ -62,6 +63,15 @@ namespace Campofinale.Game
             }
         }
 
+        public void ClearValues(BitsetType type)
+        {
+            int id = (int)type;
+            if (bitsets.TryGetValue(id, out var values))
+                values.Clear();
+            else
+                bitsets[id] = new List<int>();
+        }
+
         private void UnlockLevelBitset()
         {
             List<ulong> hardcodedLevelHaveBeen = new()
@@ -83,6 +93,7 @@ namespace Campofinale.Game
                 if (v.isSeamless)
                 {
                     AddValue(BitsetType.LevelHaveBeen, v.idNum);
+                    AddValue(BitsetType.LevelMapFirstView, v.idNum);
                 }
                 
 
@@ -100,13 +111,18 @@ namespace Campofinale.Game
             }
            
 
-            foreach (var v in levelShortIdTable.Values)
-            {
-                foreach (int vl in v.ids.Values)
-                {
-                    AddValue(BitsetType.InteractiveActive, vl);
-                }
-            }
+        }
+
+        private void RepairLegacyInteractiveActivations()
+        {
+            var active = bitsets[(int)BitsetType.InteractiveActive];
+            var configuredIds = GetAllShortIds().ToHashSet();
+            if (configuredIds.Count == 0 || !configuredIds.IsSubsetOf(active)) return;
+
+            // Older free-mode logins filled this entire set. Only actual interactions
+            // populated the companion state bitset.
+            var interacted = bitsets[(int)BitsetType.InteractiveTwoState].ToHashSet();
+            active.RemoveAll(id => configuredIds.Contains(id) && !interacted.Contains(id));
         }
 
         private void UnlockCharBitset()

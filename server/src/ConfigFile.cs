@@ -8,6 +8,9 @@
         public ServerOptions serverOptions = new();
         public LogSettings logOptions = new();
         public ResourcePathsSettings resourcePaths = new();
+        public EntityVisibilitySettings entityVisibility = new();
+        public RobotFriendSettings robotFriend = new();
+        public GmCommandSettings gmCommand = new();
     }
     public class ServerOptions
     {
@@ -33,10 +36,30 @@
         public List<string> disabledActivityIds = new();
         /// <summary>Dedicated local account UIDs that use a fresh story progression instead of free testing.</summary>
         public List<string> storyModeUids = new();
+        /// <summary>Exact account UIDs permitted to run enabled in-game commands over loopback.</summary>
+        public List<string> inGameCommandUids = new();
         public ServerOptions()
         {
         }
 
+    }
+    public class RobotFriendSettings
+    {
+        public bool chatCommandsEnabled = false;
+        public bool echoUnknownMessages = true;
+        /// <summary>Maps a client preset-text NumId to a server command.</summary>
+        public Dictionary<string, RobotFriendCommandEntry> presetTextCommands = new();
+    }
+    public class RobotFriendCommandEntry
+    {
+        public string command = "";
+        public string[] args = Array.Empty<string>();
+        /// <summary>Reply preset-text NumId. Zero reuses the incoming NumId.</summary>
+        public int replyNumId = 0;
+    }
+    public class GmCommandSettings
+    {
+        public bool enabled = false;
     }
     public class LogSettings
     {
@@ -69,7 +92,7 @@
         public string accessAddress = "127.0.0.1";
         public int accessPort = 5000;
         public string emailFormat = "@campofinale.ps";
-        /// <summary>Base64 dispatch key. Generated on first start when unset.</summary>
+        /// <summary>远端配置响应的 AES-CBC 密钥（Base64）。留空则使用代码内置默认值。</summary>
         public string aesKey = "";
         public DispatchServerSettings()
         {

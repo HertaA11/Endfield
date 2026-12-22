@@ -26,11 +26,13 @@ namespace Campofinale.Packets.Cs
                     case SpInteractiveOpType.SetState:
                         // Only record state in bitset if this interactive has a shortId mapping
                         // Not all interactive objects need persistent state tracking (e.g. dynamic/temporary objects)
-                        if (ResourceManager.levelShortIdTable[scene.id].ids.ContainsKey((long)entity.guid))
+                        if (entity is EntityInteractive && scene.id != null
+                            && ResourceManager.levelShortIdTable.TryGetValue(scene.id, out var shortIds)
+                            && shortIds.ids.TryGetValue((long)entity.guid, out int shortId) && shortId > 0)
                         {
-                            long shortId = ResourceManager.levelShortIdTable[scene.id].ids[(long)entity.guid];
-                            session.bitsetManager.AddValue(BitsetType.InteractiveTwoState, (int)shortId);
-                            session.bitsetManager.AddValue(BitsetType.InteractiveActive, (int)shortId);
+                            session.bitsetManager.AddValue(BitsetType.InteractiveTwoState, shortId);
+                            session.bitsetManager.AddValue(BitsetType.InteractiveActive, shortId);
+                            session.Save(waitForPlayerData: true);
                         }
                         break;
 

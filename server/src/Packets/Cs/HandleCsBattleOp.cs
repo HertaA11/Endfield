@@ -59,16 +59,34 @@ namespace Campofinale.Packets.Cs
 
         private static void OnEntityDie(Player session, BattleEntityDieOpData data)
         {
-            if (session.sceneManager.GetEntity(data.EntityInstId) != null)
+            if (data == null || session.sceneLoadState != Player.SceneLoadState.OK) return;
+
+            Entity entity = session.sceneManager.GetEntity(data.EntityInstId);
+            if (entity == null) return;
+
+            if (entity is EntityCharacter)
             {
-                if (Server.config.logOptions.debugPrint)
+                if (data.SceneNumId != 0 && data.SceneNumId != session.curSceneNumId) return;
+                Character character = session.GetCharacter(entity.guid);
+                if (character?.curHp > 0)
                 {
-                    Logger.PrintWarn("Killed entity with guid: " + data.EntityInstId);
+                    character.curHp = 0;
+                    session.Send(ScMsgId.ScCharSyncStatus, new ScCharSyncStatus
+                    {
+                        Objid = character.guid,
+                        IsDead = true,
+                        BattleInfo = new() { Hp = 0, Ultimatesp = character.ultimateSp }
+                    });
                 }
-                session.sceneManager.KillEntity(data.EntityInstId);
+                return;
             }
 
-
+            if (data.SceneNumId != 0 && data.SceneNumId != entity.sceneNumId) return;
+            if (Server.config.logOptions.debugPrint)
+            {
+                Logger.PrintWarn("Killed entity with guid: " + data.EntityInstId);
+            }
+            session.sceneManager.KillEntity(data.EntityInstId);
         }
 
         private static void OnTriggerAction(Player session, BattleTriggerActionOpData data)
@@ -143,6 +161,7 @@ namespace Campofinale.Packets.Cs
                         Ultimatesp = character.ultimateSp
                     },
                     Objid = character.guid,
+                    IsDead = character.curHp < 1,
 
                 };
 
@@ -168,6 +187,7 @@ namespace Campofinale.Packets.Cs
                         Ultimatesp = character.ultimateSp
                     },
                     Objid = character.guid,
+                    IsDead = character.curHp < 1,
                 };
                 session.Send(ScMsgId.ScCharSyncStatus, s);
             }
@@ -203,6 +223,7 @@ namespace Campofinale.Packets.Cs
                         Ultimatesp = character.ultimateSp
                     },
                     Objid = character.guid,
+                    IsDead = character.curHp < 1,
                 };
                 session.Send(ScMsgId.ScCharSyncStatus, s);
             }

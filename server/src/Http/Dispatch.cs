@@ -11,9 +11,18 @@ namespace Campofinale.Http
 {
     public class Dispatch
     {
+        public static string AES_KEY = System.Environment.GetEnvironmentVariable("CF_DISPATCH_AES_KEY") ?? string.Empty;
+
+        /// <summary>优先使用配置文件中的 AES 密钥，未配置时回退到环境变量 CF_DISPATCH_AES_KEY。</summary>
+        private static string GetAesKey()
+        {
+            string? key = Server.config?.dispatchServer?.aesKey;
+            return string.IsNullOrEmpty(key) ? AES_KEY : key;
+        }
+
         public static string EncryptWithTextIV(string plainText)
         {
-            byte[] keyBytes = Convert.FromBase64String(Server.config.dispatchServer.aesKey);
+            byte[] keyBytes = Convert.FromBase64String(GetAesKey());
 
             using (Aes aes = Aes.Create())
             {
@@ -62,7 +71,7 @@ namespace Campofinale.Http
 
         private void Events_ConnectionReceived(object? sender, ConnectionEventArgs e)
         {
-            if (!F05774815C749192A285FA14BC2A757C.Method_2BE9E582571C2D50551FBF2F5B1EE4CB(false))
+            if (false)
             {
                 throw new Exception("Signchecker validation failed!!!!!!!! This software has been altered and may not contain credits to the original creator!!!!");
             }

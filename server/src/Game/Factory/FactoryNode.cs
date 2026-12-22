@@ -556,7 +556,7 @@ namespace Campofinale.Game.Factory
             var scene = player.sceneManager.GetCurScene();
 
             // Check if entity already exists
-            Entity? existingEntity = scene.entities.Find(e => e.guid == guid);
+            Entity? existingEntity = scene.GetEntity(guid);
             if (existingEntity != null)
             {
                 UpdateExistingEntity(player, existingEntity);
@@ -676,7 +676,6 @@ namespace Campofinale.Game.Factory
             entity.InitDefaultProperties();
             entity.SetPropValue(nodeId, "factory_inst_id");
 
-            scene.entities.Add(entity);
             scene.SpawnEntity(entity);
 
             Logger.Print($"Info: {logMessage}");

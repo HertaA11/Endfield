@@ -114,13 +114,13 @@ namespace Campofinale.Http
         {
             string requestToken = ctx.Request.Query.Elements["token"];
             Account account = DatabaseManager.db.GetAccountByToken(requestToken);
-            string resp = "{\"data\":{\"hgId\":\"1799321925\",\"email\":\"dispatch@endfield.ps\",\"realEmail\":\"dispatch@endfield.ps\",\"isLatestUserAgreement\":true,\"nickName\":\"Campofinale\"},\"msg\":\"OK\",\"status\":0,\"type\":1}";
+            string resp = "{\"data\":{\"hgId\":\"0\",\"email\":\"sample@example.invalid\",\"realEmail\":\"sample@example.invalid\",\"isLatestUserAgreement\":true,\"nickName\":\"Campofinale\"},\"msg\":\"OK\",\"status\":0,\"type\":1}";
             if (account != null)
             {
                 /*
-                 * {"data":{"hgId":"**********","phone":"153****5243","email":null,"identityNum":"5002**********1619","identityName":"金*","isMinor":false,"isLatestUserAgreement":true},"msg":"OK","status":0,"type":"A"}
+                 * {"data":{"hgId":"**********","phone":"***********","email":null,"identityNum":"******************","identityName":"**","isMinor":false,"isLatestUserAgreement":true},"msg":"OK","status":0,"type":"A"}
                  */
-                resp = "{\"data\":{\"phone\":\"153****5243\", \"identityNum\": \"5002**********1619\",\"identityName\":\"金*\",\"isMinor\":false,\"hgId\":\"" + account.id + "\",\"email\":\"" + account.username + Server.config.dispatchServer.emailFormat + "\",\"realEmail\":\"" + account.username + Server.config.dispatchServer.emailFormat + "\",\"isLatestUserAgreement\":true,\"nickName\":\"" + account.username + "\"},\"msg\":\"OK\",\"status\":0,\"type\":\"A\"}";
+                resp = "{\"data\":{\"phone\":\"***********\", \"identityNum\": \"******************\",\"identityName\":\"**\",\"isMinor\":false,\"hgId\":\"" + account.id + "\",\"email\":\"" + account.username + Server.config.dispatchServer.emailFormat + "\",\"realEmail\":\"" + account.username + Server.config.dispatchServer.emailFormat + "\",\"isLatestUserAgreement\":true,\"nickName\":\"" + account.username + "\"},\"msg\":\"OK\",\"status\":0,\"type\":\"A\"}";
             }
             else
             {
@@ -160,6 +160,53 @@ namespace Campofinale.Http
         }
 
 
+        /*[StaticRoute(HttpServerLite.HttpMethod.POST, "/user/oauth2/v2/grant")]
+        public static async Task account_ugrant_old(HttpContext ctx)
+        {
+            string requestBody = ctx.Request.DataAsString;
+
+            GrantReqData grant = Newtonsoft.Json.JsonConvert.DeserializeObject<GrantReqData>(requestBody);
+            Account account = DatabaseManager.db.GetAccountByToken(grant.token);
+            string resp = "{\"msg\": \"Error\",  \"status\": 2,  \"type\": \"A\"}";
+            if (account != null)
+            {
+                resp = "{\"data\": {  \"uid\": \"" + account.id + "\",  \"code\": \"" + DatabaseManager.db.GrantCode(account) + "\"  },  \"msg\": \"OK\",  \"status\": 0,  \"type\": \"A\"}";
+                if(grant.appCode== "2289f1dd2b923c53")
+                {
+                    var url = "https://as.hypergryph.com/user/oauth2/v2/grant";
+
+                    var b = new
+                    {
+                        appCode = "2289f1dd2b923c53",
+                        encodeNonce = grant.encodeNonce,
+                        token = System.Environment.GetEnvironmentVariable("CF_LEGACY_SDK_TOKEN") ?? string.Empty,
+                        type = 1
+                    };
+
+                    var json = JsonSerializer.Serialize(b);
+
+                    var handler = new HttpClientHandler
+                    {
+                        UseProxy = false,
+                    };
+
+                    using var client = new HttpClient(handler);
+                    var content = new StringContent(json, Encoding.UTF8, "application/json");
+
+                    var response = await client.PostAsync(url, content);
+                    var responseString = await response.Content.ReadAsStringAsync();
+                    Logger.Print(responseString);
+                    GrantRspOff rsp = JsonSerializer.Deserialize<GrantRspOff>(responseString);
+                    resp = "{    \"data\": {        \"token\": \"" + DatabaseManager.db.GrantCode(account) + "\",        \"hgId\": \"" + account.id + "\",        \"encodeSign\": \""+ rsp.data.encodeSign + "\"    },    \"msg\": \"OK\",    \"status\": 0,    \"type\": \"A\"}";
+                }
+            }
+
+            ctx.Response.StatusCode = 200;
+
+            ctx.Response.ContentType = "application/json";
+
+            await ctx.Response.SendAsync(resp);
+        }*/
         [StaticRoute(HttpServerLite.HttpMethod.POST, "/user/oauth2/v2/grant")]
         public static async Task account_ugrant(HttpContext ctx)
         {

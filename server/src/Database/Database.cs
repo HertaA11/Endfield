@@ -64,6 +64,8 @@ namespace Campofinale.Database
         public List<GameMission> missions = new();
         public List<GameQuest> quests = new();
         public string curMission = "e0m0";
+        public List<string> completedGuideGroups = new();
+        public List<string> completedKeySteps = new();
     }
     [BsonIgnoreExtraElements]
     public class MapMarkData
@@ -401,6 +403,14 @@ namespace Campofinale.Database
                 collection.BulkWrite(models);
             }
         }
+        public Task DeleteMailsAsync(ulong roleId, IReadOnlyList<ulong> mailIds)
+        {
+            if (mailIds.Count == 0) return Task.CompletedTask;
+            var filter = Builders<Mail>.Filter.Eq(mail => mail.owner, roleId)
+                & Builders<Mail>.Filter.In(mail => mail.guid, mailIds);
+            return _database.GetCollection<Mail>("mails").DeleteManyAsync(filter);
+        }
+
         public void UpsertFactoryData(FactoryData item)
         {
             var collection = _database.GetCollection<FactoryData>("factory");

@@ -33,6 +33,7 @@ namespace Campofinale.Game.Char
         public List<string> factoryNodes = new();
         public Dictionary<int, ulong> equipCol = new() { { 0, 0 }, { 1, 0 }, { 2, 0 }, { 3, 0 } };
         public int favorability = 0;
+        public Dictionary<string, int>? skillLevels = new();
 
         // 属性计算结果缓存：仅当 level/breakNode/weaponGuid/equipCol 变化时重算
         [BsonIgnore]
@@ -243,6 +244,10 @@ namespace Campofinale.Game.Char
         }
         public SceneCharacter ToSceneProto()
         {
+            string normalAttackGroupId = GetSkillGroupId(0);
+            string normalSkillGroupId = GetSkillGroupId(1);
+            string ultimateSkillGroupId = GetSkillGroupId(2);
+            string comboSkillGroupId = GetSkillGroupId(3);
             SceneCharacter proto = new SceneCharacter()
             {
                 Level = level,
@@ -261,12 +266,12 @@ namespace Campofinale.Game.Char
 
                                         },
                                         InstId=GetOwner().random.Next(),
-                                        Level=GetSkillMaxLevel(),
+                                        Level=GetSkillLevel(normalAttackGroupId),
                                         Source=BattleSkillSource.Default,
                                         PotentialLv=GetSkillMaxLevel(),
                                         SkillId = new()
                                         {
-                                            StrId=id+"_NormalAttack",
+                                            StrId=normalAttackGroupId,
                                         }
 
                                     },
@@ -277,12 +282,12 @@ namespace Campofinale.Game.Char
 
                                         },
                                         InstId=GetOwner().random.Next(),
-                                        Level=GetSkillMaxLevel(),
+                                        Level=GetSkillLevel(normalSkillGroupId),
                                         Source=BattleSkillSource.Default,
                                         PotentialLv=GetSkillMaxLevel(),
                                         SkillId = new()
                                         {
-                                            StrId=id+"_NormalSkill"
+                                            StrId=normalSkillGroupId
                                         },
                                     },
                                     new ServerSkill()
@@ -292,13 +297,13 @@ namespace Campofinale.Game.Char
 
                                         },
                                         InstId=GetOwner().random.Next(),
-                                        Level=GetSkillMaxLevel(),
+                                        Level=GetSkillLevel(comboSkillGroupId),
                                         Source=BattleSkillSource.Default,
                                         PotentialLv=GetSkillMaxLevel(),
 
                                         SkillId = new()
                                         {
-                                            StrId=id+"_ComboSkill",
+                                            StrId=comboSkillGroupId,
                                         }
                                     },
                                     new ServerSkill()
@@ -308,13 +313,13 @@ namespace Campofinale.Game.Char
 
                                         },
                                         InstId=GetOwner().random.Next(),
-                                        Level=GetSkillMaxLevel(),
+                                        Level=GetSkillLevel(ultimateSkillGroupId),
                                         Source=BattleSkillSource.Default,
                                         PotentialLv=GetSkillMaxLevel(),
 
                                         SkillId = new()
                                         {
-                                            StrId=id+"_UltimateSkill",
+                                            StrId=ultimateSkillGroupId,
                                         }
                                     }
                                 }
@@ -378,7 +383,7 @@ namespace Campofinale.Game.Char
                 // Find skillGroupId by skillGroupType
                 foreach (var skillGroup in charGrowthData.skillGroupMap.Values)
                 {
-                    if (skillGroup.skillGroupType == skillGroupType)
+                    if (skillGroup.skillGroupType == skillGroupType && !string.IsNullOrEmpty(skillGroup.skillGroupId))
                     {
                         return skillGroup.skillGroupId;
                     }
@@ -396,6 +401,57 @@ namespace Campofinale.Game.Char
             };
         }
 
+        private string? FindUpgradeableSkillGroupId(string skillId)
+        {
+            if (string.IsNullOrWhiteSpace(skillId))
+                return null;
+
+            ResourceManager.charGrowthTable.TryGetValue(id, out var growth);
+            for (int type = 0; type <= 3; type++)
+            {
+                string groupId = GetSkillGroupId(type);
+                if (groupId == skillId)
+                    return groupId;
+                if (growth?.skillGroupMap?.TryGetValue(groupId, out var group) == true
+                    && group.skillIdList?.Contains(skillId) == true)
+                    return groupId;
+            }
+            return null;
+        }
+
+        public int GetSkillLevel(string skillGroupId)
+        {
+            return skillLevels?.TryGetValue(skillGroupId, out int level) == true
+                ? Math.Clamp(level, 1, GetSkillMaxLevel())
+                : 1;
+        }
+
+        public (SkillLevelInfo? LevelInfo, bool Changed) RaiseSkillLevel(string skillId)
+        {
+            string? groupId = FindUpgradeableSkillGroupId(skillId);
+            if (groupId == null)
+                return (null, false);
+
+            SkillLevelInfo levelInfo = BuildSkillLevelInfo(groupId);
+            if (levelInfo.SkillLevel >= levelInfo.SkillMaxLevel)
+                return (levelInfo, false);
+
+            skillLevels ??= new();
+            skillLevels[groupId] = ++levelInfo.SkillLevel;
+            return (levelInfo, true);
+        }
+
+        private SkillLevelInfo BuildSkillLevelInfo(string groupId)
+        {
+            return new SkillLevelInfo
+            {
+                SkillId = groupId,
+                SkillLevel = GetSkillLevel(groupId),
+                SkillMaxLevel = GetSkillMaxLevel(),
+                SkillEnhancedLevel = 0
+            };
+        }
+
         /// <summary>
         /// Creates SkillInfo with correct skillGroupId from CharGrowthTable.
         /// </summary>
@@ -406,8 +462,6 @@ namespace Campofinale.Game.Char
             string ultimateSkillGroupId = GetSkillGroupId(2);
             string comboSkillGroupId = GetSkillGroupId(3);
 
-            int skillMaxLevel = GetSkillMaxLevel();
-
             var skillInfo = new SkillInfo()
             {
                 NormalSkill = normalSkillGroupId,
@@ -416,34 +470,10 @@ namespace Campofinale.Game.Char
                 DispNormalAttackSkill = normalAttackGroupId,
                 LevelInfo =
                 {
-                    new SkillLevelInfo()
-                    {
-                        SkillId = comboSkillGroupId,
-                        SkillLevel = skillMaxLevel,
-                        SkillMaxLevel = skillMaxLevel,
-                        SkillEnhancedLevel = 0
-                    },
-                    new SkillLevelInfo()
-                    {
-                        SkillId = ultimateSkillGroupId,
-                        SkillLevel = skillMaxLevel,
-                        SkillMaxLevel = skillMaxLevel,
-                        SkillEnhancedLevel = 0
-                    },
-                    new SkillLevelInfo()
-                    {
-                        SkillId = normalSkillGroupId,
-                        SkillLevel = skillMaxLevel,
-                        SkillMaxLevel = skillMaxLevel,
-                        SkillEnhancedLevel = 0
-                    },
-                    new SkillLevelInfo()
-                    {
-                        SkillId = normalAttackGroupId,
-                        SkillLevel = skillMaxLevel,
-                        SkillMaxLevel = skillMaxLevel,
-                        SkillEnhancedLevel = 0
-                    },
+                    BuildSkillLevelInfo(comboSkillGroupId),
+                    BuildSkillLevelInfo(ultimateSkillGroupId),
+                    BuildSkillLevelInfo(normalSkillGroupId),
+                    BuildSkillLevelInfo(normalAttackGroupId),
                 }
             };
             return skillInfo;

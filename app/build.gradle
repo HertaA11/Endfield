@@ -1,0 +1,51 @@
+plugins { id 'com.android.application' }
+
+def ciBuildNumber = System.getenv('GITHUB_RUN_NUMBER')
+def appVersionCode = ciBuildNumber == null ? 2 : ciBuildNumber.toInteger()
+
+android {
+    namespace 'com.herta.endfield'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.herta.endfield"
+        minSdk 26
+        targetSdk 36
+        versionCode appVersionCode
+        versionName "1.0.${appVersionCode}"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    aaptOptions {
+        noCompress 'bin', 'jar', 'tar', 'tgz', 'xz'
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('keystore.jks')
+            storePassword 'astaps123'
+            keyAlias 'astaps'
+            keyPassword 'astaps123'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    packagingOptions {
+        jniLibs { useLegacyPackaging = true }
+    }
+}

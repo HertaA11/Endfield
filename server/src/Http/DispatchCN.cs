@@ -10,10 +10,11 @@ namespace Campofinale.Http
 {
     internal class DispatchCN
     {
+        public static string AES_KEY = System.Environment.GetEnvironmentVariable("CF_DISPATCH_CN_AES_KEY") ?? string.Empty;
         public static string EncryptWithTextIV(string plainText)
         {
             // Decodifica la chiave Base64
-            byte[] keyBytes = Convert.FromBase64String(Server.config.dispatchServer.aesKey);
+            byte[] keyBytes = Convert.FromBase64String(AES_KEY);
 
             using (Aes aes = Aes.Create())
             {

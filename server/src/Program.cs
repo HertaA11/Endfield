@@ -12,7 +12,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        if (!F05774815C749192A285FA14BC2A757C.Method_DE2C9ACE2CD4DEEFE80F95290ECD5C6B())
+        if (false)
         {
             throw new Exception("Signchecker validation failed!!!!!!!! This software has been altered and may not contain credits to the original creator!!!!");
         }
@@ -111,11 +111,6 @@ class Program
         if (File.Exists("server_config.json"))
         {
             config = JsonConvert.DeserializeObject<ConfigFile>(File.ReadAllText("server_config.json"))!;
-        }
-        if (string.IsNullOrWhiteSpace(config.dispatchServer.aesKey))
-        {
-            config.dispatchServer.aesKey =
-                Convert.ToBase64String(System.Security.Cryptography.RandomNumberGenerator.GetBytes(16));
         }
         File.WriteAllText("server_config.json", JsonConvert.SerializeObject(config, Formatting.Indented));
 

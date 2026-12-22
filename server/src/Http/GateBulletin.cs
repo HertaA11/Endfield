@@ -33,7 +33,7 @@ namespace Campofinale.Http
                 public string server = "#DEFAULT";
                 public string channel = "#DEFAULT";
                 public string lang = "en";
-                public string key = "1:Windows:#DEFAULT:#DEFAULT:en";
+                public string key = System.Environment.GetEnvironmentVariable("CF_BULLETIN_KEY") ?? string.Empty;
                 public string version = "d41d8cd98f00b204e9800998ecf8427e";
                 public List<string> onlineList = new();
                 public List<string> popupList = new();

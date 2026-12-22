@@ -2,6 +2,7 @@ using Campofinale.Game.Char;
 using Campofinale.Network;
 using Campofinale.Packets.Sc;
 using Campofinale.Protocol;
+using Campofinale.Resource;
 
 namespace Campofinale.Packets.Cs
 {
@@ -12,11 +13,28 @@ namespace Campofinale.Packets.Cs
         {
             CsCharSkillLevelUp req = packet.DecodeBody<CsCharSkillLevelUp>();
             Character? character = session.GetCharacter(req.CharObjId);
-            if (character != null)
+            if (character == null)
             {
-                // TODO: no db operation now, just respond with max level.
-                session.Send(new PacketCharSkillLevelUp(character, req));
+                session.Send(ScMsgId.ScNtfErrorCode, new ScNtfErrorCode
+                {
+                    ErrorCode = (int)CODE.ErrCharNotFound
+                }, packet.csHead.UpSeqid);
+                return;
             }
+
+            var (levelInfo, changed) = character.RaiseSkillLevel(req.SkillId);
+            if (levelInfo == null)
+            {
+                session.Send(ScMsgId.ScNtfErrorCode, new ScNtfErrorCode
+                {
+                    ErrorCode = (int)CODE.ErrCharSkillUpLevelNotGeneric
+                }, packet.csHead.UpSeqid);
+                return;
+            }
+
+            if (changed)
+                session.QueueSaveCharacter(character);
+            session.Send(new PacketCharSkillLevelUp(character, levelInfo), packet.csHead.UpSeqid);
         }
     }
 }

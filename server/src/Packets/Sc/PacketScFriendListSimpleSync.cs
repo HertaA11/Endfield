@@ -17,16 +17,16 @@ namespace Campofinale.Packets.Sc
                 {
                     new ScdFriendFriendSimpleInfo()
                     {
-                        AdventureLevel=3,
-                        Name="Campofinale",
+                        AdventureLevel=RobotFriend.AdventureLevel,
+                        Name=RobotFriend.Name,
                         Online=true,
-                        RoleId=GameConstants.SERVER_UID.Item1,
-                        Signature="Campofinale console friend!",
-                        RemarkName="",
-                        UserAvatarFrameId=3,
-                        UserAvatarId=8,
-                        BusinessCardTopicId= 9,
-                        ShortId="2",
+                        RoleId=RobotFriend.RoleId,
+                        Signature=RobotFriend.SignatureFor(client),
+                        RemarkName=RobotFriend.GetRemark(client.roleId),
+                        UserAvatarFrameId=RobotFriend.UserAvatarFrameId,
+                        UserAvatarId=RobotFriend.UserAvatarId,
+                        BusinessCardTopicId=RobotFriend.BusinessCardTopicId,
+                        ShortId=RobotFriend.ShortId,
                         ThirdAccountData = new()
                         {
                             ThirdAccountDataType=HgThirdAccountType.AccountTypeDefault

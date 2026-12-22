@@ -29,11 +29,12 @@ namespace Campofinale.Game
         }
         public void Update()
         {
-            if (GetCurScene() != null)
+            Scene current = GetCurScene();
+            if (current != null)
             {
                 try
                 {
-                    GetCurScene().UpdateShowEntities();
+                    current.UpdateShowEntities();
                 }
                 catch (Exception e)
                 {
@@ -52,7 +53,7 @@ namespace Campofinale.Game
             }
             if (scene != null)
             {
-                return scene.entities.Find(e => e.guid == guid);
+                return scene.GetEntity(guid);
             }
 
             return null;
@@ -91,56 +92,13 @@ namespace Campofinale.Game
         public void SpawnEntity(Entity entity)
         {
 
-            Scene scene = GetCurScene();
-
-            if (scene != null)
-            {
-                scene.entities.Add(entity);
-                //Spawn packet
-                player.Send(new PacketScObjectEnterView(player, new List<Entity> { entity }));
-            }
+            GetCurScene()?.SpawnEntity(entity);
         }
         public void KillEntity(ulong guid, bool killClient = false, int reason = 1)
         {
-            Scene scene = GetCurScene();
-
-            if (scene != null)
-            {
-                Entity entity = GetEntity(guid);
-                if (entity != null)
-                {
-                    entity.OnDie();
-                    if (killClient)
-                    {
-                        ScSceneDestroyEntity destroy = new()
-                        {
-                            Id = guid,
-                            Reason = reason,
-                            SceneNumId = GetEntity(guid).sceneNumId,
-                        };
-                        player.Send(Protocol.ScMsgId.ScSceneDestroyEntity, destroy);
-
-                    }
-                    if (entity is EntityMonster monster)
-                    {
-                        LevelScene lv_scene = ResourceManager.GetLevelData(entity.sceneNumId);
-                        LevelEnemyData d = lv_scene.levelData.enemies.Find(l => l.levelLogicId == monster.guid);
-                        if (d != null)
-                        {
-                            if (!d.respawnable)
-                            {
-                                player.noSpawnAnymore.Add(monster.guid);
-                            }
-                        }
-                    }
-                    if (scenes.Find(s => s.sceneNumId == entity.sceneNumId) != null)
-                    {
-                        scenes.Find(s => s.sceneNumId == entity.sceneNumId).entities.Remove(entity);
-                    }
-
-                }
-
-            }
+            Entity entity = GetEntity(guid);
+            if (entity != null && entity is not EntityCharacter)
+                GetScene(entity.sceneNumId)?.KillEntity(player, entity, killClient, reason);
         }
         public void CreateDrop(Vector3f pos, ResourceManager.RewardTable.ItemBundle bundle)
         {
@@ -343,12 +301,22 @@ namespace Campofinale.Game
     }
     public class Scene
     {
+        private const int VisibilityPacketSize = 5;
+        private static readonly string[] AlwaysResidentPatterns =
+        {
+            "campfire", "teleport", "_tp_", "save_point", "save_group",
+            "checkpoint", "repatriate", "dungeon_entry", "barrierwall",
+            "blockage", "levelgate", "locked_door", "_edoor", "int_fac_"
+        };
+        private readonly object entityLock = new();
+        private readonly Dictionary<ulong, (EntityMonster Monster, long KilledAt)> respawningMonsters = new();
+
         public ulong ownerId;
         public ulong guid;
         public int sceneNumId;
         public Dictionary<string, int> collections = new();
         [BsonIgnore, JsonIgnore]
-        public List<Entity> entities = new();
+        private readonly List<Entity> entities = new();
         [BsonIgnore, JsonIgnore]
         public List<ulong> activeScripts = new();
 
@@ -377,27 +345,103 @@ namespace Campofinale.Game
                 collections.Add(id, amt);
             }
         }
-        public List<Entity> GetEntityExcludingChar()
+        public Entity GetEntity(ulong guid)
         {
-            return entities.FindAll(c => c is not EntityCharacter);
+            lock (entityLock)
+                return entities.Find(e => e.guid == guid);
+        }
+
+        public bool ContainsEntityId(ulong guid)
+        {
+            lock (entityLock)
+                return respawningMonsters.ContainsKey(guid) || entities.Exists(e => e.guid == guid);
+        }
+
+        private static bool UsesDynamicVisibility(Player owner, EntityVisibilitySettings settings)
+        {
+            return settings?.enabled == true && !owner.MissionsEnabled && owner.currentDungeon == null;
+        }
+
+        private static bool IsAlwaysResident(Entity entity)
+        {
+            if (entity.belongLevelScriptId != 0) return true;
+            if (entity is EntityInteractive interactive &&
+                interactive.properties.Any(property => property.key == "factory_inst_id")) return true;
+
+            string template = entity switch
+            {
+                EntityNpc npc => npc.templateId,
+                EntityInteractive item => item.templateId,
+                _ => null
+            };
+            return template != null && AlwaysResidentPatterns.Any(
+                pattern => template.Contains(pattern, StringComparison.OrdinalIgnoreCase));
+        }
+
+        internal void KillEntity(Player owner, Entity entity, bool killClient, int reason)
+        {
+            lock (entityLock)
+            {
+                if (!entities.Remove(entity)) return;
+
+                bool dynamicVisibility = UsesDynamicVisibility(owner, Server.config.entityVisibility);
+                if (entity is EntityMonster monster)
+                {
+                    LevelEnemyData data = info().levelData.enemies.Find(e => e.levelLogicId == monster.guid);
+                    if (data != null && !data.respawnable)
+                    {
+                        owner.noSpawnAnymore.Add(monster.guid);
+                    }
+                    else if (dynamicVisibility && data != null && monster.belongLevelScriptId == 0)
+                    {
+                        respawningMonsters[monster.guid] = (monster, Environment.TickCount64);
+                    }
+                }
+
+                if (killClient || (dynamicVisibility && entity.spawned))
+                {
+                    owner.Send(Protocol.ScMsgId.ScSceneDestroyEntity, new ScSceneDestroyEntity
+                    {
+                        Id = entity.guid,
+                        Reason = reason,
+                        SceneNumId = entity.sceneNumId,
+                    });
+                    if (dynamicVisibility && entity.spawned)
+                        owner.Send(new PacketScObjectLeaveView(owner, new List<ulong> { entity.guid }));
+                }
+                entity.spawned = false;
+                entity.OnDie();
+            }
         }
 
         public void Unload()
         {
-            List<ulong> guids = new();
-            foreach (Entity e in GetEntityExcludingChar().FindAll(e => e.spawned))
+            lock (entityLock)
             {
-                guids.Add(e.guid);
-                e.spawned = false;
+                List<ulong> guids = new();
+                foreach (Entity entity in entities.Where(e => e is not EntityCharacter && e.spawned))
+                {
+                    guids.Add(entity.guid);
+                    entity.spawned = false;
+                }
+                entities.Clear();
+                respawningMonsters.Clear();
+                var owner = GetOwner();
+                if (owner != null && guids.Count > 0)
+                    owner.Send(new PacketScObjectLeaveView(owner, guids));
             }
-            entities.Clear();
-            GetOwner().Send(new PacketScObjectLeaveView(GetOwner(), guids));
         }
         public LevelScene info()
         {
             return ResourceManager.GetLevelData(sceneNumId);
         }
         public void Load()
+        {
+            lock (entityLock)
+                LoadEntities();
+        }
+
+        private void LoadEntities()
         {
             if (grade == 0)
             {
@@ -455,9 +499,11 @@ namespace Campofinale.Game
 
                 entities.Add(entity);
             });
+            Player owner = GetOwner();
             lv_scene.levelData.enemies.ForEach(en =>
             {
-                if (GetOwner().noSpawnAnymore.Contains(en.levelLogicId) && sceneNumId != GameConstants.SceneIdBase) return;
+                if (owner.noSpawnAnymore.Contains(en.levelLogicId)
+                    && (sceneNumId != GameConstants.SceneIdBase || UsesDynamicVisibility(owner, Server.config.entityVisibility))) return;
 
                 EntityMonster entity = new(en.entityDataIdKey, sceneGrade.monsterBaseLevel + en.level, ownerId, en.position, en.rotation, sceneNumId, en.levelLogicId)
                 {
@@ -499,10 +545,20 @@ namespace Campofinale.Game
             UpdateShowEntities();
         }
 
-        public void SpawnEntity(Entity en, bool spawnedCheck = true)
+        public void SpawnEntity(Entity entity)
         {
-            en.spawned = true;
-            GetOwner().Send(new PacketScObjectEnterView(GetOwner(), new List<Entity>() { en }));
+            lock (entityLock)
+            {
+                int index = entities.FindIndex(e => e.guid == entity.guid);
+                if (index < 0) entities.Add(entity);
+                else entities[index] = entity;
+
+                respawningMonsters.Remove(entity.guid);
+                Player owner = GetOwner();
+                if (owner == null) return;
+                owner.Send(new PacketScObjectEnterView(owner, new List<Entity> { entity }));
+                entity.spawned = true;
+            }
         }
         public bool GetActiveScript(ulong id)
         {
@@ -517,41 +573,80 @@ namespace Campofinale.Game
             }
         }
 
-        //Bug on scene 101: spawning entities in this way make the game break if you try to load another scene from scene 101
         public void UpdateShowEntities()
         {
-            List<Entity> toSpawn = new();
-            List<Entity> toCheck = GetEntityExcludingChar().FindAll(e => e.spawned == false);
-            toCheck.Sort((a, b) => a.Position.Distance(GetOwner().position).CompareTo(b.Position.Distance(GetOwner().position)));
-            foreach (Entity e in toCheck)
+            Player owner = GetOwner();
+            if (owner == null) return;
+
+            lock (entityLock)
             {
-                if (e.Position.Distance(GetOwner().position) > 300 && sceneNumId != GameConstants.SceneIdBase)
+                var settings = Server.config.entityVisibility;
+                bool dynamicVisibility = UsesDynamicVisibility(owner, settings);
+                float enterRadius = dynamicVisibility && settings.enterRadius > 0 && float.IsFinite(settings.enterRadius)
+                    ? settings.enterRadius : 300f;
+                float leaveRadius = dynamicVisibility && float.IsFinite(settings.leaveRadius)
+                    ? Math.Max(enterRadius + 1f, settings.leaveRadius) : enterRadius + 60f;
+                // Neighboring partitions sharing the same map are populated during Load.
+                int budget = dynamicVisibility && sceneNumId == owner.curSceneNumId
+                    ? Math.Max(1, settings.spawnBudgetPerTick) : int.MaxValue;
+                bool wholeScene = sceneNumId == GameConstants.SceneIdBase;
+                Vector3f position = owner.position;
+
+                if (dynamicVisibility && respawningMonsters.Count > 0)
                 {
-                    continue;
-                }
-                if (e.spawned == false)
-                {
-                    if (!e.defaultHide)
+                    long now = Environment.TickCount64;
+                    foreach (var entry in respawningMonsters.ToArray())
                     {
-                        if (GetActiveScript(e.belongLevelScriptId))
+                        if (now - entry.Value.KilledAt < settings.respawnCooldownMs) continue;
+                        EntityMonster monster = entry.Value.Monster;
+                        if (!entities.Exists(e => e.guid == monster.guid))
                         {
-                            toSpawn.Add(e);
-                            e.spawned = true;
+                            monster.Position = monster.BornPos;
+                            monster.Rotation = monster.BornRot;
+                            monster.curHp = monster.GetAttribValue(AttributeType.MaxHp);
+                            entities.Add(monster);
                         }
+                        respawningMonsters.Remove(entry.Key);
                     }
-
                 }
 
-            }
-            if (toSpawn.Count > 0)
-            {
-                for (int i = 0; i < toSpawn.Count; i += 5)
+                List<Entity> visibleCandidates = entities.FindAll(e => e is not EntityCharacter);
+                List<Entity> toLeave = new();
+                if (dynamicVisibility && !wholeScene)
                 {
-                    int chunkSize = Math.Min(5, toSpawn.Count - i);
-                    var chunk = toSpawn.GetRange(i, chunkSize);
-
-                    GetOwner().Send(new PacketScObjectEnterView(GetOwner(), chunk));
+                    foreach (Entity entity in visibleCandidates)
+                    {
+                        if (!entity.spawned || entity.Position.Distance(position) <= leaveRadius || IsAlwaysResident(entity))
+                            continue;
+                        toLeave.Add(entity);
+                    }
+                    foreach (Entity[] chunk in toLeave.Chunk(VisibilityPacketSize))
+                    {
+                        owner.Send(new PacketScObjectLeaveView(owner, chunk.Select(e => e.guid).ToList()));
+                        foreach (Entity entity in chunk)
+                            entity.spawned = false;
+                    }
                 }
+
+                var toSpawn = visibleCandidates
+                    .Where(e => !e.spawned && (!e.defaultHide || (dynamicVisibility && e.belongLevelScriptId == 0))
+                        && GetActiveScript(e.belongLevelScriptId))
+                    .Select(e => (Entity: e, Distance: e.Position.Distance(position)))
+                    .Where(candidate => wholeScene || candidate.Distance <= enterRadius)
+                    .OrderBy(candidate => candidate.Distance)
+                    .Take(budget)
+                    .Select(candidate => candidate.Entity)
+                    .ToList();
+
+                foreach (Entity[] chunk in toSpawn.Chunk(VisibilityPacketSize))
+                {
+                    owner.Send(new PacketScObjectEnterView(owner, chunk.ToList()));
+                    foreach (Entity entity in chunk)
+                        entity.spawned = true;
+                }
+
+                if (settings?.debugLog == true && (toSpawn.Count > 0 || toLeave.Count > 0))
+                    Logger.Print($"[Visibility] Scene {sceneNumId}: {toSpawn.Count} entered, {toLeave.Count} left");
             }
         }
 
@@ -561,11 +656,14 @@ namespace Campofinale.Game
         }
         public void SpawnEnemyByScriptId(ulong id)
         {
-            GetEntityExcludingChar().FindAll(e => e.belongLevelScriptId == id).ForEach(e =>
+            lock (entityLock)
             {
-                e.spawned = true;
-            });
-            GetOwner().Send(new PacketScObjectEnterView(GetOwner(), GetEntityExcludingChar().FindAll(e => e.belongLevelScriptId == id)));
+                List<Entity> scriptEntities = entities.FindAll(e => e is not EntityCharacter && e.belongLevelScriptId == id);
+                Player owner = GetOwner();
+                if (owner == null) return;
+                owner.Send(new PacketScObjectEnterView(owner, scriptEntities));
+                scriptEntities.ForEach(entity => entity.spawned = true);
+            }
         }
         public void SpawnEnemy(ulong v, bool scriptSpawn = false)
         {
@@ -579,7 +677,6 @@ namespace Campofinale.Game
                     belongLevelScriptId = en.belongLevelScriptId,
                     levelLogicId = en.levelLogicId,
                 };
-                entities.Add(entity);
                 Logger.Print($"Enemy Id {v} found on scene {sceneNumId}:{lv_scene.mapIdStr}");
                 SpawnEntity(entity);
             }
@@ -600,7 +697,6 @@ namespace Campofinale.Game
                     belongLevelScriptId = en.belongLevelScriptId,
                     levelLogicId = en.levelLogicId,
                 };
-                entities.Add(entity);
                 Logger.Print($"Enemy Id {en.levelLogicId} found on scene {sceneNumId}:{lv_scene.mapIdStr}, Spawning...");
                 SpawnEntity(entity);
             }
@@ -611,31 +707,33 @@ namespace Campofinale.Game
         }
         public void SpawnWaveEnemy(ulong spawnerId, int waveId)
         {
-            LevelSpawnerData data = info().levelData.spawners.Find(s => s.spawnerId == spawnerId);
-            if (data != null)
+            LevelScene scene = info();
+            LevelSpawnerData data = scene.levelData.spawners.Find(s => s.spawnerId == spawnerId);
+            if (data == null)
             {
-                SpawnerConfig config = spawnerConfigs.Find(s => s.configId == data.configId);
-                if (config != null)
+                Logger.PrintWarn($"Spawner {spawnerId} not found in scene {sceneNumId}");
+                return;
+            }
+            SpawnerConfig config = spawnerConfigs.Find(s => s.configId == data.configId);
+            if (config == null || !config.waveMap.TryGetValue(waveId.ToString(), out var wave))
+            {
+                Logger.PrintWarn($"Wave {waveId} not found for scene {sceneNumId} spawner {spawnerId} ({data.configId})");
+                return;
+            }
+            lock (entityLock)
+            {
+                foreach (var action in wave.groupMap.Values.SelectMany(group => group.actionMap.Values))
                 {
-                    foreach (var group in config.waveMap[$"{waveId}"].groupMap.Values)
+                    EnemyLibraryData enemy = config.enemyLibrary.Find(e => e.key == action.libraryKey);
+                    if (enemy == null) continue;
+                    entities.Add(new EntityMonster(enemy.enemyId, enemy.enemyLevel, ownerId, action.position, action.rotation, sceneNumId)
                     {
-                        foreach (var act in group.actionMap.Values)
-                        {
-                            EnemyLibraryData enemyData = config.enemyLibrary.Find(e => e.key == act.libraryKey);
-                            if (enemyData != null)
-                            {
-                                entities.Add(new EntityMonster(enemyData.enemyId, enemyData.enemyLevel, ownerId, act.position, act.rotation, sceneNumId)
-                                {
-
-                                    defaultHide = false,
-                                    spawned = false,
-                                    belongLevelScriptId = data.belongLevelScriptId
-                                });
-                            }
-
-                        }
-                    }
+                        belongLevelScriptId = data.belongLevelScriptId
+                    });
                 }
+                Player owner = GetOwner();
+                if (owner != null && UsesDynamicVisibility(owner, Server.config.entityVisibility))
+                    UpdateShowEntities();
             }
         }
 

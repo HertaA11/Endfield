@@ -109,7 +109,9 @@ namespace Campofinale.Packets.Sc
             };
             foreach (var keyValuePair in client.bitsetManager.bitsets)
             {
-                if (keyValuePair.Key == (int)BitsetType.MistMapUnlocked || keyValuePair.Key == (int)BitsetType.MistMapMVWatched || keyValuePair.Key == (int)BitsetType.AreaToastOnce || keyValuePair.Key == (int)BitsetType.InteractiveActive)
+                // Preserve the player's map exploration state. Clearing the mist bits here
+                // hides areas that BitsetManager has already unlocked or the player has saved.
+                if (keyValuePair.Key == (int)BitsetType.AreaToastOnce)
                 {
                     bitset.Bitset.Add(new BitsetData()
                     {
