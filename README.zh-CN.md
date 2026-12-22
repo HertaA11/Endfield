@@ -4,6 +4,12 @@
 
 这份服务端用于在 Windows 本机测试《明日方舟：终末地》1.7.2。仓库包含 C# 服务端、Protobuf 协议、运行资源、便携版 MongoDB 和验证工具。游戏客户端与客户端补丁需另行准备。
 
+## 1.7.2 安卓客户端兼容
+
+- 调度服务已提供 1.7.2 远程配置接口（`canary`、`network_config`、`game_config`、`gameupdate-remote-config`、`download-remote-config`、`u8-remote-config`、`agreement_version`）以及启动器 `get_latest_game_info` / `get_latest_resources` 响应。
+- `server_config.json` 使用官方国服调度密钥并开启 `useEncryption=true`、`clientMockLogin=true`；本机回环连接可用任意纯数字 UID 模拟登录。
+- 热更新资源仍指向官方 CDN；安卓 1.7.2 客户端通过重打包 APK 指向本机调度服务。
+
 r18 支持创建角色、部分开场剧情、队伍管理，以及部分活动和卡池功能。剧情事件、触发区域的持久化计数和商店目录仍不完整。
 
 ## 首次启动

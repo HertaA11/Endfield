@@ -293,6 +293,15 @@ namespace Campofinale.Http
         {
             public string code;
         }
+        [StaticRoute(HttpServerLite.HttpMethod.GET, "/u8/user/info/v2/agreement_version")]
+        public static async Task agreement_version(HttpContext ctx)
+        {
+            string resp = "{\"data\":{\"agreementUrl\":{\"childrenPrivacy\":\"https://user.hypergryph.com/protocol/plain/endfield/children_privacy\",\"privacy\":\"https://user.hypergryph.com/protocol/plain/endfield/privacy\",\"service\":\"https://user.hypergryph.com/protocol/plain/endfield/service\",\"updateOverview\":\"https://user.hypergryph.com/protocol/plain/endfield/overview_of_changes\"},\"authorized\":true,\"isLatestUserAgreement\":true},\"msg\":\"OK\",\"status\":0,\"type\":\"\"}";
+            ctx.Response.StatusCode = 200;
+            ctx.Response.ContentLength = resp.Length;
+            ctx.Response.ContentType = "application/json";
+            await ctx.Response.SendAsync(resp);
+        }
         [StaticRoute(HttpServerLite.HttpMethod.POST, "/u8/user/auth/v2/token_by_channel_token")]
         public static async Task token_channel_token(HttpContext ctx)
         {

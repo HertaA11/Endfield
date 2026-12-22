@@ -9,7 +9,7 @@
     "accessAddress": "127.0.0.1",
     "accessPort": 10001,
     "emailFormat": "@campofinale.ps",
-    "aesKey": ""
+    "aesKey": "Wgxugl5qVirx7r3km6nXtA=="
   },
   "gameServer": {
     "bindAddress": "127.0.0.1",
@@ -24,7 +24,7 @@
     "maxPlayers": 20,
     "missionsEnabled": false,
     "disableLevelscripts": true,
-    "useEncryption": false,
+    "useEncryption": true,
     "clientMockLogin": true,
     "localMockLoginUid": "*",
     "disabledActivityIds": [

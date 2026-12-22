@@ -194,12 +194,39 @@ namespace Campofinale.Http
         [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/game/get_latest_game_info")]
         public static async Task get_latest_game_info(HttpContext ctx)
         {
-            string resp = "{\"version\":\""+ GameConstants.GAME_VERSION_ANDROID + "\",\"action\":0,\"update_type\":0,\"update_info\":{\"package\":null,\"patch\":null,\"custom_info\":\"\",\"source_package\":null},\"client_version\":\"\"}";
+            string resp = "{\"version\":\"1.7.2\",\"action\":0,\"update_type\":0,\"update_info\":{\"package\":{\"packs\":[],\"total_size\":\"0\",\"file_path\":\"\",\"url\":\"\",\"md5\":\"\",\"package_size\":\"0\",\"file_id\":\"1\",\"sub_channel\":\"1\",\"game_files_md5\":\"\",\"new_game_files_md5\":\"\",\"package_type\":\"PACKAGE_TYPE_UNKNOWN\"},\"patch\":null,\"custom_info\":\"\",\"source_package\":null},\"client_version\":\"1.7.2\",\"state\":0,\"preload_action\":0,\"preload_info\":{\"res_version\":\"\",\"res_game_version\":\"\",\"package_size\":\"0\",\"total_size\":\"0\",\"patches\":[],\"cd_key\":\"OpSsLi4wirm8ojG7DPJTtM0xKO2dhfec\",\"source_res_version\":\"\"}}";
 
             ctx.Response.StatusCode = 200;
             ctx.Response.ContentLength = resp.Length;
             ctx.Response.ContentType = "application/json";
 
+            await ctx.Response.SendAsync(resp);
+        }
+        [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/remote_config/104/prod/default/Android/gameupdate-remote-config")]
+        public static async Task gameupdate_remote_config(HttpContext ctx)
+        {
+            string resp = "{\"use-assets\": true}";
+            ctx.Response.StatusCode = 200;
+            ctx.Response.ContentLength = resp.Length;
+            ctx.Response.ContentType = "application/json";
+            await ctx.Response.SendAsync(resp);
+        }
+        [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/remote_config/104/prod-download/default/Android/download-remote-config")]
+        public static async Task download_remote_config(HttpContext ctx)
+        {
+            string resp = "{\"use-assets\": false}";
+            ctx.Response.StatusCode = 200;
+            ctx.Response.ContentLength = resp.Length;
+            ctx.Response.ContentType = "application/json";
+            await ctx.Response.SendAsync(resp);
+        }
+        [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/remote_config/v2/104/prod-beyond-cbt-kn2krh/default/Android/u8-remote-config")]
+        public static async Task u8_remote_config(HttpContext ctx)
+        {
+            string resp = "npMyjUw0xJ58RJRj2WFT6wGQAdvwHOAoGXTrRhs7NNLcI5mOzsxSJzIBrmT/2YyIt1WtwFXuWOSy3KPmXN9vjw==";
+            ctx.Response.StatusCode = 200;
+            ctx.Response.ContentLength = resp.Length;
+            ctx.Response.ContentType = "text/plain; charset=utf-8";
             await ctx.Response.SendAsync(resp);
         }
         [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/remote_config/1003/prod-engine/default/default/engine_config")]

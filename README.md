@@ -4,6 +4,12 @@
 
 Run the Campofinale server on a Windows PC for local testing. This checkout includes the C# server, Protobuf definitions, game data tables, a portable MongoDB runtime and verification tools. The game client and client patches are separate.
 
+## 1.7.2 Android client compatibility
+
+- Dispatch serves the 1.7.2 remote config endpoints (`canary`, `network_config`, `game_config`, `gameupdate-remote-config`, `download-remote-config`, `u8-remote-config`, `agreement_version`) and the launcher `get_latest_game_info` / `get_latest_resources` responses.
+- `server_config.json` uses `useEncryption=true` with the official CN dispatch key and `clientMockLogin=true`; local mock login accepts any numeric UID from loopback.
+- Hot-update resources remain on the official CDN; the Android 1.7.2 client is redirected to the local dispatch server by a repacked APK.
+
 The r18 snapshot supports character creation, initial story progression, team management and selected activity and gacha features. Story events, persistent trigger counts and the shop catalog are incomplete.
 
 ## Start the server

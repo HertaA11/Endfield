@@ -31,8 +31,11 @@ public static class CurrentRemoteConfig
                 hgage = "https://web.hycdn.cn/endfield/protocol/cadpa-age.txt",
                 hggov = "https://beian.miit.gov.cn/",
                 u8root = root + "/u8",
+                gameclose = false,
+                netlogurl = "",
                 launcherurl = root,
-                netlogurl = ""
+                cloudGameUrl = "https://endfield.hypergryph.com/cloud?hg_media=pop_up_mobile",
+                lowScoreTipSubChannelBlacklist = "337,911,407,2,310"
             },
             "game_config" => new
             {

@@ -22,7 +22,7 @@ namespace Campofinale.Packets.Cs
             var options = Server.config.serverOptions;
             string configuredUid = options.localMockLoginUid;
             string uid = request.Uid;
-            if (!options.clientMockLogin || options.useEncryption || string.IsNullOrEmpty(configuredUid)
+            if (!options.clientMockLogin || string.IsNullOrEmpty(configuredUid)
                 || (configuredUid != "*" && uid != configuredUid) || request.ClientVersion != GameConstants.GAME_VERSION
                 || uid.Length == 0 || uid.Length > 20 || !uid.All(c => c >= '0' && c <= '9')
                 || !ulong.TryParse(uid, out ulong numericUid) || numericUid == 0
