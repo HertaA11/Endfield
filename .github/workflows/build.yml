@@ -1,4 +1,4 @@
-name: build-endfield-android
+name: build-linux-arm64
 
 on:
   push:
@@ -13,74 +13,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '8.0.x'
 
-      - uses: android-actions/setup-android@v4
-
-      - name: Install Android SDK packages
-        run: |
-          yes | sdkmanager --licenses > /dev/null 2>&1 || true
-          sdkmanager "platforms;android-36" "build-tools;36.0.0" "platform-tools"
-
-      - name: Build server (dotnet publish)
+      - name: Publish server (linux-arm64)
         run: |
           set -o pipefail
-          mkdir -p build-payload
-          dotnet publish server/src/Campofinale.csproj -c Release -o build-payload/server-pub 2>&1 | tee server-build.log
+          dotnet publish server/src/Campofinale.csproj -c Release -r linux-arm64 --self-contained false -o dist/server 2>&1 | tee publish.log
 
-      - name: Prepare payload
+      - name: Pack
         run: |
-          set -o pipefail
-          bash scripts/make-payload.sh 2>&1 | tee payload-build.log
-
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.11.1'
-
-      - name: Build APK
-        run: |
-          set -o pipefail
-          gradle assembleRelease --no-daemon --stacktrace 2>&1 | tee gradle-build.log
-
-      - name: Collect APK
-        run: |
-          cp app/build/outputs/apk/release/app-release.apk "Endfield-Android-${{ github.run_number }}.apk"
-          ls -lh Endfield-Android-*.apk app/src/main/assets/payload.bin
+          mkdir -p dist/run
+          cp -r run/Data dist/run/
+          cp run/server_config.json dist/run/
+          tar -czf "Endfield-server-linux-arm64-${{ github.run_number }}.tar.gz" -C dist .
+          ls -lh Endfield-server-linux-arm64-${{ github.run_number }}.tar.gz
 
       - uses: actions/upload-artifact@v4
         with:
-          name: endfield-android-apk
-          path: Endfield-Android-*.apk
-          compression-level: 0
+          name: endfield-server-linux-arm64
+          path: Endfield-server-linux-arm64-*.tar.gz
 
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: build-__RUN__
-          name: Endfield Android __RUN__
-          body: "自动构建的 终末地 1.7.2 Android 服务端 APK"
-          files: Endfield-Android-*.apk
-
-      - name: Publish failure log
-        if: failure()
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          mkdir -p /tmp/logout && cd /tmp/logout
-          cp "$GITHUB_WORKSPACE/server-build.log" . 2>/dev/null || true
-          cp "__WS__/payload-build.log" . 2>/dev/null || true
-          cp "__WS__/gradle-build.log" . 2>/dev/null || true
-          ls -la
-          git init -q .
-          git config user.name ci
-          git config user.email ci@users.noreply.github.com
-          git add -A
-          git commit -qm "ci failure log $GITHUB_RUN_NUMBER" || true
-          git push -f "https://x-access-token:__TOKEN__@github.com/$GITHUB_REPOSITORY.git" HEAD:ci-log
+          tag_name: build-${{ github.run_number }}
+          name: Endfield server linux-arm64 ${{ github.run_number }}
+          body: "终末地 1.7.2 服务端 linux-arm64 编译产物（Termux/Ubuntu 容器本地运行）"
+          files: Endfield-server-linux-arm64-*.tar.gz
