@@ -1,0 +1,55 @@
+{
+  "mongoDatabase": {
+    "uri": "mongodb://127.0.0.1:37017",
+    "collection": "Campofinale_172_local"
+  },
+  "dispatchServer": {
+    "bindAddress": "127.0.0.1",
+    "bindPort": 10001,
+    "accessAddress": "127.0.0.1",
+    "accessPort": 10001,
+    "emailFormat": "@campofinale.ps",
+    "aesKey": ""
+  },
+  "gameServer": {
+    "bindAddress": "127.0.0.1",
+    "bindPort": 30080,
+    "accessAddress": "127.0.0.1",
+    "accessPort": 30080,
+    "useExternalAuthSdk": false,
+    "externalAuthSdkUrl": ""
+  },
+  "serverOptions": {
+    "defaultSceneNumId": 87,
+    "maxPlayers": 20,
+    "missionsEnabled": false,
+    "disableLevelscripts": true,
+    "useEncryption": false,
+    "clientMockLogin": true,
+    "localMockLoginUid": "*",
+    "disabledActivityIds": [
+      "activity_pristine_access_v1d2"
+    ],
+    "storyModeUids": [
+      "172000001",
+      "91721720000001000"
+    ]
+  },
+  "logOptions": {
+    "packets": true,
+    "packetWarnings": true,
+    "packetBodies": false,
+    "debugPrint": false,
+    "packetBodyMessages": [
+      "CsSceneLevelScriptEventTrigger",
+      "ScSceneTriggerClientLevelScriptEvent",
+      "ScSceneLevelScriptEventTrigger"
+    ]
+  },
+  "resourcePaths": {
+    "baseDirectory": "../exports/server-resources",
+    "tableCfgPath": "TableCfg",
+    "jsonPath": "Json",
+    "dynamicAssetsPath": "DynamicAssets"
+  }
+}

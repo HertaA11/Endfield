@@ -7,7 +7,6 @@ logs/
 artifacts/
 triage/
 Campofinale-login.txt
-/run/server_config.json
 /run/*.stardust
 /run/logs/
 .venv/
