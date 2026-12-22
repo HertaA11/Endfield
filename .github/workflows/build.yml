@@ -27,6 +27,7 @@ jobs:
           mkdir -p dist/run
           cp -r run/Data dist/run/
           cp run/server_config.json dist/run/
+          cp server/src/1bd049032c442d00.stardust dist/run/
           tar -czf "Endfield-server-linux-arm64-${{ github.run_number }}.tar.gz" -C dist .
           ls -lh Endfield-server-linux-arm64-${{ github.run_number }}.tar.gz
 
