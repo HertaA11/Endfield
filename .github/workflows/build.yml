@@ -2,7 +2,7 @@ name: build-linux-arm64
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, selfhost ]
   workflow_dispatch:
 
 jobs:
