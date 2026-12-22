@@ -93,26 +93,24 @@ public static class CurrentRemoteConfig
     [StaticRoute(HttpServerLite.HttpMethod.GET, "/api/game/get_latest_resources")]
     public static async Task GetLocalResourceVersion(HttpContext ctx)
     {
-        // 1.7.2 官方资源版本与 CDN 路径（抓包得到的 get_latest_resources 原样）
-        const string version = "12641590-7";
-        const string root = "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android";
+        var settings = Server.config.dispatchServer;
+        var hu = Server.config.hotUpdate ?? new HotUpdateSettings();
+        string version = hu.version;
+        string baseRoot = $"http://{settings.accessAddress}:{hu.bindPort}";
         ctx.Response.StatusCode = 200;
         ctx.Response.ContentType = "application/json";
         await ctx.Response.SendAsync(JsonConvert.SerializeObject(new
         {
             resources = new[]
             {
-                new { name = "main", version, path = $"{root}/main/{version}_uGNh7Oqquj3mkB56/files" },
-                new { name = "initial", version, path = $"{root}/initial/{version}_0CgSA7b2yGavluh7/files" }
+                new { name = "main", version, path = $"{baseRoot}/main/files" },
+                new { name = "initial", version, path = $"{baseRoot}/initial/files" }
             },
-            configs = "{\"kick_flag\":true}",
+            configs = "{}",
             res_version = $"initial_{version}_main_{version}",
             patch_index_path = "",
-            domain = "https://beyond.hycdn.cn",
-            resource_keys = new[]
-            {
-                new { key = "1d7d4", value = "RoPtpVVkqhExRe+/iHIFucoXD8Ux6d5MhLRuR8L61Q9b0cceDSEujLX/Dslw8jPfwk/yqVoEDQMgfdt+Ihvx2Q==" }
-            }
+            domain = baseRoot,
+            resource_keys = Array.Empty<object>()
         }));
     }
 

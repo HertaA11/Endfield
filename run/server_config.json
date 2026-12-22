@@ -51,5 +51,13 @@
     "tableCfgPath": "TableCfg",
     "jsonPath": "Json",
     "dynamicAssetsPath": "DynamicAssets"
+  },
+  "hotUpdate": {
+    "enabled": true,
+    "bindPort": 10002,
+    "directory": "../hotupdate",
+    "version": "12641590-7",
+    "mainSuffix": "uGNh7Oqquj3mkB56",
+    "initialSuffix": "0CgSA7b2yGavluh7"
   }
 }

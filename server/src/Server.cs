@@ -136,6 +136,7 @@ namespace Campofinale
             DatabaseManager.Init();
             ResourceManager.Init(config);
             new Thread(new ThreadStart(DispatchServer)).Start();
+            Campofinale.Http.HotUpdateFiles.Start(config);
 
             IPAddress ipAddress = IPAddress.Parse(Server.config.gameServer.bindAddress);
             int port = Server.config.gameServer.bindPort;

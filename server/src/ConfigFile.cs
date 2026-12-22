@@ -11,6 +11,16 @@
         public EntityVisibilitySettings entityVisibility = new();
         public RobotFriendSettings robotFriend = new();
         public GmCommandSettings gmCommand = new();
+        public HotUpdateSettings hotUpdate = new();
+    }
+    public class HotUpdateSettings
+    {
+        public bool enabled = true;
+        public int bindPort = 10002;
+        public string directory = "../hotupdate";
+        public string version = "12641590-7";
+        public string mainSuffix = "uGNh7Oqquj3mkB56";
+        public string initialSuffix = "0CgSA7b2yGavluh7";
     }
     public class ServerOptions
     {
